@@ -1,0 +1,70 @@
+09 - Time-varying temperature in the fire hazard (RP(7) M1 and Sec. 8): retrospective buffer test and the century
+
+A  Retrospective buffer test (uniform pilot portfolio, % of canopy; partial losses, t copula)
+
+  predicted mean regional loss by year (m1 with the article's near-term ramp; common and trend without):
+  year  observed      m1  common   trend
+  2011      0.14    0.57    0.59    0.56
+  2012      0.40    0.53    0.55    0.42
+  2013      0.43    0.52    0.54    0.40
+  2014      0.76    0.52    0.54    0.39
+  2015      0.92    0.55    0.59    0.46
+  2016      1.43    0.60    0.67    0.54
+  2017      1.45    0.67    0.73    0.74
+  2018      1.56    0.73    0.83    0.84
+  2019      0.75    0.81    0.92    1.04
+  2020      2.24    0.80    0.91    1.05
+  2021      3.29    0.95    1.11    1.37
+  2022      1.24    1.16    1.42    1.63
+  2023      0.51    1.19    1.52    1.69
+  2024      2.42    1.20    1.58    1.78
+  2025      0.93    1.21    1.65    1.88
+
+  test 2011-2022; skill against the lognormal (article = binary, Gaussian, LANDFIRE floor; its CRPS not stored)
+  method                   cover      QS   skill Q/loss    CRPS   skill | exceedances at alpha = 0.946, 0.900, 0.838 (expected, P(>= observed)) | PIT
+  lognormal               10/12    0.142   +0.00   1.45   0.541   +0.00 |  2 (0.6, 0.13)  5 (1.2, 0.00)  5 (1.9, 0.03) | PIT 0.02 0.40 0.44 0.76 0.83 0.94 0.93 0.92 0.61 0.97 0.99 0.76
+  article (08a)           11/12    0.104   +0.26   1.94     nan    +nan |  1 (0.6, 0.49)  2 (1.2, 0.34)  5 (1.9, 0.03) | PIT 0.06 0.31 0.32 0.60 0.67 0.84 0.84 0.85 0.49 0.93 0.97 0.65
+  m1 marked t              7/12    0.190   -0.34   1.19   0.551   -0.02 |  5 (0.6, 0.00)  6 (1.2, 0.00)  7 (1.9, 0.00) | PIT 0.00 0.42 0.50 0.87 0.91 0.97 0.95 0.95 0.64 0.98 0.99 0.73
+  common marked t          9/12    0.118   +0.17   1.37   0.494   +0.09 |  3 (0.6, 0.02)  5 (1.2, 0.00)  7 (1.9, 0.00) | PIT 0.00 0.38 0.45 0.85 0.88 0.95 0.94 0.92 0.52 0.97 0.98 0.57
+  trend marked t          10/12    0.070   +0.51   1.39   0.489   +0.10 |  3 (0.6, 0.02)  7 (1.2, 0.00)  7 (1.9, 0.00) | PIT 0.00 0.62 0.71 0.94 0.94 0.97 0.93 0.92 0.43 0.95 0.96 0.48
+
+  post hoc holdout 2023-2025; skill against the lognormal (article = binary, Gaussian, LANDFIRE floor; its CRPS not stored)
+  method                   cover      QS   skill Q/loss    CRPS   skill | exceedances at alpha = 0.946, 0.900, 0.838 (expected, P(>= observed)) | PIT
+  lognormal                3/3     0.070   +0.00   2.08   0.511   +0.00 |  0 (0.2, 1.00)  1 (0.3, 0.27)  1 (0.5, 0.41) | PIT 0.32 0.94 0.61
+  article (08a)            3/3     0.089   -0.28   2.39     nan    +nan |  0 (0.2, 1.00)  0 (0.3, 1.00)  1 (0.5, 0.41) | PIT 0.24 0.90 0.47
+  m1 marked t              3/3     0.061   +0.12   1.95   0.483   +0.05 |  0 (0.2, 1.00)  1 (0.3, 0.27)  1 (0.5, 0.41) | PIT 0.05 0.94 0.49
+  common marked t          3/3     0.109   -0.57   2.70   0.489   +0.04 |  0 (0.2, 1.00)  0 (0.3, 1.00)  1 (0.5, 0.41) | PIT 0.01 0.87 0.25
+  trend marked t           3/3     0.132   -0.90   3.05   0.517   -0.01 |  0 (0.2, 1.00)  0 (0.3, 1.00)  0 (0.5, 1.00) | PIT 0.01 0.82 0.19
+
+  all 15 years; skill against the lognormal (article = binary, Gaussian, LANDFIRE floor; its CRPS not stored)
+  method                   cover      QS   skill Q/loss    CRPS   skill | exceedances at alpha = 0.946, 0.900, 0.838 (expected, P(>= observed)) | PIT
+  lognormal               13/15    0.127   +0.00   1.58   0.535   +0.00 |  2 (0.8, 0.19)  6 (1.5, 0.00)  6 (2.4, 0.02) | PIT 0.02 0.40 0.44 0.76 0.83 0.94 0.93 0.92 0.61 0.97 0.99 0.76 0.32 0.94 0.61
+  article (08a)           14/15    0.101   +0.20   2.03     nan    +nan |  1 (0.8, 0.57)  2 (1.5, 0.45)  6 (2.4, 0.02) | PIT 0.06 0.31 0.32 0.60 0.67 0.84 0.84 0.85 0.49 0.93 0.97 0.65 0.24 0.90 0.47
+  m1 marked t             10/15    0.164   -0.29   1.35   0.537   -0.00 |  5 (0.8, 0.00)  7 (1.5, 0.00)  8 (2.4, 0.00) | PIT 0.00 0.42 0.50 0.87 0.91 0.97 0.95 0.95 0.64 0.98 0.99 0.73 0.05 0.94 0.49
+  common marked t         12/15    0.116   +0.09   1.65   0.493   +0.08 |  3 (0.8, 0.04)  5 (1.5, 0.01)  8 (2.4, 0.00) | PIT 0.00 0.38 0.45 0.85 0.88 0.95 0.94 0.92 0.52 0.97 0.98 0.57 0.01 0.87 0.25
+  trend marked t          13/15    0.082   +0.36   1.74   0.494   +0.08 |  3 (0.8, 0.04)  7 (1.5, 0.00)  7 (2.4, 0.01) | PIT 0.00 0.62 0.71 0.94 0.94 0.97 0.93 0.92 0.43 0.95 0.96 0.48 0.01 0.82 0.19
+
+B  Century CoaR with the temperature response of the hazard model (SSP3-7.0, 100 yr, K = 4000)
+
+  pilot-mean fire-season warming (CMIP6 annual x June-September/annual of WNA, vs 2001-2022): 2030s 1.14 K, 2080s 4.03 K (annual 0.89, 3.34); observed fire-season trend 1981-2022 0.44 K/decade
+  fire coefficients of the 2022 fits (posterior mean [95%]):
+    mediated  ev_fire   treg -0.183 [-0.33, -0.04]  tclim -0.021 [-0.06, +0.02]
+    mediated  sev_fire  treg +1.063 [+0.66, +1.46]  tclim +0.054 [+0.01, +0.10]
+    medtrend  ev_fire   treg -0.075 [-0.23, +0.08]  tclim -0.021 [-0.06, +0.02]  trend -0.181 [-0.34, -0.02]
+    medtrend  sev_fire  treg +0.687 [+0.24, +1.13]  tclim +0.054 [+0.01, +0.10]  trend +0.626 [+0.18, +1.07]
+
+  temperature response   near med  far med  far p10  far p90 per K (far)
+  process (article)          1.18     1.46     1.14     2.64       0.094
+  interannual                2.87    39.82    34.65    53.70       0.914
+  detrended                  2.06    12.64    11.81    14.49       0.629
+  trend-implied              7.17   886.25   701.49  1543.22       1.684
+  space-for-time             1.04     1.17     1.14     1.21       0.038
+
+  temperature response    P(rev)    E[L]  CoaR95  CoES95 CoaR vs article
+  process (article)        0.578  0.4140  0.6164  0.6701           +0.0%
+  interannual              0.990  0.8404  0.9037  0.9181          +46.6%
+  detrended                0.927  0.7129  0.8308  0.8563          +34.8%
+  trend-implied            1.000  0.9574  0.9712  0.9749          +57.6%
+  space-for-time           0.515  0.3707  0.5721  0.6283           -7.2%
+
+run time 1104 s

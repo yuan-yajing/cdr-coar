@@ -1,0 +1,26 @@
+44b - The drought term of the plan's Eq. (11) in south-east Australia and the Mediterranean: 35a's analysis (34c's
+mediterranean: 1,794 cells; warming 2035 1.11 K, 2085 4.37 K
+coefficients (posterior mean [95%]), frequency | severity
+  lag mediated: treg +0.066 [-0.157,+0.290]  fwi +0.116 [+0.088,+0.144]  sm +0.049 [+0.025,+0.073] | treg +0.708 [+0.368,+1.047]
+  lag eq11    : treg +0.083 [-0.132,+0.299]  spei -0.077 [-0.109,-0.046] | treg +0.460 [+0.150,+0.769]  spei -0.350 [-0.387,-0.312]
+slope of the yearly region mean on treg_lag, per K (HC1 se): fwi +0.809 (0.217), sm -0.623 (0.149), spei -0.656 (0.185)
+rate response to 1 z drier D (eq11 replay): median x1.501
+    engine year 0 (7 cases, 6 s)
+    engine year 25 (7 cases, 136 s)
+    engine year 50 (7 cases, 252 s)
+    engine year 75 (7 cases, 366 s)
+
+  case (lag)                           near med  far med  per K  P(rev)  CoaR95 vs interannual
+  process                                  1.40     2.41  0.201   0.276  0.3396         -39.7%
+  interannual                              2.32    26.92  0.754   0.585  0.5632          +0.0%
+  interannual + fwi/sm co-movement         2.44    32.01  0.794   0.611  0.5828          +3.5%
+  eq11: temperature only                   1.78     9.58  0.517   0.430  0.4479         -20.5%
+  eq11: + CMIP6 dD                         2.16    17.84  0.660   0.526  0.5206          -7.6%
+  eq11: + CMIP6 dD unadjusted              2.38    19.61  0.682   0.541  0.5332          -5.3%
+  eq11: + D co-movement                    2.40    29.84  0.778   0.600  0.5746          +2.0%
+
+check (1) interannual multipliers equal 30b's lag exactly: PASS
+check (2) process and interannual Lc equal 30b's exactly: PASS
+check (3) eq11 fits on the mediated fits' cell-years [[39468, 39468], [17373, 17373]]: PASS
+checks: PASS
+run time 503 s

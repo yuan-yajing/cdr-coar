@@ -1,0 +1,28 @@
+{
+ "ratio_rg": 1.476584422988686,
+ "ratio_rg_annual": 1.2243065386213277,
+ "jjas_over_annual": {
+  "2030s": 1.2873656445734794,
+  "2080s": 1.2060577775329406
+ },
+ "per_decade": {
+  "2030s": {
+   "ratio_rg": 1.6166290490586408,
+   "ratio_rg_annual": 1.2557652566487827,
+   "jjas_over_annual": 1.2873656445734794,
+   "global_ann": 0.6941374047921278,
+   "pilot_ann": 0.8716736362783063,
+   "pilot_jjas": 1.1221626926251305
+  },
+  "2080s": {
+   "ratio_rg": 1.476584422988686,
+   "ratio_rg_annual": 1.2243065386213277,
+   "jjas_over_annual": 1.2060577775329406,
+   "global_ann": 2.637703282683978,
+   "pilot_ann": 3.229357375932935,
+   "pilot_jjas": 3.8947915796772845
+  }
+ },
+ "n_models": 19,
+ "source": "CDS projections-climate-atlas"
+}

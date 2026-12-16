@@ -1,0 +1,67 @@
+34d - The closed forms of the plan's Eqs. (13) and (15) against the simulated century losses.
+
+pilot: 1803 cells, base LANDFIRE floor (article), sigma fire 0.310 other 0.440
+  process          article sigma Eq.13 z: A25 +0.74 A50 -0.08 A100 -0.51 C50,100 -0.47 C25,100 -1.49 E[L] -0.05 s2 -1.05 | cells |z|>1.96 3.5% (max 2.9) | Lc = 30b's True
+                                 Eq.15: s2 0.1178, rho_L 0.1205 (rho~ 0.1196, identity err 0.0e+00), Var(L) sim 1.415e-02 vs Eq.15 1.425e-02 (1.007), floor share 100.3%, M_eff 8.3 (rho~ 8.3) of 1803
+                                 CoaR95 sim 0.6164, normal 0.6097 (-1.1%), normal with rho 0 0.4273 (-30.7%)
+  cur interannual  article sigma Eq.13 z: A25 +0.50 A50 -0.19 A100 -0.87 C50,100 -0.76 C25,100 -1.02 E[L] -0.09 s2 -0.64 | cells |z|>1.96 3.6% (max 3.0) | Lc = 30b's True
+                                 Eq.15: s2 0.0197, rho_L 0.1321 (rho~ 0.0993, identity err 0.0e+00), Var(L) sim 1.963e-03 vs Eq.15 2.608e-03 (1.329), floor share 132.4%, M_eff 7.5 (rho~ 10.0) of 1803
+                                 CoaR95 sim 0.9037, normal 0.9133 (+1.1%), normal with rho 0 0.8458 (-6.4%)
+  lag interannual  article sigma Eq.13 z: A25 +0.61 A50 -0.16 A100 -0.89 C50,100 -0.76 C25,100 -1.11 E[L] -0.38 s2 -0.64 | cells |z|>1.96 3.7% (max 3.3) | Lc = 30b's True
+                                 Eq.15: s2 0.0054, rho_L 0.1319 (rho~ 0.0967, identity err 2.2e-16), Var(L) sim 5.203e-04 vs Eq.15 7.086e-04 (1.362), floor share 135.7%, M_eff 7.6 (rho~ 10.3) of 1803
+                                 CoaR95 sim 0.9419, normal 0.9459 (+0.4%), normal with rho 0 0.9112 (-3.3%)
+  process          sigma = 0     Eq.13 z: A25 +1.30 A50 +0.50 A100 +0.10 C50,100 -0.54 C25,100 -1.49 E[L] -0.77 s2 -1.31 | cells |z|>1.96 4.4% (max 3.6)
+                                 Eq.15: s2 0.1148, rho_L 0.0811 (rho~ 0.0827, identity err 0.0e+00), Var(L) sim 9.554e-03 vs Eq.15 9.367e-03 (0.980), floor share 97.4%, M_eff 12.3 (rho~ 12.0) of 1803
+                                 CoaR95 sim 0.5902, normal 0.5819 (-1.4%), normal with rho 0 0.4343 (-26.4%)
+  cur interannual  sigma = 0     Eq.13 z: A25 +1.42 A50 +0.67 A100 -0.55 C50,100 -0.67 C25,100 -1.46 E[L] -1.23 s2 -0.59 | cells |z|>1.96 5.7% (max 3.5)
+                                 Eq.15: s2 0.0165, rho_L 0.0548 (rho~ 0.0433, identity err 0.0e+00), Var(L) sim 7.250e-04 vs Eq.15 9.144e-04 (1.261), floor share 124.9%, M_eff 18.1 (rho~ 22.8) of 1803
+                                 CoaR95 sim 0.8928, normal 0.8921 (-0.1%), normal with rho 0 0.8528 (-4.5%)
+  lag interannual  sigma = 0     Eq.13 z: A25 +1.50 A50 +0.90 A100 -0.65 C50,100 -0.82 C25,100 -1.83 E[L] -1.51 s2 -0.76 | cells |z|>1.96 5.8% (max 3.9)
+                                 Eq.15: s2 0.0044, rho_L 0.0579 (rho~ 0.0434, identity err 0.0e+00), Var(L) sim 1.944e-04 vs Eq.15 2.582e-04 (1.328), floor share 131.6%, M_eff 17.1 (rho~ 22.7) of 1803
+                                 CoaR95 sim 0.9359, normal 0.9351 (-0.1%), normal with rho 0 0.9147 (-2.3%)
+  (667 s)
+
+se_australia: 1431 cells, base no floor, sigma fire 0.190 other 0.255
+  process          article sigma Eq.13 z: A25 +0.18 A50 -1.50 A100 -0.87 C50,100 +1.53 C25,100 -0.11 E[L] +1.16 s2 +0.81 | cells |z|>1.96 6.6% (max 4.2) | Lc = 30b's True
+                                 Eq.15: s2 0.0881, rho_L 0.1296 (rho~ 0.1276, identity err 2.2e-16), Var(L) sim 1.130e-02 vs Eq.15 1.148e-02 (1.015), floor share 101.1%, M_eff 7.7 (rho~ 7.8) of 1431
+                                 CoaR95 sim 0.5433, normal 0.5248 (-3.4%), normal with rho 0 0.3629 (-33.2%)
+  cur interannual  article sigma Eq.13 z: A25 +0.51 A50 -1.84 A100 -0.84 C50,100 +0.81 C25,100 +0.13 E[L] +1.21 s2 -0.67 | cells |z|>1.96 5.1% (max 3.3) | Lc = 30b's True
+                                 Eq.15: s2 0.0277, rho_L 0.1085 (rho~ 0.0779, identity err 0.0e+00), Var(L) sim 2.176e-03 vs Eq.15 3.026e-03 (1.391), floor share 138.3%, M_eff 9.2 (rho~ 12.7) of 1431
+                                 CoaR95 sim 0.8552, normal 0.8569 (+0.2%), normal with rho 0 0.7874 (-7.9%)
+  lag interannual  article sigma Eq.13 z: A25 +0.60 A50 -1.95 A100 -0.79 C50,100 -0.03 C25,100 -0.21 E[L] +0.98 s2 -1.55 | cells |z|>1.96 4.1% (max 3.5) | Lc = 30b's True
+                                 Eq.15: s2 0.0081, rho_L 0.1110 (rho~ 0.0604, identity err 0.0e+00), Var(L) sim 4.974e-04 vs Eq.15 9.085e-04 (1.827), floor share 181.6%, M_eff 9.0 (rho~ 16.4) of 1431
+                                 CoaR95 sim 0.9231, normal 0.9243 (+0.1%), normal with rho 0 0.8915 (-3.4%)
+  process          sigma = 0     Eq.13 z: A25 +0.43 A50 -1.23 A100 -0.55 C50,100 +1.60 C25,100 -0.11 E[L] +0.83 s2 +0.91 | cells |z|>1.96 6.2% (max 3.7)
+                                 Eq.15: s2 0.0871, rho_L 0.1203 (rho~ 0.1184, identity err 2.2e-16), Var(L) sim 1.036e-02 vs Eq.15 1.053e-02 (1.016), floor share 101.1%, M_eff 8.3 (rho~ 8.4) of 1431
+                                 CoaR95 sim 0.5361, normal 0.5194 (-3.1%), normal with rho 0 0.3648 (-32.0%)
+  cur interannual  sigma = 0     Eq.13 z: A25 +0.91 A50 -1.48 A100 -0.49 C50,100 +1.23 C25,100 +0.15 E[L] +0.70 s2 +0.18 | cells |z|>1.96 4.3% (max 3.6)
+                                 Eq.15: s2 0.0268, rho_L 0.0822 (rho~ 0.0624, identity err 2.2e-16), Var(L) sim 1.689e-03 vs Eq.15 2.221e-03 (1.315), floor share 130.5%, M_eff 12.1 (rho~ 15.9) of 1431
+                                 CoaR95 sim 0.8506, normal 0.8501 (-0.1%), normal with rho 0 0.7896 (-7.2%)
+  lag interannual  sigma = 0     Eq.13 z: A25 +1.08 A50 -1.38 A100 -0.25 C50,100 +0.74 C25,100 +0.26 E[L] +0.23 s2 -0.59 | cells |z|>1.96 3.8% (max 3.1)
+                                 Eq.15: s2 0.0077, rho_L 0.0841 (rho~ 0.0456, identity err 0.0e+00), Var(L) sim 3.558e-04 vs Eq.15 6.514e-04 (1.831), floor share 181.7%, M_eff 11.8 (rho~ 21.6) of 1431
+                                 CoaR95 sim 0.9208, normal 0.9200 (-0.1%), normal with rho 0 0.8928 (-3.0%)
+  (861 s)
+
+mediterranean: 1794 cells, base no floor, sigma fire 0.530 other 0.335
+  process          article sigma Eq.13 z: A25 +0.15 A50 -1.05 A100 -0.73 C50,100 +1.07 C25,100 -0.25 E[L] +1.00 s2 +1.03 | cells |z|>1.96 4.8% (max 3.1) | Lc = 30b's True
+                                 Eq.15: s2 0.0592, rho_L 0.1123 (rho~ 0.1110, identity err 1.1e-16), Var(L) sim 6.600e-03 vs Eq.15 6.682e-03 (1.013), floor share 100.8%, M_eff 8.9 (rho~ 9.0) of 1794
+                                 CoaR95 sim 0.3396, normal 0.3247 (-4.4%), normal with rho 0 0.2005 (-41.0%)
+  cur interannual  article sigma Eq.13 z: A25 +0.30 A50 -1.05 A100 -0.61 C50,100 +1.03 C25,100 -0.63 E[L] +0.92 s2 +0.93 | cells |z|>1.96 5.2% (max 4.4) | Lc = 30b's True
+                                 Eq.15: s2 0.0598, rho_L 0.1302 (rho~ 0.1312, identity err 0.0e+00), Var(L) sim 7.881e-03 vs Eq.15 7.818e-03 (0.992), floor share 98.8%, M_eff 7.7 (rho~ 7.6) of 1794
+                                 CoaR95 sim 0.4293, normal 0.4191 (-2.4%), normal with rho 0 0.2826 (-34.2%)
+  lag interannual  article sigma Eq.13 z: A25 +0.40 A50 -0.90 A100 -0.52 C50,100 +0.86 C25,100 -0.99 E[L] +0.76 s2 +0.73 | cells |z|>1.96 4.3% (max 3.7) | Lc = 30b's True
+                                 Eq.15: s2 0.0589, rho_L 0.1585 (rho~ 0.1524, identity err 0.0e+00), Var(L) sim 9.005e-03 vs Eq.15 9.363e-03 (1.040), floor share 103.7%, M_eff 6.3 (rho~ 6.5) of 1794
+                                 CoaR95 sim 0.5632, normal 0.5595 (-0.7%), normal with rho 0 0.4128 (-26.7%)
+  process          sigma = 0     Eq.13 z: A25 +1.15 A50 -0.35 A100 -0.06 C50,100 +0.72 C25,100 -0.92 E[L] +0.22 s2 +0.39 | cells |z|>1.96 4.1% (max 3.2)
+                                 Eq.15: s2 0.0556, rho_L 0.0780 (rho~ 0.0663, identity err 0.0e+00), Var(L) sim 3.716e-03 vs Eq.15 4.369e-03 (1.176), floor share 116.8%, M_eff 12.7 (rho~ 15.0) of 1794
+                                 CoaR95 sim 0.3138, normal 0.3002 (-4.3%), normal with rho 0 0.2091 (-33.4%)
+  cur interannual  sigma = 0     Eq.13 z: A25 +1.32 A50 -0.41 A100 +0.18 C50,100 +0.90 C25,100 -1.16 E[L] +0.12 s2 +0.42 | cells |z|>1.96 4.5% (max 3.4)
+                                 Eq.15: s2 0.0550, rho_L 0.0740 (rho~ 0.0685, identity err 2.2e-16), Var(L) sim 3.794e-03 vs Eq.15 4.095e-03 (1.079), floor share 107.2%, M_eff 13.4 (rho~ 14.5) of 1794
+                                 CoaR95 sim 0.4008, normal 0.3869 (-3.5%), normal with rho 0 0.2947 (-26.5%)
+  lag interannual  sigma = 0     Eq.13 z: A25 +1.51 A50 -0.23 A100 +0.34 C50,100 +0.92 C25,100 -1.41 E[L] -0.12 s2 +0.44 | cells |z|>1.96 4.9% (max 3.0)
+                                 Eq.15: s2 0.0520, rho_L 0.0655 (rho~ 0.0660, identity err 1.1e-16), Var(L) sim 3.455e-03 vs Eq.15 3.431e-03 (0.993), floor share 98.5%, M_eff 15.1 (rho~ 15.0) of 1794
+                                 CoaR95 sim 0.5282, normal 0.5175 (-2.0%), normal with rho 0 0.4296 (-18.7%)
+  (1496 s)
+
+all checks (Eq. 13 portfolio |z| < 4, Eq. 15 identity, Lc = 30b's): PASS
+run time 1496 s

@@ -1,0 +1,26 @@
+40c - The USDA Forest Service Insect and Disease Survey (IDS) against the other-disturbance record and hazard of
+
+IDS mortality polygons: 159,156; by year 2021 23,133, 2022 44,416, 2023 39,377, 2024 34,216, 2025 18,014; percent_mid 2-75
+  2021: 23,133 polygons, 2,130 k acres (attribute); rasterized union / summed polygon area 0.944; cells with mortality 1274 of 1803
+  2022: 44,416 polygons, 5,857 k acres (attribute); rasterized union / summed polygon area 0.900; cells with mortality 1460 of 1803
+  2023: 39,377 polygons, 5,901 k acres (attribute); rasterized union / summed polygon area 0.872; cells with mortality 1422 of 1803
+  2024: 34,216 polygons, 2,551 k acres (attribute); rasterized union / summed polygon area 0.883; cells with mortality 1351 of 1803
+  2025: 18,014 polygons, 806 k acres (attribute); rasterized union / summed polygon area 0.875; cells with mortality 835 of 1803
+check (2) holdout other loss 2001-2022 = m1_pacific.csv: PASS
+
+(a) GFC other loss against IDS mortality, 2021-2025 (cells; Spearman, 90% block bootstrap over 1-deg blocks)
+  IDS mortality share  vs GFC other loss: rho +0.209 [+0.152, +0.261]
+  IDS affected area    vs GFC other loss: rho +0.212 [+0.159, +0.261]
+  share of the GFC other loss of 2021-2025 in cell-years with IDS mortality: 63.5% (666 of 860 event cell-years; cell-years with IDS mortality 6342 of 9015)
+
+(b) fitted other-disturbance rate (2001-2022 fits) against what 2021-2025 shows (cells; Spearman, 90% block)
+  article (Cox_clim_other) vs IDS mortality share : rho +0.330 [+0.244, +0.403]
+  article (Cox_clim_other) vs GFC other loss      : rho +0.488 [+0.452, +0.524]
+  xgb_rich (40b)           vs IDS mortality share : rho +0.354 [+0.271, +0.425]
+  xgb_rich (40b)           vs GFC other loss      : rho +0.501 [+0.457, +0.539]
+
+(c) other-disturbance event in year Y (2022-2025) on the log article rate, with and without z = log10(1 + 1e4 x IDS mortality share of Y - 1); leave-one-year-out logistic regression
+  events 650 of 7212 cell-years; AUC without IDS 0.772, with IDS 0.768, gain -0.004 (90% block bootstrap -0.006 to -0.002); IDS coefficient per unit z by left-out year +0.14, -0.07, +0.14, +0.01
+
+checks: (1) PASS, (2) PASS, (3) PASS
+all checks PASS

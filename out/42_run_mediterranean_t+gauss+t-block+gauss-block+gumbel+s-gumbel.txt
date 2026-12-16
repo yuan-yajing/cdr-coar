@@ -1,0 +1,10 @@
+42 run mediterranean: 1794 cells, 2 cases, K = 4000, seed 131
+  t            done 637 s; P(rev) 0.276, 0.585
+  gauss        done 788 s; P(rev) 0.276, 0.585
+  t-block      done 1442 s; P(rev) 0.278, 0.587
+  gauss-block  done 1632 s; P(rev) 0.276, 0.586
+  gumbel       done 1753 s; P(rev) 0.275, 0.584
+  s-gumbel     done 1900 s; P(rev) 0.276, 0.586
+check (3) the article's t copula through this engine equals 30b's stored losses, 2 cases: max |difference| 0.0e+00: PASS
+check (4) the engine's cells and nu are those of 39's fits: PASS
+run time 1900 s

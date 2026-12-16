@@ -1,0 +1,277 @@
+38 - Plan deliverable D4: the four technologies in the three study regions, in cooling and in mass, and the
+
+pilot: 1,803 cells, sigma 0.310 / 0.440, annual warming 0.89 / 3.34 K (2030s / 2080s)
+    engine year 0 (4 cases, 3 s)
+    engine year 25 (4 cases, 70 s)
+    engine year 50 (4 cases, 140 s)
+    engine year 75 (4 cases, 209 s)
+  pilot done in 296 s
+se_australia: 1,431 cells, sigma 0.190 / 0.255, annual warming 0.65 / 2.63 K (2030s / 2080s)
+    engine year 0 (2 cases, 1 s)
+    engine year 25 (2 cases, 17 s)
+    engine year 50 (2 cases, 33 s)
+    engine year 75 (2 cases, 50 s)
+  se_australia done in 88 s
+mediterranean: 1,794 cells, sigma 0.530 / 0.335, annual warming 0.88 / 3.34 K (2030s / 2080s)
+    engine year 0 (2 cases, 3 s)
+    engine year 25 (2 cases, 70 s)
+    engine year 50 (2 cases, 137 s)
+    engine year 75 (2 cases, 203 s)
+  mediterranean done in 292 s
+
+Losses in % of the contracted cooling (c) and of the contracted stock at T (m); 'all' = no regional input; n/a = contract below 1% of its peak at T (21's rule); se = bootstrap standard error of CoaR95
+  store                                            region          T |   E[c] CoaR95   se CoES95 |   E[m]  CaR95 CVaR95 | Co/Ca
+  afforestation, lag interannual                   pilot          30 |   33.4   43.4  0.2   47.2 |   53.7   63.8   66.9 |  0.68
+  afforestation, lag interannual                   pilot         100 |   66.7   72.5  0.1   74.3 |   78.8   84.4   85.9 |  0.86
+  afforestation, lag interannual                   se_australia   30 |   44.0   59.3  0.5   64.3 |   77.0   89.7   92.1 |  0.66
+  afforestation, lag interannual                   se_australia  100 |   88.8   92.3  0.1   93.3 |   99.6  100.0  100.0 |  0.92
+  afforestation, lag interannual                   mediterranean  30 |   11.2   23.7  0.5   28.6 |   20.6   38.7   44.3 |  0.61
+  afforestation, lag interannual                   mediterranean 100 |   40.3   56.3  0.3   60.5 |   58.5   76.1   80.0 |  0.74
+  afforestation, lag interannual, LANDFIRE floor   pilot          30 |   46.6   62.9  0.3   67.6 |   81.3   92.8   94.6 |  0.68
+  afforestation, lag interannual, LANDFIRE floor   pilot         100 |   90.8   94.2  0.1   95.0 |   99.9  100.0  100.0 |  0.94
+  afforestation, process                           pilot          30 |   13.8   25.5  0.3   30.5 |   20.6   35.1   40.3 |  0.73
+  afforestation, process                           pilot         100 |   30.1   42.3  0.2   46.4 |   40.2   53.2   57.2 |  0.79
+  afforestation, process                           se_australia   30 |   15.8   34.6  0.7   42.7 |   23.4   47.5   54.9 |  0.73
+  afforestation, process                           se_australia  100 |   35.0   54.3  0.5   60.3 |   47.2   68.8   74.5 |  0.79
+  afforestation, process                           mediterranean  30 |    7.4   17.7  0.5   23.1 |   11.3   25.5   31.4 |  0.70
+  afforestation, process                           mediterranean 100 |   19.1   34.0  0.3   39.3 |   27.6   45.9   52.4 |  0.74
+  afforestation, process, LANDFIRE floor           pilot          30 |   17.4   35.4  0.4   42.4 |   26.4   49.6   56.7 |  0.71
+  afforestation, process, LANDFIRE floor           pilot         100 |   41.4   61.6  0.4   67.0 |   57.8   79.4   83.4 |  0.78
+  soil carbon, S1                                  pilot          30 |   22.3   39.0  0.3   44.0 |   35.5   53.9   59.4 |  0.72
+  soil carbon, S1                                  pilot         100 |   48.2   62.0  0.3   65.9 |   70.1   79.4   82.0 |  0.78
+  soil carbon, S1                                  se_australia   30 |   19.3   28.1  0.2   30.9 |   32.2   43.0   46.6 |  0.65
+  soil carbon, S1                                  se_australia  100 |   46.0   54.0  0.2   56.2 |   68.9   74.7   76.4 |  0.72
+  soil carbon, S1                                  mediterranean  30 |   23.7   37.0  0.2   41.0 |   39.1   54.6   59.1 |  0.68
+  soil carbon, S1                                  mediterranean 100 |   53.0   64.1  0.2   67.0 |   75.1   82.7   84.5 |  0.78
+  soil carbon, S2                                  pilot          30 |   26.7   42.8  0.4   47.8 |   64.7   78.3   81.9 |  0.55
+  soil carbon, S2                                  pilot         100 |   79.9   85.1  0.1   86.6 |  100.0  100.0  100.0 |  0.85
+  soil carbon, S2                                  se_australia   30 |   23.8   32.5  0.2   35.2 |   62.3   70.5   73.1 |  0.46
+  soil carbon, S2                                  se_australia  100 |   79.0   81.9  0.1   82.8 |  100.0  100.0  100.0 |  0.82
+  soil carbon, S2                                  mediterranean  30 |   28.1   41.1  0.2   44.8 |   67.4   78.6   81.6 |  0.52
+  soil carbon, S2                                  mediterranean 100 |   80.7   84.8  0.1   85.9 |  100.0  100.0  100.0 |  0.85
+  geological, offshore WR                          all            30 |    0.0    0.0  0.0    0.0 |    0.0    0.0    0.1 |  0.64
+  geological, offshore WR                          all           100 |    0.0    0.1  0.0    0.1 |    0.1    0.1    0.1 |  0.70
+  geological, onshore PR                           all            30 |    4.5   10.1  0.2   12.3 |    7.0   15.7   19.1 |  0.64
+  geological, onshore PR                           all           100 |    6.9   15.5  0.2   18.8 |    7.4   16.6   20.2 |  0.93
+  geological, onshore WR                           all            30 |    0.0    0.1  0.0    0.1 |    0.1    0.1    0.2 |  0.64
+  geological, onshore WR                           all           100 |    0.1    0.2  0.0    0.3 |    0.2    0.4    0.5 |  0.65
+  biochar, Q10 = 1.0                               pilot          30 |    1.9    8.7  0.2   12.6 |    3.7   17.1   24.4 |  0.51
+  biochar, Q10 = 1.0                               pilot         100 |    5.6   25.9  0.4   34.7 |   10.0   46.5   59.1 |  0.56
+  biochar, Q10 = 1.0                               se_australia   30 |    1.9    8.7  0.2   12.6 |    3.7   17.1   24.4 |  0.51
+  biochar, Q10 = 1.0                               se_australia  100 |    5.6   25.9  0.4   34.7 |   10.0   46.5   59.1 |  0.56
+  biochar, Q10 = 1.0                               mediterranean  30 |    1.9    8.7  0.2   12.6 |    3.7   17.1   24.4 |  0.51
+  biochar, Q10 = 1.0                               mediterranean 100 |    5.6   25.9  0.4   34.7 |   10.0   46.5   59.1 |  0.56
+  biochar, Q10 = 1.5                               pilot          30 |    1.9    8.9  0.2   13.0 |    3.9   17.8   25.3 |  0.50
+  biochar, Q10 = 1.5                               pilot         100 |    6.3   27.7  0.5   36.8 |   11.9   50.4   63.4 |  0.55
+  biochar, Q10 = 1.5                               se_australia   30 |    1.9    8.9  0.2   12.9 |    3.8   17.6   25.0 |  0.50
+  biochar, Q10 = 1.5                               se_australia  100 |    6.1   27.2  0.5   36.3 |   11.4   49.5   62.5 |  0.55
+  biochar, Q10 = 1.5                               mediterranean  30 |    1.9    8.9  0.2   13.0 |    3.9   17.8   25.3 |  0.50
+  biochar, Q10 = 1.5                               mediterranean 100 |    6.3   27.6  0.5   36.8 |   11.9   50.4   63.4 |  0.55
+  biochar, Q10 = 2.0                               pilot          30 |    2.1    9.6  0.3   14.3 |    4.4   19.2   27.7 |  0.50
+  biochar, Q10 = 2.0                               pilot         100 |    7.4   30.1  0.6   40.1 |   14.3   55.1   68.3 |  0.55
+  biochar, Q10 = 2.0                               se_australia   30 |    2.1    9.4  0.2   14.1 |    4.2   18.8   27.3 |  0.50
+  biochar, Q10 = 2.0                               se_australia  100 |    7.0   29.3  0.6   39.3 |   13.4   53.4   66.8 |  0.55
+  biochar, Q10 = 2.0                               mediterranean  30 |    2.1    9.6  0.3   14.3 |    4.4   19.2   27.7 |  0.50
+  biochar, Q10 = 2.0                               mediterranean 100 |    7.4   30.1  0.6   40.1 |   14.3   55.0   68.3 |  0.55
+  sawnwood, HL 35 yr                               all            30 |    0.9   10.2  0.2   12.9 |    1.7   21.5   26.8 |  0.47
+  sawnwood, HL 35 yr                               all           100 |    1.3   23.8  0.3   28.8 |    0.2   55.4   64.0 |  0.43
+  sawnwood, HL 35 yr, loss 0.5%/yr                 all            30 |    7.6   62.8  2.8   81.9 |   15.8  100.0  100.0 |  0.63
+  sawnwood, HL 35 yr, loss 0.5%/yr                 all           100 |   17.2   81.7  1.3   91.0 |   40.2  100.0  100.0 |  0.82
+  wood panels, HL 25 yr                            all            30 |    1.1   13.5  0.3   17.0 |    2.1   29.2   35.8 |  0.46
+  wood panels, HL 25 yr                            all           100 |    1.2   27.4  0.5   32.8 |   -3.1   68.3   76.4 |  0.40
+  wood panels, HL 25 yr, loss 0.5%/yr              all            30 |    7.5   59.1  2.7   80.8 |   16.3  100.0  100.0 |  0.59
+  wood panels, HL 25 yr, loss 0.5%/yr              all           100 |   15.2   76.4  1.5   88.8 |   38.6  100.0  100.0 |  0.76
+  BECCS, 1 cell, feedstock lag interannual         pilot          30 |   18.9   86.7  2.0   95.9 |   28.7   93.3   98.0 |  0.93
+  BECCS, 1 cell, feedstock lag interannual         pilot         100 |   27.2   92.3  1.1   97.6 |   28.7   93.3   98.0 |  0.99
+  BECCS, 1 cell, feedstock lag interannual         se_australia   30 |   22.8   93.3  3.2   96.7 |   37.4   96.7   98.3 |  0.96
+  BECCS, 1 cell, feedstock lag interannual         se_australia  100 |   35.2   96.1  1.9   98.1 |   37.4   96.7   98.3 |  0.99
+  BECCS, 1 cell, feedstock lag interannual         mediterranean  30 |    6.2   52.4  3.9   79.2 |    9.9   73.3   88.9 |  0.71
+  BECCS, 1 cell, feedstock lag interannual         mediterranean 100 |    9.3   70.2  2.8   87.5 |    9.9   73.3   89.0 |  0.96
+  BECCS, 1 cell, feedstock lag interannual, LANDFIRE floor pilot          30 |   24.9   93.3  2.0   97.2 |   39.8   96.7   98.6 |  0.96
+  BECCS, 1 cell, feedstock lag interannual, LANDFIRE floor pilot         100 |   37.6   96.1  1.1   98.4 |   39.8   96.7   98.6 |  0.99
+  BECCS, 1 cell, feedstock process                 pilot          30 |    8.6   68.9  2.9   87.2 |   12.2   83.5   93.4 |  0.82
+  BECCS, 1 cell, feedstock process                 pilot         100 |   11.7   81.3  1.8   92.5 |   12.2   83.5   93.4 |  0.97
+  BECCS, 1 cell, feedstock process                 se_australia   30 |   10.2   80.5  2.9   90.4 |   14.2   90.0   95.1 |  0.89
+  BECCS, 1 cell, feedstock process                 se_australia  100 |   13.6   88.6  1.8   94.4 |   14.2   90.0   95.1 |  0.98
+  BECCS, 1 cell, feedstock process                 mediterranean  30 |    4.5   38.4  3.3   72.4 |    6.4   63.3   84.8 |  0.61
+  BECCS, 1 cell, feedstock process                 mediterranean 100 |    6.2   59.6  2.6   82.9 |    6.5   63.4   84.8 |  0.94
+  BECCS, 1 cell, feedstock process, LANDFIRE floor pilot          30 |   10.6   74.4  2.8   89.8 |   15.2   86.7   94.8 |  0.86
+  BECCS, 1 cell, feedstock process, LANDFIRE floor pilot         100 |   14.5   84.8  1.7   94.1 |   15.3   86.7   94.8 |  0.98
+  BECCS, 20 cells, feedstock lag interannual       pilot          30 |   18.9   34.2  0.3   39.7 |   28.7   44.8   49.6 |  0.76
+  BECCS, 20 cells, feedstock lag interannual       pilot         100 |   27.2   43.2  0.3   48.0 |   28.7   44.9   49.6 |  0.96
+  BECCS, 20 cells, feedstock lag interannual       se_australia   30 |   22.4   41.4  0.4   48.0 |   37.1   55.3   61.1 |  0.75
+  BECCS, 20 cells, feedstock lag interannual       se_australia  100 |   34.9   53.3  0.3   59.0 |   37.1   55.4   61.1 |  0.96
+  BECCS, 20 cells, feedstock lag interannual       mediterranean  30 |    6.0   17.9  0.4   22.8 |    9.7   24.2   29.7 |  0.74
+  BECCS, 20 cells, feedstock lag interannual       mediterranean 100 |    9.1   23.1  0.4   28.5 |    9.7   24.2   29.7 |  0.95
+  BECCS, 20 cells, feedstock lag interannual, LANDFIRE floor pilot          30 |   24.7   44.1  0.5   50.8 |   39.7   58.7   64.2 |  0.75
+  BECCS, 20 cells, feedstock lag interannual, LANDFIRE floor pilot         100 |   37.5   56.5  0.3   62.1 |   39.7   58.7   64.2 |  0.96
+  BECCS, 20 cells, feedstock process               pilot          30 |    8.5   21.5  0.4   27.7 |   12.1   27.5   33.5 |  0.78
+  BECCS, 20 cells, feedstock process               pilot         100 |   11.5   26.6  0.4   32.5 |   12.1   27.5   33.5 |  0.97
+  BECCS, 20 cells, feedstock process               se_australia   30 |    9.6   27.1  0.5   34.7 |   13.7   34.5   42.1 |  0.79
+  BECCS, 20 cells, feedstock process               se_australia  100 |   13.1   33.5  0.5   40.9 |   13.7   34.5   42.1 |  0.97
+  BECCS, 20 cells, feedstock process               mediterranean  30 |    4.4   14.9  0.3   19.9 |    6.4   19.4   24.9 |  0.77
+  BECCS, 20 cells, feedstock process               mediterranean 100 |    6.1   18.7  0.4   24.1 |    6.4   19.4   24.9 |  0.97
+  BECCS, 20 cells, feedstock process, LANDFIRE floor pilot          30 |   10.5   27.6  0.5   35.5 |   15.1   34.9   42.9 |  0.79
+  BECCS, 20 cells, feedstock process, LANDFIRE floor pilot         100 |   14.4   33.6  0.5   41.7 |   15.1   34.9   43.0 |  0.96
+
+Buffer schedule, T = 30 yr: Phi* = CoaR at alpha = 1 - c_b/c_u (% of contracted cooling); carbon = Phi* x b_T, tonnes held without reversal per tonne credited; mass = mass-unit buffer at the same alpha, CaR_alpha x C_T / Cmax, also in tonnes per tonne credited
+  store                                            region          b_T |  Phi 10/185    Phi 0.10  Phi 30/185 |  C 10/185    C 0.10  C 30/185 |  M 10/185    M 0.10  M 30/185
+  afforestation, lag interannual                   pilot         0.571 |        43.1        40.8        39.1 |     0.246     0.233     0.223 |     0.636     0.614     0.597
+  afforestation, lag interannual                   se_australia  0.571 |        58.7        54.7        51.9 |     0.335     0.312     0.296 |     0.895     0.873     0.850
+  afforestation, lag interannual                   mediterranean 0.571 |        23.1        19.6        16.7 |     0.132     0.112     0.096 |     0.380     0.334     0.299
+  afforestation, lag interannual, LANDFIRE floor   pilot         0.571 |        62.6        58.9        56.4 |     0.357     0.336     0.322 |     0.927     0.912     0.895
+  afforestation, process                           pilot         0.571 |        25.2        22.4        19.9 |     0.144     0.128     0.113 |     0.347     0.312     0.283
+  afforestation, process                           se_australia  0.571 |        34.0        28.7        24.3 |     0.194     0.164     0.138 |     0.467     0.405     0.355
+  afforestation, process                           mediterranean 0.571 |        17.4        14.4        11.9 |     0.099     0.082     0.068 |     0.251     0.213     0.177
+  afforestation, process, LANDFIRE floor           pilot         0.571 |        34.9        30.4        26.3 |     0.199     0.173     0.150 |     0.491     0.434     0.386
+  soil carbon, S1                                  pilot         0.814 |        38.6        34.1        30.8 |     0.314     0.277     0.250 |     0.534     0.493     0.454
+  soil carbon, S1                                  se_australia  0.814 |        27.9        25.7        24.0 |     0.227     0.209     0.195 |     0.427     0.403     0.381
+  soil carbon, S1                                  mediterranean 0.814 |        36.7        33.5        31.0 |     0.299     0.272     0.253 |     0.542     0.510     0.479
+  soil carbon, S2                                  pilot         0.814 |        42.3        38.3        35.0 |     0.345     0.312     0.285 |     0.779     0.751     0.724
+  soil carbon, S2                                  se_australia  0.814 |        32.2        30.1        28.4 |     0.262     0.245     0.231 |     0.702     0.686     0.668
+  soil carbon, S2                                  mediterranean 0.814 |        40.8        37.6        35.1 |     0.332     0.306     0.286 |     0.784     0.763     0.740
+  geological, offshore WR                          all           0.495 |         0.0         0.0         0.0 |     0.000     0.000     0.000 |     0.000     0.000     0.000
+  geological, onshore PR                           all           0.495 |         9.9         8.4         7.2 |     0.049     0.041     0.035 |     0.155     0.130     0.112
+  geological, onshore WR                           all           0.495 |         0.1         0.1         0.1 |     0.000     0.000     0.000 |     0.001     0.001     0.001
+  biochar, Q10 = 1.0                               pilot         0.975 |         8.4         6.3         4.6 |     0.082     0.061     0.045 |     0.158     0.118     0.088
+  biochar, Q10 = 1.0                               se_australia  0.975 |         8.4         6.3         4.6 |     0.082     0.061     0.045 |     0.158     0.118     0.088
+  biochar, Q10 = 1.0                               mediterranean 0.975 |         8.4         6.3         4.6 |     0.082     0.061     0.045 |     0.158     0.118     0.088
+  biochar, Q10 = 1.5                               pilot         0.975 |         8.7         6.1         4.6 |     0.085     0.060     0.045 |     0.165     0.118     0.089
+  biochar, Q10 = 1.5                               se_australia  0.975 |         8.6         6.1         4.6 |     0.084     0.059     0.045 |     0.163     0.116     0.088
+  biochar, Q10 = 1.5                               mediterranean 0.975 |         8.7         6.1         4.6 |     0.085     0.060     0.045 |     0.165     0.118     0.089
+  biochar, Q10 = 2.0                               pilot         0.975 |         9.2         6.7         4.8 |     0.089     0.066     0.047 |     0.175     0.130     0.094
+  biochar, Q10 = 2.0                               se_australia  0.975 |         9.0         6.6         4.7 |     0.088     0.064     0.046 |     0.171     0.127     0.092
+  biochar, Q10 = 2.0                               mediterranean 0.975 |         9.2         6.7         4.8 |     0.089     0.066     0.047 |     0.174     0.130     0.094
+  sawnwood, HL 35 yr                               all           0.770 |        10.0         7.9         6.1 |     0.077     0.061     0.047 |     0.119     0.095     0.074
+  sawnwood, HL 35 yr, loss 0.5%/yr                 all           0.770 |        59.6        27.0        10.6 |     0.459     0.208     0.082 |     0.563     0.563     0.149
+  wood panels, HL 25 yr                            all           0.699 |        13.1        10.6         8.3 |     0.092     0.074     0.058 |     0.127     0.104     0.082
+  wood panels, HL 25 yr, loss 0.5%/yr              all           0.699 |        55.2        24.9        13.6 |     0.386     0.174     0.095 |     0.448     0.448     0.162
+  BECCS, 1 cell, feedstock lag interannual         pilot         0.495 |        86.7        74.4        52.4 |     0.429     0.368     0.259 |     0.933     0.867     0.733
+  BECCS, 1 cell, feedstock lag interannual         se_australia  0.495 |        86.7        74.4        57.6 |     0.429     0.368     0.285 |     0.933     0.867     0.767
+  BECCS, 1 cell, feedstock lag interannual         mediterranean 0.495 |        47.5        16.8         2.8 |     0.235     0.083     0.014 |     0.700     0.434     0.200
+  BECCS, 1 cell, feedstock lag interannual, LANDFIRE floor pilot         0.495 |        93.3        80.5        62.9 |     0.461     0.398     0.311 |     0.967     0.900     0.800
+  BECCS, 1 cell, feedstock process                 pilot         0.495 |        68.6        38.4         7.3 |     0.339     0.190     0.036 |     0.833     0.633     0.300
+  BECCS, 1 cell, feedstock process                 se_australia  0.495 |        74.4        47.5        16.8 |     0.368     0.235     0.083 |     0.867     0.700     0.433
+  BECCS, 1 cell, feedstock process                 mediterranean 0.495 |        34.2         1.8         0.0 |     0.169     0.009     0.000 |     0.600     0.167     0.000
+  BECCS, 1 cell, feedstock process, LANDFIRE floor pilot         0.495 |        74.4        52.4        23.0 |     0.368     0.259     0.114 |     0.867     0.733     0.500
+  BECCS, 20 cells, feedstock lag interannual       pilot         0.495 |        33.9        30.2        27.1 |     0.168     0.149     0.134 |     0.445     0.409     0.375
+  BECCS, 20 cells, feedstock lag interannual       se_australia  0.495 |        40.8        35.9        31.9 |     0.202     0.178     0.158 |     0.550     0.505     0.472
+  BECCS, 20 cells, feedstock lag interannual       mediterranean 0.495 |        17.5        13.9        11.1 |     0.087     0.069     0.055 |     0.238     0.199     0.167
+  BECCS, 20 cells, feedstock lag interannual, LANDFIRE floor pilot         0.495 |        43.6        39.2        34.9 |     0.215     0.194     0.172 |     0.583     0.543     0.508
+  BECCS, 20 cells, feedstock process               pilot         0.495 |        21.1        17.7        14.6 |     0.104     0.087     0.072 |     0.270     0.229     0.197
+  BECCS, 20 cells, feedstock process               se_australia  0.495 |        26.5        21.0        17.0 |     0.131     0.104     0.084 |     0.340     0.277     0.232
+  BECCS, 20 cells, feedstock process               mediterranean 0.495 |        14.5        10.9         8.6 |     0.072     0.054     0.043 |     0.190     0.149     0.120
+  BECCS, 20 cells, feedstock process, LANDFIRE floor pilot         0.495 |        26.9        21.8        17.9 |     0.133     0.108     0.088 |     0.343     0.295     0.245
+
+Buffer schedule, T = 100 yr: Phi* = CoaR at alpha = 1 - c_b/c_u (% of contracted cooling); carbon = Phi* x b_T, tonnes held without reversal per tonne credited; mass = mass-unit buffer at the same alpha, CaR_alpha x C_T / Cmax, also in tonnes per tonne credited
+  store                                            region          b_T |  Phi 10/185    Phi 0.10  Phi 30/185 |  C 10/185    C 0.10  C 30/185 |  M 10/185    M 0.10  M 30/185
+  afforestation, lag interannual                   pilot         0.762 |        72.3        71.2        70.1 |     0.551     0.542     0.534 |     0.842     0.830     0.819
+  afforestation, lag interannual                   se_australia  0.762 |        92.2        91.6        90.9 |     0.703     0.698     0.692 |     1.000     1.000     0.999
+  afforestation, lag interannual                   mediterranean 0.762 |        56.0        52.7        49.9 |     0.426     0.401     0.380 |     0.758     0.724     0.692
+  afforestation, lag interannual, LANDFIRE floor   pilot         0.762 |        94.1        93.5        93.0 |     0.717     0.712     0.709 |     1.000     1.000     1.000
+  afforestation, process                           pilot         0.762 |        42.1        39.4        37.2 |     0.321     0.300     0.283 |     0.529     0.504     0.480
+  afforestation, process                           se_australia  0.762 |        53.9        49.2        45.5 |     0.411     0.375     0.347 |     0.681     0.637     0.595
+  afforestation, process                           mediterranean 0.762 |        33.6        29.9        26.8 |     0.256     0.228     0.204 |     0.456     0.414     0.379
+  afforestation, process, LANDFIRE floor           pilot         0.762 |        61.2        56.9        53.6 |     0.466     0.434     0.408 |     0.790     0.754     0.718
+  soil carbon, S1                                  pilot         0.948 |        61.6        58.6        55.9 |     0.584     0.555     0.530 |     0.792     0.771     0.756
+  soil carbon, S1                                  se_australia  0.948 |        53.8        51.9        50.4 |     0.510     0.492     0.478 |     0.746     0.734     0.723
+  soil carbon, S1                                  mediterranean 0.948 |        63.8        61.5        59.5 |     0.605     0.582     0.564 |     0.825     0.809     0.796
+  soil carbon, S2                                  pilot         0.948 |        84.9        83.8        82.8 |     0.805     0.794     0.784 |     1.000     1.000     1.000
+  soil carbon, S2                                  se_australia  0.948 |        81.9        81.2        80.6 |     0.776     0.769     0.764 |     1.000     1.000     1.000
+  soil carbon, S2                                  mediterranean 0.948 |        84.7        83.8        83.0 |     0.803     0.794     0.787 |     1.000     1.000     1.000
+  geological, offshore WR                          all           0.865 |         0.1         0.1         0.0 |     0.001     0.000     0.000 |     0.001     0.001     0.001
+  geological, onshore PR                           all           0.865 |        15.3        12.8        11.0 |     0.132     0.111     0.095 |     0.164     0.137     0.117
+  geological, onshore WR                           all           0.865 |         0.2         0.2         0.2 |     0.002     0.002     0.001 |     0.004     0.003     0.003
+  biochar, Q10 = 1.0                               pilot         0.913 |        25.3        19.4        14.7 |     0.231     0.177     0.134 |     0.381     0.300     0.232
+  biochar, Q10 = 1.0                               se_australia  0.913 |        25.3        19.4        14.7 |     0.231     0.177     0.134 |     0.381     0.300     0.232
+  biochar, Q10 = 1.0                               mediterranean 0.913 |        25.3        19.4        14.7 |     0.231     0.177     0.134 |     0.381     0.300     0.232
+  biochar, Q10 = 1.5                               pilot         0.913 |        27.1        20.1        15.6 |     0.247     0.183     0.142 |     0.414     0.318     0.252
+  biochar, Q10 = 1.5                               se_australia  0.913 |        26.6        19.7        15.2 |     0.243     0.180     0.139 |     0.407     0.310     0.245
+  biochar, Q10 = 1.5                               mediterranean 0.913 |        27.1        20.1        15.6 |     0.247     0.183     0.142 |     0.414     0.318     0.252
+  biochar, Q10 = 2.0                               pilot         0.913 |        29.1        22.4        16.8 |     0.265     0.205     0.154 |     0.447     0.358     0.276
+  biochar, Q10 = 2.0                               se_australia  0.913 |        28.3        21.8        16.2 |     0.258     0.199     0.148 |     0.434     0.345     0.264
+  biochar, Q10 = 2.0                               mediterranean 0.913 |        29.1        22.4        16.8 |     0.265     0.205     0.154 |     0.447     0.358     0.276
+  sawnwood, HL 35 yr                               all           0.427 |        23.4        18.9        15.1 |     0.100     0.081     0.065 |     0.077     0.065     0.053
+  sawnwood, HL 35 yr, loss 0.5%/yr                 all           0.427 |        80.2        65.1        45.9 |     0.343     0.278     0.196 |     0.141     0.141     0.141
+  wood panels, HL 25 yr                            all           0.330 |        26.6        22.2        17.8 |     0.088     0.073     0.059 |     0.043     0.038     0.032
+  wood panels, HL 25 yr, loss 0.5%/yr              all           0.330 |        74.2        57.2        41.1 |     0.245     0.189     0.136 |     0.064     0.064     0.064
+  BECCS, 1 cell, feedstock lag interannual         pilot         0.865 |        92.3        84.8        70.2 |     0.799     0.734     0.607 |     0.933     0.867     0.733
+  BECCS, 1 cell, feedstock lag interannual         se_australia  0.865 |        92.3        84.8        73.8 |     0.799     0.734     0.639 |     0.933     0.867     0.767
+  BECCS, 1 cell, feedstock lag interannual         mediterranean 0.865 |        66.6        39.4        17.4 |     0.577     0.341     0.151 |     0.700     0.434     0.200
+  BECCS, 1 cell, feedstock lag interannual, LANDFIRE floor pilot         0.865 |        96.1        88.6        77.4 |     0.832     0.766     0.670 |     0.967     0.900     0.800
+  BECCS, 1 cell, feedstock process                 pilot         0.865 |        81.1        59.6        26.6 |     0.702     0.516     0.230 |     0.833     0.634     0.300
+  BECCS, 1 cell, feedstock process                 se_australia  0.865 |        84.8        66.6        39.4 |     0.734     0.577     0.341 |     0.867     0.700     0.434
+  BECCS, 1 cell, feedstock process                 mediterranean 0.865 |        56.1        14.4         0.1 |     0.486     0.125     0.001 |     0.600     0.167     0.001
+  BECCS, 1 cell, feedstock process, LANDFIRE floor pilot         0.865 |        84.8        70.2        46.0 |     0.734     0.607     0.398 |     0.867     0.733     0.500
+  BECCS, 20 cells, feedstock lag interannual       pilot         0.865 |        42.9        39.3        36.0 |     0.371     0.340     0.311 |     0.445     0.409     0.375
+  BECCS, 20 cells, feedstock lag interannual       se_australia  0.865 |        52.8        48.2        44.8 |     0.457     0.417     0.388 |     0.550     0.505     0.472
+  BECCS, 20 cells, feedstock lag interannual       mediterranean 0.865 |        22.7        19.0        15.8 |     0.196     0.164     0.136 |     0.238     0.199     0.167
+  BECCS, 20 cells, feedstock lag interannual, LANDFIRE floor pilot         0.865 |        56.2        52.0        48.3 |     0.486     0.450     0.418 |     0.584     0.544     0.508
+  BECCS, 20 cells, feedstock process               pilot         0.865 |        26.1        22.2        18.8 |     0.226     0.192     0.162 |     0.270     0.229     0.197
+  BECCS, 20 cells, feedstock process               se_australia  0.865 |        32.8        26.6        22.1 |     0.284     0.230     0.191 |     0.340     0.277     0.232
+  BECCS, 20 cells, feedstock process               mediterranean 0.865 |        18.3        14.3        11.4 |     0.158     0.124     0.099 |     0.190     0.149     0.120
+  BECCS, 20 cells, feedstock process, LANDFIRE floor pilot         0.865 |        33.1        28.2        23.5 |     0.287     0.244     0.203 |     0.344     0.295     0.246
+
+Afforestation: share of cells reversed within 100 yr (mean over realisations)
+  afforestation, process, LANDFIRE floor           pilot         0.578
+  afforestation, lag interannual, LANDFIRE floor   pilot         0.999
+  afforestation, process                           pilot         0.402
+  afforestation, lag interannual                   pilot         0.788
+  afforestation, process                           se_australia  0.472
+  afforestation, lag interannual                   se_australia  0.996
+  afforestation, process                           mediterranean 0.276
+  afforestation, lag interannual                   mediterranean 0.585
+  21's BECCS feedstock file engine_t_phi0.npz (pilot): 0.580
+
+Soil carbon: share of cells whose practice is kept for 100 yr
+  soil carbon, S1                                  pilot         0.366
+  soil carbon, S2                                  pilot         0.000
+  soil carbon, S1                                  se_australia  0.366
+  soil carbon, S2                                  se_australia  0.000
+  soil carbon, S1                                  mediterranean 0.366
+  soil carbon, S2                                  mediterranean 0.000
+
+SSC port rows reproduced from 12 (cumulative leakage %, P50 / upper 5%):
+  offshore WR    100     0.046    0.045     0.090    0.089
+  offshore WR   1000     0.215    0.213     0.651    0.646
+  onshore WR     100     0.156    0.156     0.371    0.358
+  onshore WR    1000     0.884    0.888     2.987    2.960
+  onshore PR     100     6.548    6.410    16.560   16.500
+  onshore PR    1000     8.168    8.050    19.816   20.000
+
+Checks
+  (1) forest_cooling(T = 100) vs CDR 90 dl and binf: max |difference| 0.0e+00 -> PASS
+  (5) biochar Q10 = 1.0, T = 30, 21's path and seed vs 21: max |difference| 0.0e+00 -> PASS
+  (5) biochar Q10 = 1.0, T = 100, 21's path and seed vs 21: max |difference| 0.0e+00 -> PASS
+  (6) feedstock() vs 21.feedstock() on engine_t_phi0.npz (years 0..100): identical True -> PASS
+  (4) SSC port vs Alcalde et al. Table 1: the 6 rows of 12's table reproduced -> PASS
+  (2) pilot, LANDFIRE floor (article), process: engine T = 100 losses vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) pilot, LANDFIRE floor (article), process: T = 100 cooling share from the kept reversal years vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) pilot, LANDFIRE floor (article), interannual: engine T = 100 losses vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) pilot, LANDFIRE floor (article), interannual: T = 100 cooling share from the kept reversal years vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) pilot, no floor, process: engine T = 100 losses vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) pilot, no floor, process: T = 100 cooling share from the kept reversal years vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) pilot, no floor, interannual: engine T = 100 losses vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) pilot, no floor, interannual: T = 100 cooling share from the kept reversal years vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) se_australia, no floor, process: engine T = 100 losses vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) se_australia, no floor, process: T = 100 cooling share from the kept reversal years vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) se_australia, no floor, interannual: engine T = 100 losses vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) se_australia, no floor, interannual: T = 100 cooling share from the kept reversal years vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) mediterranean, no floor, process: engine T = 100 losses vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) mediterranean, no floor, process: T = 100 cooling share from the kept reversal years vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) mediterranean, no floor, interannual: engine T = 100 losses vs 30b, max |difference| 0.0e+00 -> PASS
+  (2) mediterranean, no floor, interannual: T = 100 cooling share from the kept reversal years vs 30b, max |difference| 0.0e+00 -> PASS
+  (3/4) soil carbon, S1 T = 100 E[L]: 48.22% vs 12 (07 base) 48.4%, tolerance 0.62 points -> PASS
+  (3/4) soil carbon, S1 T = 100 CoaR95: 61.97% vs 12 (07 base) 62.7%, tolerance 1.47 points -> PASS
+  (3/4) soil carbon, S1 T = 100 CoES95: 65.90% vs 12 (07 base) 66.6%, tolerance 1.57 points -> PASS
+  (3/4) soil carbon, S2 T = 100 E[L]: 79.94% vs 12 (soil S2) 80.0%, tolerance 0.26 points -> PASS
+  (3/4) soil carbon, S2 T = 100 CoaR95: 85.11% vs 12 (soil S2) 85.3%, tolerance 0.61 points -> PASS
+  (3/4) soil carbon, S2 T = 100 CoES95: 86.56% vs 12 (soil S2) 86.8%, tolerance 0.63 points -> PASS
+  (3/4) geological, offshore WR T = 100 E[L]: 0.04% vs 12 (07 base) 0.0%, tolerance 0.05 points -> PASS
+  (3/4) geological, offshore WR T = 100 CoaR95: 0.06% vs 12 (07 base) 0.1%, tolerance 0.05 points -> PASS
+  (3/4) geological, offshore WR T = 100 CoES95: 0.07% vs 12 (07 base) 0.1%, tolerance 0.05 points -> PASS
+  (3/4) geological, onshore PR T = 100 E[L]: 6.90% vs 12 (07 base) 6.9%, tolerance 0.35 points -> PASS
+  (3/4) geological, onshore PR T = 100 CoaR95: 15.51% vs 12 (07 base) 15.4%, tolerance 1.07 points -> PASS
+  (3/4) geological, onshore PR T = 100 CoES95: 18.85% vs 12 (07 base) 19.0%, tolerance 1.42 points -> PASS
+all checks PASS (33)
+run time 686 s

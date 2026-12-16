@@ -1,0 +1,24 @@
+35a - The drought term of the plan's Eq. (11) under the convention lag (34c did it for cur; lag is the article's
+coefficients (posterior mean [95%]), frequency | severity
+  lag mediated: treg -0.211 [-0.377,-0.044]  fwi +0.024 [-0.002,+0.050]  sm +0.011 [-0.012,+0.034] | treg +1.362 [+0.943,+1.780]
+  lag eq11    : treg -0.215 [-0.384,-0.045]  spei -0.039 [-0.080,+0.002] | treg +1.160 [+0.746,+1.574]  spei -0.528 [-0.592,-0.463]
+slope of the yearly pilot mean on treg_lag, per K (HC1 se): fwi +0.736 (0.128), sm -0.570 (0.199), spei -0.274 (0.269)
+rate response to 1 z drier D (eq11 replay): median x1.745
+    engine year 0 (7 cases, 3 s)
+    engine year 25 (7 cases, 75 s)
+    engine year 50 (7 cases, 147 s)
+    engine year 75 (7 cases, 228 s)
+
+  case (lag)                           near med  far med  per K  P(rev)  CoaR95 vs interannual
+  process                                  1.18     1.46  0.094   0.578  0.6164         -34.6%
+  interannual                              3.94   120.69  1.189   0.999  0.9419          +0.0%
+  interannual + fwi/sm co-movement         3.98   125.70  1.199   0.999  0.9428          +0.1%
+  eq11: temperature only                   3.12    52.84  0.984   0.994  0.9163          -2.7%
+  eq11: + CMIP6 dD                         3.36    63.33  1.029   0.996  0.9225          -2.1%
+  eq11: + CMIP6 dD unadjusted              3.50    65.89  1.039   0.996  0.9244          -1.8%
+  eq11: + D co-movement                    3.71    98.38  1.139   0.999  0.9370          -0.5%
+
+check (1) interannual multipliers equal 30b's lag exactly: PASS
+check (2) process and interannual Lc equal 30b's exactly: PASS
+check (3) eq11 fits on the mediated fits' cell-years [[39666, 39666], [17726, 17726]]: PASS
+run time 316 s

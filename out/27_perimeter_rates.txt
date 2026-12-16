@@ -1,0 +1,18 @@
+====================================================================================================
+  MTBS Wildfire in the box: 5,780 perimeters with a date, 31.67 Mha
+  pilot: 1,803 cells, 42 years, 5,752 perimeters; mean annual burned share median 0.0016, mean 0.0064, cells never burned 34.8%
+    perimeter rate vs GFC fire loss 2001-2022  Spearman +0.897  median perim/GFC   0.777  (cells both > 0: 1,128)
+  pilot, against the inputs of the article (1,803 cells):
+    MTBS rate vs LANDFIRE all-fire (ceiling A) Spearman +0.487  median MTBS/allfire   0.131  (cells both > 0: 1,175)
+    MTBS rate vs LANDFIRE stand-replacing (floor) Spearman +0.424  median MTBS/replac   1.321  (cells both > 0: 1,175)
+    MTBS rate vs Cox rate of the article       Spearman +0.869  median MTBS/Cox   0.795  (cells both > 0: 1,175)
+    LANDFIRE all-fire vs Cox rate (reference)  Spearman +0.567  median allfire/Cox  16.306  (cells both > 0: 1,803)
+    LANDFIRE stand-replacing vs Cox rate (reference) Spearman +0.514  median replac/Cox   1.979  (cells both > 0: 1,803)
+====================================================================================================
+  GA Bushfire incl. 1 January: 51,204 perimeters with a date, 38.57 Mha
+  se_australia: 1,431 cells, 34 years, 36,355 perimeters; mean annual burned share median 0.0056, mean 0.0132, cells never burned 6.8%
+    perimeter rate vs GFC fire loss 2001-2022  Spearman +0.689  median perim/GFC   1.446  (cells both > 0: 1,293)
+====================================================================================================
+  EFFIS 2000-2015 (request), >= 30 ha: 11,542 perimeters with a date, 4.80 Mha
+  EFFIS 2016- (public), >= 30 ha: 13,241 perimeters with a date, 4.69 Mha
+  mediterranean: 1,794 cells, 26 years, 22,944 perimeters; mean annual burned share median 0.0005, mean 0.0038, cells never burned 36.1%

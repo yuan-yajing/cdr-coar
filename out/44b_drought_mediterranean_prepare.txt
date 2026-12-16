@@ -1,0 +1,4 @@
+mediterranean: 1,794 cells; season months [6, 7, 8, 9]; weights j=[-2, -1, 0, 1]: [0.0034, 0.1862, 0.6497, 0.0]
+  months read: (1999, 9) .. (2022, 9) (24); cell-months filled with the region median: 0
+  region-mean D_lag 2001-2022 sd 0.51 (cur 0.64); corr of the yearly means cur vs lag 0.966; driest year 2022 (-1.55)
+  CMIP6 SPEI-12 change, 24 models (cell-periods filled 0): 2071-2100 vs 1985-2014 multi-model mean -1.83, range -2.48 .. -1.13, models drier 24/24; used 2035 -0.48, 2085 -1.59

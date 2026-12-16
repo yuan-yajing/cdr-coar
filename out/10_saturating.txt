@@ -1,0 +1,35 @@
+10 - Fuel-limited, saturating temperature response of the fire hazard for the century CoaR (follow-up of 09).
+
+check: 1/FRI_REPLAC recomputed vs out/wu/landfire_hazard.npy, max abs diff 4.3e-18
+LANDFIRE historical rates per cell (%/yr): replacement median 0.45%, 10-90% [0.20, 0.64]; all fires median 4.39%, 10-90% [0.29, 10.03]; all / replacement median 8.8
+article base rate r0 (Cox + replacement floor): median 0.55%, 10-90% [0.20, 2.82]; cells with r0 >= ceiling A: 3%
+ceiling B (warmer analog), 2080s: median 9.50%, 10-90% [4.92, 10.38]; tclim range -8.0 to +10.3 K
+warming (fire season, pilot): 2030s 1.14 K, 2080s 4.03 K
+
+  response                       near med  far med  far p10  far p90 at cap 2080s
+  process (article)                  1.18     1.46     1.14     2.64             
+  interannual, unbounded             2.87    39.82    34.65    53.70             
+  interannual, ceiling A             2.08     4.41     1.24    11.03          55%
+  interannual, ceiling B             2.38    11.49     3.00    18.08          23%
+  detrended, unbounded               2.06    12.64    11.81    14.49             
+  detrended, ceiling A               1.69     3.73     1.22     7.07          29%
+  detrended, ceiling B               1.85     7.27     2.71     9.14           8%
+  trend-implied, unbounded           7.17   886.25   701.49  1543.22             
+  trend-implied, ceiling A           3.11     4.76     1.25    14.34         100%
+  trend-implied, ceiling B           4.24    15.37     3.10    34.65          99%
+  space-for-time, unbounded          1.04     1.17     1.14     1.21             
+
+  response                        P(rev)    E[L]  CoaR95  CoES95 CoaR vs article
+  process (article)                0.578  0.4140  0.6164  0.6701           +0.0%
+  interannual, unbounded           0.990  0.8404  0.9037  0.9181          +46.6%
+  interannual, ceiling A           0.785  0.5934  0.7427  0.7788          +20.5%
+  interannual, ceiling B           0.946  0.7186  0.8434  0.8687          +36.8%
+  detrended, unbounded             0.927  0.7129  0.8308  0.8563          +34.8%
+  detrended, ceiling A             0.749  0.5464  0.7115  0.7519          +15.4%
+  detrended, ceiling B             0.873  0.6310  0.7873  0.8196          +27.7%
+  trend-implied, unbounded         1.000  0.9574  0.9712  0.9749          +57.6%
+  trend-implied, ceiling A         0.807  0.6468  0.7805  0.8112          +26.6%
+  trend-implied, ceiling B         0.981  0.8038  0.8987  0.9158          +45.8%
+  space-for-time, unbounded        0.515  0.3707  0.5721  0.6283           -7.2%
+
+run time 629 s

@@ -1,0 +1,18 @@
+40a - Stand age and topographic wetness of the pilot cells, the two M1 covariates of the plan that the article
+
+GFAD: 1803 pilot cells in 287 GFAD cells; fractions in [0, 1] and summing to <= 1: True; forest fraction 0.000-0.998; cells without forest 14
+DEM: 2173 x 1261 pixels at 30.0 x 30.0 arc-seconds (927 m x 601-790 m); land pixels 1,826,908
+priority flood: 1,826,908 land pixels ordered in 5 s
+accumulation: 19,793 outlet pixels; receivers reached first: True; total area at the outlets / land area - 1 = 4.4e-16
+TWI over land pixels: median 10.37, 5-95% 8.15-16.11; finite: True
+pilot cells: 1803; with a GFAD age 1789; land pixels per cell 116-400 (cells below 300: 48); without a GFAD forest fraction 14
+  age_mean (yr)  min   44.04  5%   57.43  median   70.94  95%   89.65  max  107.79
+  age_young      min    0.05  5%    0.09  median    0.23  95%    0.39  max    0.53
+  gfad_frac      min    0.00  5%    0.20  median    0.70  95%    0.99  max    1.00
+  twi_mean       min    8.54  5%    9.22  median   10.22  95%   12.26  max   15.74
+  twi_sd         min    0.57  5%    1.44  median    1.97  95%    2.87  max    4.00
+  correlation across cells: age_mean vs age_young -0.97, age_mean vs twi_mean -0.21
+
+checks: (1) PASS, (2) PASS, (3) PASS, (4) PASS
+all checks PASS
+run time 6 s

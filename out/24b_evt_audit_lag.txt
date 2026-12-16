@@ -1,0 +1,106 @@
+24b - 24's audit of the severity tail under the lag convention (cox_m1 fire: 30a's lag fits)
+
+severities with a fitted cell mean: 17,726 of the record (0 dropped); gamma shape a = 0.4100
+fitted mean severity across cells: 0.00035 to 0.43737, a spread of 1263x -- this is the heterogeneity that pooling confounds with a heavy tail
+
+A  Pooled against standardised, and the null distribution of the pooled shape
+
+         q |  pooled xi    std xi | null mean           null 95% |                      verdict
+     0.800 |     +0.932    +0.691 |    +0.543 [+0.499, +0.589] |    record heavier than model
+     0.850 |     +0.724    +0.521 |    +0.479 [+0.425, +0.534] |    record heavier than model
+     0.900 |     +0.454    +0.350 |    +0.410 [+0.350, +0.467] | within what pooling alone gives
+     0.925 |     +0.373    +0.265 |    +0.372 [+0.304, +0.441] | within what pooling alone gives
+     0.950 |     +0.283    +0.218 |    +0.333 [+0.256, +0.416] | within what pooling alone gives
+     0.975 |     +0.248    +0.155 |    +0.291 [+0.184, +0.406] | within what pooling alone gives
+
+B  At the threshold script 23 reported (q = 0.95):
+    pooled, clipped at the ceiling      xi +0.199
+    pooled, raw                         xi +0.283
+    pooled, censored likelihood         xi +0.404, beta 0.12972   (a value at the ceiling treated as 'at least 1', which clipping biases downwards)
+    standardised by the fitted cell mean xi +0.218, year-block 95% [+0.100, +0.315]
+    null distribution of the pooled shape when the article's model is true: mean +0.333, 95% [+0.256, +0.416]
+    null distribution of the standardised shape is not needed: standardising removes the mixture, so a gamma would give xi near 0 there by construction
+
+C  The buffer experiment redone with the standardised tail form (the version that is not
+   double-counting the heterogeneity), scored rather than only counted
+
+    standardised threshold 5.028 and GPD scale 5.627 in units of a cell's own mean severity; shape +0.218; exceedance rate 0.0500; raw splice mean 1.456x, divided out
+
+     year  observed |  gamma p95  splice p95   change |  QS gamma  QS splice |  CRPS gam  CRPS spl
+     2011     0.141 |      1.137       1.427   +25.5% |    0.0498     0.0643 |    0.2792    0.2592
+     2012     0.405 |      1.077       1.374   +27.5% |    0.0336     0.0485 |    0.0491    0.0538
+     2013     0.428 |      1.061       1.341   +26.4% |    0.0316     0.0457 |    0.0462    0.0551
+     2014     0.764 |      1.032       1.279   +24.0% |    0.0134     0.0257 |    0.2075    0.2237
+     2015     0.918 |      1.163       1.441   +23.9% |    0.0123     0.0262 |    0.3038    0.3217
+     2016     1.427 |      1.234       1.516   +22.9% |    0.1835     0.0045 |    0.7099    0.7104
+     2017     1.450 |      1.393       1.694   +21.6% |    0.0534     0.0122 |    0.6652    0.6795
+     2018     1.561 |      1.525       1.816   +19.1% |    0.0349     0.0127 |    0.6976    0.7207
+     2019     0.749 |      1.691       2.012   +19.0% |    0.0471     0.0631 |    0.0903    0.1196
+     2020     2.235 |      1.697       2.010   +18.4% |    0.5115     0.2142 |    1.2650    1.2812
+     2021     3.287 |      1.986       2.274   +14.5% |    1.2361     0.9624 |    2.1206    2.1308
+     2022     1.245 |      2.426       2.766   +14.0% |    0.0591     0.0761 |    0.1977    0.2649
+     2023     0.509 |      2.514       2.828   +12.5% |    0.1003     0.1159 |    0.3044    0.2126
+     2024     2.415 |      2.506       2.857   +14.0% |    0.0045     0.0221 |    1.0350    1.1183
+     2025     0.934 |      2.485       2.802   +12.7% |    0.0776     0.0934 |    0.1161    0.1323
+
+Checks
+  at q = 0.95, the pooled shape +0.283 lies INSIDE the null interval [+0.256, +0.416] that the article's own model produces   (so a positive shape is not evidence of misspecification)
+  standardised shape +0.218, year-block 95% [+0.100, +0.315]: excludes zero   (standardising removes the cell-to-cell mixture, so this is the test of the tail form itself)
+  thresholds at which the pooled record exceeds the null: 2 of 6 (0.800, 0.850)   (the two lowest only, where the GPD limit does not apply anyway)
+  with the standardised tail form the buffer changes by +12.5% to +27.5%; script 23's pooled form gave +8.9% to +23.9%, which double-counted the heterogeneity   (so the corrected range is the one to quote, and it is the larger of the two)
+  scored with proper rules rather than counted: quantile score at the buffer level 0.1632 gamma against 0.1191 splice (splice better), CRPS over the whole distribution 0.5392 against 0.5523 (gamma better); coverage was 10/15 against 13/15   (lower score is better; a wider buffer covers more years by construction)
+  the two rules disagree: yes   (if they do, the heavier tail buys calibration in the upper quantile, which is what a buffer is, and pays for it over the rest of the distribution -- the trade-off has to be stated, not resolved by picking the favourable rule)
+
+Verdict on script 23, and what has to change in the article.
+  Script 23's evidence was wrong even though its conclusion survives, which is worth stating in that
+  order. It fitted one GPD to the severities of all 1,803 cells pooled, found a shape of +0.20
+  (clipped) or +0.28 (raw) at the 95th percentile, and read that as evidence that the article's gamma
+  has the wrong tail. But the article's severity model is a
+  gamma whose mean varies by cell over a range of 1263 to one, and a mixture of gammas with
+  different scales is itself heavy-tailed. Simulating from the article's own model and pooling exactly
+  as script 23 did gives a shape of +0.333 with a 95% range of [+0.256, +0.416]: the
+  observed pooled shape sits inside that range, and below its mean. The pooled shape therefore carries
+  no evidence against the gamma.
+  Standardising each severity by the fitted mean of its own cell removes the mixture, and this is the
+  test that does carry information: the shape falls to +0.218, but its year-block interval
+  [+0.100, +0.315] still excludes zero. So the tail is heavier than a gamma -- the conclusion of
+  script 23 is not reversed -- but most of what script 23 measured was the model's own heterogeneity,
+  not a tail defect, and the effect is roughly a third of what it claimed on the shape scale.
+  What this means for the numbers in the article. Script 23's buffer figure of +9 to +24 per cent was
+  obtained the wrong way, by applying a pooled shape on top of cell means that already contain the same
+  heterogeneity. Redone with the standardised shape, which is the quantity that belongs at the cell
+  level, the buffer rises by +13 to +28 per cent -- larger, not smaller, because the standardised tail
+  is applied to every cell rather than diluted across a pooled distribution. So the reported range has
+  to be replaced, and it happens to move against the direction the error would suggest.
+  The scoring rules disagree, and that disagreement is the real result. At the buffer level the splice
+  is better calibrated: the mean quantile score falls from 0.163 to 0.118, driven by the years the
+  gamma's buffer missed (2016, 2020, 2021). Over the whole distribution it is worse: the CRPS rises
+  from 0.538 to 0.551. That is exactly what a heavier tail should do -- it buys accuracy in the upper
+  quantile, which is what a buffer is, and pays for it everywhere else. Coverage alone (10 of 15
+  against 13 of 15) would have hidden the cost, which is why it is not a scoring rule.
+  The honest statement for the article therefore has three parts: the apparent heavy tail of the pooled
+  record is almost entirely the model's own spatial heterogeneity and is no evidence against the gamma;
+  a real but much smaller excess remains once each severity is standardised by its own cell's mean;
+  and carrying that excess into the partial-loss draw improves the buffer's calibration at the 95th
+  percentile while worsening the fit of the rest of the distribution. The century results are untouched
+  either way, because a stand-replacing reversal draws no severity.
+
+Checks of 24b
+  check (1) tclim_L constant per cell; the lag fits cover cells 1..1803: PASS
+  check (2) 9 lines that do not depend on the severity model equal 24's: PASS
+  check (3) lag fits read: 26 of 26: PASS
+
+Summary under lag (the closing verdict above is 24's prose with the cur numbers)
+  quantity                                          lag (24b)               cur (24)
+  gamma shape a                                        0.4100                 0.4100
+  fitted mean severity spread                            1263                   1305
+  standardised xi at q = 0.95                          +0.218                 +0.215
+  standardised xi block 95%                  [+0.100, +0.315]       [+0.093, +0.315]
+  null pooled xi at q = 0.95, mean                     +0.333                 +0.333
+  null pooled xi at q = 0.95, 95%            [+0.256, +0.416]       [+0.249, +0.421]
+  Q95 change, splice over gamma              +12.5% to +27.5%       +12.6% to +27.5%
+  cover gamma / splice                          10/15 / 13/15          10/15 / 13/15
+  buffer / loss gamma / splice                    2.19 / 2.64            2.19 / 2.64
+  quantile score gamma / splice                 0.163 / 0.119          0.163 / 0.118
+  CRPS gamma / splice                           0.539 / 0.552          0.538 / 0.551
+  thresholds, standardised xi and null 95% by q (lag): 0.800 +0.691 [+0.499, +0.589] above; 0.850 +0.521 [+0.425, +0.534] above; 0.900 +0.350 [+0.350, +0.467] inside; 0.925 +0.265 [+0.304, +0.441] inside; 0.950 +0.218 [+0.256, +0.416] inside; 0.975 +0.155 [+0.184, +0.406] inside

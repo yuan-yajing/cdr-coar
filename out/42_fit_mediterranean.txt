@@ -1,0 +1,17 @@
+42 - The copula families of 39 in the century simulation. 39 compares the t, Gaussian, Clayton, Gumbel
+
+region mediterranean: 1794 cells, hierarchy of 8 levels (blocks of 2^k x 2^k cells), 11503 pairs of 39; pairs by level: 1: 368, 2: 969, 3: 1316, 4: 1548, 5: 1657, 6: 2592, 7: 1826, 8: 1227
+
+  family             logCL vs 39 dist       start restarts last gain |score|  level values (rho for t and Gauss, tau otherwise), level 1 first
+  t-block        -218664.3      -85.2   -218669.3        1    0.0000   0.002  0.524 0.425 0.330 0.296 0.236 0.109 0.062 0.062
+  gauss-block    -218967.9     -108.4   -218976.3        1    0.0000   0.003  0.560 0.471 0.388 0.349 0.276 0.159 0.126 0.126
+  clayton        -218920.9     -111.0   -218931.5        1    0.0000   0.002  0.456 0.397 0.326 0.309 0.243 0.142 0.087 0.087
+  gumbel         -218855.3      -83.9   -218863.5        1    0.0000   0.006  0.302 0.240 0.191 0.167 0.131 0.081 0.081 0.081
+  s-clayton      -219032.3      -77.1   -219040.2        1    0.0000   0.007  0.258 0.205 0.169 0.147 0.113 0.073 0.073 0.073
+  s-gumbel       -218832.9     -111.9   -218841.9        1    0.0000   0.004  0.430 0.361 0.297 0.273 0.217 0.129 0.094 0.094
+
+  logCL of the block fits relative to the t-block: gauss-block -303.6, clayton -256.6, gumbel -191.0, s-clayton -368.0, s-gumbel -168.6
+  (39's distance fits, relative to the t: gauss -280.4, clayton -230.8, gumbel -192.3, s-clayton -376.1, s-gumbel -141.9)
+
+check (5) block fits at a maximum: last restart gain at most 0.0000 (< 0.01), largest score component 0.007 (< 1): PASS
+run time 4230 s

@@ -1,0 +1,7 @@
+(1) categories from 28a's records vs 130's input: 0 of 39666 cell-years differ
+(2) pair sample of seed 130 equals the article's (I, J): True; max |d - article d| 0.0e+00 km
+(3) logCL at the article's theta, every nu:
+    130 input    max relative difference from the article's logCL 0.0e+00
+    28a records  max relative difference from the article's logCL 0.0e+00
+effect of shrinking the margins to the regional mean (new regions) instead of the state mean, at the article's theta: logCL change by nu 2: -1031.5, 3: -1052.9, 4: -1065.8, 6: -1079.5, 8: -1086.6, 12: -1094.0, 20: -1096.4, 40: -1104.5, inf: -1109.1; best nu 3 (article 3)
+interface check: PASS

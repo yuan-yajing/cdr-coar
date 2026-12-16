@@ -1,0 +1,129 @@
+23 - Extreme-value tail of the severity distribution (the plan's M3), and what it does to the century CoaR.
+
+pilot record 2001-2022: 39,666 cell-years, 17,726 with a fire loss above 1e-4 (44.7%); largest severity 2.2855
+26 of them exceed the physical ceiling 1.0 (up to 2.285), in 9 distinct fire seasons: the GFC loss area attributed to fire and the treecover2000 baseline that normalizes it are different products, so their ratio can exceed one.
+The main fit truncates at 1; the raw record is fitted too, and both are reported.
+
+  Threshold diagnostics, truncated at 1 (n = 17726 severities)
+         q        u    n>u  mean exc      se |      xi     beta mod.scale
+     0.500  0.00139   8863   0.03926 0.00113 |  +1.461  0.00412   0.00208
+     0.600  0.00240   7090   0.04794 0.00139 |  +1.399  0.00616   0.00280
+     0.700  0.00443   5318   0.06160 0.00181 |  +1.269  0.01075   0.00513
+     0.750  0.00625   4432   0.07193 0.00212 |  +1.129  0.01610   0.00905
+     0.800  0.00948   3545   0.08634 0.00257 |  +0.922  0.02666   0.01791
+     0.850  0.01695   2659   0.10657 0.00325 |  +0.708  0.04505   0.03304
+     0.900  0.03524   1773   0.13786 0.00443 |  +0.422  0.08495   0.07010
+     0.925  0.05849   1330   0.15716 0.00542 |  +0.324  0.10954   0.09059
+     0.950  0.10149    887   0.18326 0.00706 |  +0.199  0.14810   0.12786
+     0.975  0.20869    444   0.21436 0.01052 |  +0.062  0.20135   0.18850
+
+  Threshold diagnostics, raw record (n = 17726 severities)
+         q        u    n>u  mean exc      se |      xi     beta mod.scale
+     0.500  0.00139   8863   0.04022 0.00125 |  +1.463  0.00411   0.00208
+     0.600  0.00240   7090   0.04915 0.00154 |  +1.402  0.00615   0.00278
+     0.700  0.00443   5318   0.06322 0.00201 |  +1.274  0.01073   0.00508
+     0.750  0.00625   4432   0.07387 0.00237 |  +1.135  0.01604   0.00895
+     0.800  0.00948   3545   0.08876 0.00288 |  +0.932  0.02651   0.01768
+     0.850  0.01695   2659   0.10980 0.00368 |  +0.724  0.04459   0.03231
+     0.900  0.03524   1773   0.14270 0.00511 |  +0.454  0.08313   0.06712
+     0.925  0.05849   1330   0.16361 0.00636 |  +0.373  0.10598   0.08416
+     0.950  0.10149    887   0.19293 0.00855 |  +0.283  0.14008   0.11139
+     0.975  0.20869    444   0.23368 0.01383 |  +0.248  0.17764   0.12588
+
+  Selected threshold: q = 0.950, u = 0.10149, 887 exceedances (2.24% of all cell-years)
+    NO threshold on the grid passes the stability rule: xi falls monotonically from +1.46 at q = 0.50 to +0.06 at q = 0.975, so there is no GPD regime over most of the range.
+    This is a finding, not a fitting difficulty. The record mixes thousands of cell-years in which
+    a fire clipped the edge of a cell with a few hundred in which it removed the stand, so its bulk
+    is not a tail at all and no single Pareto shape describes both. The 0.95 quantile is used as the
+    conventional fallback, and the table above is the sensitivity to that choice.
+
+  GPD fit, truncated at 1: xi +0.1994, beta 0.14810, 887 exceedances
+    profile-likelihood 95% interval for xi: [+0.114, +0.294]  (naive, cell-years treated as independent)
+    year-block bootstrap 95% interval for xi: [+0.077, +0.330] from 2000 resamples of the 22 fire seasons
+    the block interval is 1.4 times the naive one, which is the cost of the spatial dependence within a fire season
+    gamma on the same exceedances: shape 0.8001, scale 0.22906
+          q        GPD      gamma
+      0.900    0.53425    0.54710
+      0.990    1.21910    1.04751
+      0.999    2.30292    1.55799
+    P(severity > 1.000), the largest observed: GPD 0.0187, gamma 0.0124
+
+  GPD fit, raw record: xi +0.2826, beta 0.14008, 887 exceedances
+    profile-likelihood 95% interval for xi: [+0.203, +0.373]  (naive, cell-years treated as independent)
+    year-block bootstrap 95% interval for xi: [+0.163, +0.424] from 2000 resamples of the 22 fire seasons
+    the block interval is 1.5 times the naive one, which is the cost of the spatial dependence within a fire season
+    gamma on the same exceedances: shape 0.7610, scale 0.25351
+          q        GPD      gamma
+      0.900    0.55597    0.57628
+      0.990    1.42714    1.12375
+      0.999    3.09707    1.68479
+    P(severity > 2.285), the largest observed: GPD 0.00255, gamma 8.73e-05
+
+  Century effect: the regional annual loss with the spliced severity against the article's gamma
+    (hazard, t copula, severity-depth binding and random numbers as in script 08a; the splice is
+     normalised to unit mean and given the article's own fitted cell means, so only the form of the
+     distribution differs; both capped at 1; K = 10,000 per year)
+    threshold 4.932 and GPD scale 7.197 in units of the record's mean severity (0.02058); raw splice mean 1.658 x the gamma's, divided out
+
+     year  observed |  gamma p95  splice p95   change |  gamma p99  splice p99   change
+     2011     0.141 |      1.138       1.370   +20.5% |      1.808       2.709   +49.8%
+     2012     0.405 |      1.075       1.332   +23.9% |      1.719       2.614   +52.0%
+     2013     0.428 |      1.059       1.301   +22.8% |      1.751       2.750   +57.1%
+     2014     0.764 |      1.033       1.235   +19.6% |      1.710       2.703   +58.1%
+     2015     0.918 |      1.167       1.396   +19.6% |      1.873       3.066   +63.8%
+     2016     1.427 |      1.232       1.460   +18.5% |      1.933       2.964   +53.3%
+     2017     1.450 |      1.396       1.633   +17.0% |      2.299       3.521   +53.2%
+     2018     1.561 |      1.524       1.748   +14.7% |      2.380       3.565   +49.8%
+     2019     0.749 |      1.694       1.953   +15.3% |      2.687       3.823   +42.3%
+     2020     2.235 |      1.702       1.955   +14.9% |      2.773       4.272   +54.1%
+     2021     3.287 |      1.992       2.206   +10.7% |      3.098       4.321   +39.5%
+     2022     1.245 |      2.431       2.684   +10.4% |      3.788       5.227   +38.0%
+     2023     0.509 |      2.515       2.739    +8.9% |      4.031       5.567   +38.1%
+     2024     2.415 |      2.510       2.763   +10.1% |      4.147       5.741   +38.4%
+     2025     0.934 |      2.489       2.712    +9.0% |      3.884       5.220   +34.4%
+
+Checks
+  tail heavier than exponential (xi > 0) on the year-block interval: yes   (xi +0.199, block 95% [+0.077, +0.330]; xi > 0 is a power-law tail, xi = 0 exponential, xi < 0 bounded)
+  the block interval is wider than the naive one: yes   (it must be: a fire season hits many cells, so cell-years are not independent replicates)
+  shape drifts monotonically down with the threshold: yes, +1.46 to +0.06   (so the stability rule finds no threshold; the bulk of the severity record is not a tail, and the 0.95 quantile is a convention, not a fitted choice)
+  the gamma the article fits understates the largest observed event: P(> 1.000) is 0.019 under the GPD against 0.012 under the gamma, a factor of 1.51
+  truncating at the physical ceiling matters: xi +0.199 truncated against +0.283 raw   (reported both ways rather than choosing silently)
+  effect on the 95th percentile of the regional annual loss, the quantity the buffer test reports: +8.9% to +23.9% over the 15 test years (99th percentile +34.4% to +63.8%)
+  retrospective coverage of the 95% buffer: gamma 10/15 years (67%), splice 13/15 (87%), against the nominal 95%   (the heavier tail recovers most of the missing coverage; the gamma's under-coverage is already disclosed in Supplementary Note 6 as 7 of 12 test years, which this reproduces, so the finding is the cause of a known shortfall, not a new one)
+  gamma arm reproduces script 08a's coverage for the same variant: 7/12 test years against 08a's 7/12: yes
+    years the gamma buffer failed to cover: 2016, 2017, 2018, 2020, 2021; the splice: 2020, 2021
+    mean buffer over the observed loss: gamma 2.19x, splice 2.55x   (so the gain in coverage is paid for with a larger buffer, which is the trade-off the article's buffer-rate discussion is about)
+
+Answer to the plan's M3.
+  The splice was fitted as the plan specifies and the tail is genuinely heavier than exponential: the
+  shape is +0.199 with a year-block 95% interval of [+0.077, +0.330], entirely above
+  zero, so a gamma -- which is what the article fits for severity -- has the wrong tail form. The
+  gamma puts 0.012 on exceeding the largest observed severity against 0.019
+  under the GPD.
+  Where it bites, and where it cannot. The century CoaR rests on a stand-replacing reversal: a reverted
+  cell loses its whole stock, so no severity distribution enters it and the tail cannot change it. That
+  is why M3 was never needed for the headline number, and the plan's own motivation for the splice --
+  extending a resampled record beyond its largest event -- does not apply, because the article does not
+  resample severities for the century result.
+  But it bites where severity is actually used. In the retrospective buffer test the partial-loss draw
+  is a severity draw, and replacing the gamma with the splice raises the 95% buffer by 9 to 24 per cent
+  and the 99% buffer by 34 to 64 per cent. The buffer test has observations to be judged against, so
+  this can be scored rather than argued: the gamma's 95% buffer covers 10 of the 15 years and the
+  splice covers 13, against a nominal 95%.
+  To be precise about what this does and does not revise, because the article already reports part of
+  it. Supplementary Note 6 discloses the under-coverage of the partial-loss variants (7 of 12 test
+  years in the output of script 08a, which this script reproduces exactly), and separately reports that
+  the binary semantics cover 11 or 12 of 12. So the shortfall is not a new discovery; what is new is
+  its cause and its remedy. The article attributes the partial-loss under-coverage to the severity
+  model only implicitly; here the gamma tail is shown to be the cause, by fitting the alternative the
+  plan asks for and recovering most of the missing coverage with it. That is a diagnosis of a known
+  weakness, not the discovery of an unknown one, and it should be presented as such.
+  The severity elasticity is the second place, and there the implication is a caveat rather than a
+  correction: the +1.06 per K is a conditional mean, which a heavy tail distorts less than it distorts a
+  quantile, but its standard error is computed under a distribution the record rejects.
+  Honest limits of this fit. No threshold on the grid passes a stability rule, so the 0.95 quantile is
+  a convention; the shape at the 0.975 quantile is +0.062 against +0.199 at 0.95, and that spread
+  is as large as the confidence interval. The record has 22 fire seasons, so the block bootstrap has 22
+  independent units however many cell-years it contains. And 26 cell-years exceed the physical ceiling
+  of 1 because loss area and canopy baseline come from different products; the fit is reported with and
+  without truncation, and the raw version is the heavier of the two.

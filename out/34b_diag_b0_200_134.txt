@@ -1,0 +1,16 @@
+       name summary_mean summary_sd ga_mean improved_mean n_configs
+b0       b0    -5.143922   0.153311      NA            NA         1
+tclim tclim     0.054025   0.022195      NA            NA         1
+treg   treg     0.687458   0.226897      NA            NA         1
+tloc   tloc     0.164615   0.032853      NA            NA         1
+fwic   fwic     0.526828   0.096538      NA            NA         1
+smc     smc     0.150110   0.053116      NA            NA         1
+trend trend     0.626006   0.227137      NA            NA         1
+      smp_improved    smp_ga z_improved     z_ga
+b0       -5.090612 -5.166579    4.91757 -2.09000
+tclim     0.053416  0.053212   -0.38774 -0.51786
+treg      0.691484  0.691092    0.25095  0.22649
+tloc      0.168304  0.168448    1.58806  1.65012
+fwic      0.531804  0.552388    0.72897  3.74448
+smc       0.150953  0.159377    0.22452  2.46732
+trend     0.614720  0.614653   -0.70266 -0.70685

@@ -1,0 +1,53 @@
+20 - Global map of the century CoaR of a single-cell afforestation contract (new script; nothing existing is edited).
+
+contracted cooling per unit binf = 3.38e-14; lost share of a reversal in year 0 1.0000, year 50 0.6551, year 90 0.1237
+grid 272 x 720 at 0.5 deg = 195,840 cells; forest cells (mean cover > 10 %): 30,180; of these 0 have no biome and are pooled as unclassified
+ISIMIP3b SSP3-7.0 fire multipliers sampled to the grid; 1,760 forest cells had none and took the biome median; far multiplier median over forest 1.49 (10-90% 1.00-2.96)
+
+Century risk of an afforestation contract per 0.5-degree cell, 100 years, SSP3-7.0 (shares of the contracted quantity, %). Medians over the cells of each biome:
+  E[cool] and E[mass] are the expected lost shares of contracted cooling and stock; Co/Ca is their
+  ratio (the cooling discount of Proposition 1); CoaR1/CoES1 are for ONE contract on the cell;
+  CoaR_div is for a portfolio spread over many cells of the region (conditional on the shared
+  climate multiplier at its 95% quantile).
+         biome    cells  rate %/yr  mult far  E[cool]  E[mass]  Co/Ca   CoaR1   CoES1  CoaR_div
+             1    5,287      0.005      1.38      0.4      0.7   0.57     0.0     8.2       0.7
+             2    1,281      0.009      1.19      0.6      1.1   0.59     0.0    12.6       1.0
+             3      446      0.014      1.29      1.0      1.8   0.58     0.0    20.7       1.6
+             4    4,920      0.002      1.51      0.2      0.3   0.56     0.0     3.7       0.3
+             5    1,956      0.034      1.71      3.4      6.1   0.55    21.5    65.2       5.3
+             6    9,480      0.194      1.92     16.7     28.8   0.58    92.2    97.2      25.2
+             7    3,598      0.005      1.22      0.4      0.6   0.59     0.0     7.1       0.6
+             8    1,291      0.019      1.28      1.5      2.6   0.58     0.0    29.5       2.3
+             9      510      0.025      1.30      2.1      3.7   0.57     0.0    42.2       3.3
+            10      300      0.027      1.33      2.0      3.4   0.58     0.0    39.3       3.1
+            11      629      0.047      1.49      3.9      6.7   0.58    30.2    73.1       6.1
+            12      395      0.190      2.07     18.2     31.2   0.58    92.8    97.5      27.3
+            13       68      0.038      1.22      2.4      4.1   0.60     0.0    48.3       3.8
+            14       19      0.015      1.00      0.9      1.4   0.63     0.0    17.8       1.4
+           all   30,180      0.033      1.49      2.8      4.8   0.58     0.0    55.3       4.4
+
+  area-weighted means over forest: E[cool] 10.6 %, CoaR_div 14.1 %
+  CoaR_div distribution over cells: 10th 0.2 %, median 4.4 %, 90th 64.9 %
+  share of forest cells whose CoaR_div exceeds 50 % of the contracted cooling: 14.2 % (weighted 10.5 %)
+  the cooling discount E[cool]/E[mass] over forest: median 0.594, 10-90% 0.550-0.685
+
+check against the article: the 1,803 pilot cells of the article fall on 236 cells of this grid; 109 of them land on cells this map does not call forest (0.5-degree cells averaging below 10 % canopy cover).
+  this map on those cells : rate median 0.359 %/yr, E[cooling loss] 25.1 %, CoaR_div 36.8 %
+  the article, process response, 1,803 cells at 1/6 degree: rate median 0.553 %/yr (Cox fit raised to the
+  LANDFIRE replacement-fire floor), E[cooling loss] 41.4 %, CoaR 61.6 %, CoES 67.0 %
+  Three things make this map lower, and only the first two are about the inputs:
+  (i)   the LANDFIRE replacement-fire floor, which lifts the article's rate median from 0.21 to
+        0.55 %/yr, has no global equivalent and is replaced here by half the biome median;
+  (ii)  a 0.5-degree cell averages 36 cells of 1/12 degree, so the fire-prone cells that dominate the
+        pilot are diluted into their neighbours;
+  (iii) the two risk measures are not the same functional. The article's CoaR is that of a portfolio of
+        1,803 cells coupled by a t copula with three degrees of freedom, whose tail dependence makes
+        bad years hit many cells at once; CoaR_div assumes the cells are independent once the shared
+        climate multiplier is fixed, which removes that tail dependence. Part of the gap is therefore
+        the dependence model and not the hazard.
+  The map is a LOWER bound on the hazard and on the risk. It cannot replace the regional analyses: it
+  carries no observed temperature response (the multipliers here are the process models of ISIMIP3b),
+  no fuel ceiling, no severity model and no dependence, which is to say none of the quantities the
+  article's central claims rest on.
+
+run time 6 s

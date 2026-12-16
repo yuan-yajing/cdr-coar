@@ -1,0 +1,67 @@
+[lag convention for fire: 36_estimators_lag.py] 05c - Fair comparison: parametric Cox with disturbance history (cox_hist) against xgb_rich, and the direction of
+
+History coefficients (posterior mean [95% interval]; per unit of z = log10(1 + 1e4 h), 2001-2022 fits):
+  response   term                       cox_hist           + cell frailty
+  ev_fire    zh1_fire    +0.591 [+0.554, +0.628]  +0.592 [+0.554, +0.631]
+  ev_fire    zh3_fire    +0.031 [-0.009, +0.071]  +0.045 [+0.004, +0.086]
+  ev_fire    zhc_fire    +0.199 [+0.158, +0.239]  -0.016 [-0.064, +0.032]
+  ev_fire    zh1_other   -0.072 [-0.172, +0.028]  -0.070 [-0.173, +0.032]
+  ev_fire    zh3_other   +0.104 [+0.019, +0.190]  +0.131 [+0.043, +0.219]
+  ev_fire    zhc_other   -0.068 [-0.123, -0.013]  -0.102 [-0.168, -0.036]
+  ev_fire    sd: year 0.30 -> 0.25, cell frailty 0.55; SPDE sd 1.73 -> 1.95; mlik -14756 -> -14576
+  sev_fire   zh1_fire    +0.611 [+0.562, +0.661]  +0.650 [+0.601, +0.699]
+  sev_fire   zh3_fire    +0.003 [-0.062, +0.068]  +0.107 [+0.041, +0.172]
+  sev_fire   zhc_fire    -0.331 [-0.399, -0.264]  -0.845 [-0.918, -0.773]
+  sev_fire   zh1_other   +0.006 [-0.126, +0.138]  +0.026 [-0.107, +0.158]
+  sev_fire   zh3_other   +0.027 [-0.093, +0.147]  +0.008 [-0.114, +0.130]
+  sev_fire   zhc_other   -0.274 [-0.348, -0.199]  -0.344 [-0.434, -0.253]
+  sev_fire   sd: year 0.60 -> 0.73, cell frailty 0.82; SPDE sd 1.18 -> 1.26; mlik 71514 -> 71809
+  ev_other   zh1_fire    +0.193 [+0.125, +0.261]  +0.196 [+0.127, +0.264]
+  ev_other   zh3_fire    -0.000 [-0.080, +0.079]  +0.016 [-0.064, +0.096]
+  ev_other   zhc_fire    -0.176 [-0.241, -0.111]  -0.189 [-0.263, -0.114]
+  ev_other   zh1_other   +0.653 [+0.547, +0.760]  +0.665 [+0.557, +0.774]
+  ev_other   zh3_other   +0.322 [+0.214, +0.429]  +0.353 [+0.243, +0.464]
+  ev_other   zhc_other   +0.544 [+0.457, +0.631]  +0.034 [-0.070, +0.139]
+  ev_other   sd: year 0.37 -> 0.35, cell frailty 0.69; SPDE sd 1.12 -> 1.32; mlik -11029 -> -10978
+  sev_other  zh1_fire    +0.015 [-0.046, +0.077]  +0.026 [-0.035, +0.086]
+  sev_other  zh3_fire    +0.060 [-0.012, +0.133]  +0.051 [-0.022, +0.123]
+  sev_other  zhc_fire    -0.034 [-0.092, +0.024]  -0.017 [-0.079, +0.044]
+  sev_other  zh1_other   +0.307 [+0.212, +0.402]  +0.289 [+0.194, +0.383]
+  sev_other  zh3_other   +0.170 [+0.067, +0.273]  +0.157 [+0.055, +0.260]
+  sev_other  zhc_other   +0.037 [-0.042, +0.117]  -0.101 [-0.184, -0.017]
+  sev_other  sd: year 0.23 -> 0.20, cell frailty 0.38; SPDE sd 0.61 -> 0.52; mlik 32521 -> 32579
+
+fire, out of sample 2016-2022, cox_hist:
+  mode           AUC     BSS  logloss | rho cells pred/obs MSE skill
+  conditional  0.896  +0.461   0.4247 |     0.827     0.48    -0.031
+  plug-in      0.898  +0.446   0.4449 |     0.814     0.27    +0.014
+  replay       0.898  +0.434   0.4518 |     0.814     0.24    +0.012
+  calibration by quintile of the predicted cell rate (replay, Q1..Q5, 1 = calibrated): 0.61 1.61 1.71 2.00 0.74
+
+other, out of sample 2016-2022, cox_hist:
+  mode           AUC     BSS  logloss | rho cells pred/obs MSE skill
+  conditional  0.779  +0.015   0.3002 |     0.577     1.66    +0.341
+  plug-in      0.784  -0.043   0.3102 |     0.586     1.97    +0.332
+  replay       0.784  -0.109   0.3238 |     0.586     2.37    +0.256
+  calibration by quintile of the predicted cell rate (replay, Q1..Q5, 1 = calibrated): 0.79 1.40 2.25 1.70 0.86
+
+Per-cell rates, fitted on 2001-2022 (pilot mean; Spearman with the observed cell mean; share of cells below the LANDFIRE floor):
+  cox_paper plug-in  fire 8.97e-03 (rho 0.946, below floor 60%), other 1.21e-04 (rho 0.805)
+  cox_paper replay   fire 8.96e-03 (rho 0.946, below floor 60%), other 1.21e-04 (rho 0.805)
+  xgb_rich  replay   fire 6.97e-03 (rho 0.952, below floor 50%), other 1.02e-04 (rho 0.907)
+  cox_hist  replay   fire 1.11e-02 (rho 0.944, below floor 59%), other 1.19e-04 (rho 0.848)
+check: SSP3-7.0 path of the article rates vs the pilot model of script 90: fire max|dH| 0.00e+00, other 0.00e+00
+check: engine losses of the cases shared with 05 identical (max abs diff 0.0e+00)
+
+Effect on the pilot (uniform afforestation, SSP3-7.0, 100 yr, K = 4000 common random numbers):
+  model     rates    floor  P(rev)    E[L]  CoaR95  CoES95  vs article (SE)  vs cox_paper replay (SE)
+  cox_paper plug-in  True    0.578  0.4140  0.6164  0.6701     +0.0% (0.0)            +0.0% (0.0)
+  cox_paper replay   True    0.579  0.4140  0.6164  0.6701     +0.0% (0.0)            +0.0% (0.0)
+  xgb_rich  replay   True    0.587  0.4076  0.6212  0.6755     +0.8% (0.3)            +0.8% (0.3)
+  cox_hist  replay   True    0.584  0.4219  0.6207  0.6744     +0.7% (0.2)            +0.7% (0.2)
+  cox_paper plug-in  False   0.402  0.3007  0.4226  0.4640    -31.4% (0.3)            -0.0% (0.0)
+  cox_paper replay   False   0.402  0.3007  0.4227  0.4640    -31.4% (0.3)            +0.0% (0.0)
+  xgb_rich  replay   False   0.450  0.3206  0.4697  0.5153    -23.8% (0.3)           +11.1% (0.3)
+  cox_hist  replay   False   0.415  0.3137  0.4358  0.4775    -29.3% (0.3)            +3.1% (0.2)
+
+run time 313 s

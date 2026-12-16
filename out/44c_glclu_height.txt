@@ -1,0 +1,21 @@
+44c - Canopy height in 2000 on the cells of south-east Australia and the Mediterranean (data step of 44d): the
+  20S_140E.tif: tree pixels 140,972,902, mean height 9.71 m, 26 s
+  20S_150E.tif: tree pixels 146,369,669, mean height 14.21 m, 50 s
+  30S_140E.tif: tree pixels 224,148,679, mean height 14.13 m, 76 s
+  30S_150E.tif: tree pixels 99,026,567, mean height 17.70 m, 100 s
+  40N_000E.tif: tree pixels 40,213,407, mean height 7.33 m, 124 s
+  40N_010E.tif: tree pixels 18,244,670, mean height 12.67 m, 150 s
+  40N_010W.tif: tree pixels 102,516,929, mean height 6.34 m, 187 s
+  40N_020E.tif: tree pixels 110,220,451, mean height 10.17 m, 222 s
+  40S_140E.tif: tree pixels 82,062,503, mean height 17.03 m, 256 s
+  50N_000E.tif: tree pixels 384,730,871, mean height 16.55 m, 300 s
+  50N_010E.tif: tree pixels 445,324,923, mean height 18.45 m, 342 s
+  50N_010W.tif: tree pixels 186,440,721, mean height 10.71 m, 374 s
+  50N_020E.tif: tree pixels 459,104,526, mean height 17.31 m, 414 s
+se_australia: 1,431 cells; in a tile 1431, with tree pixels 1431 -> PASS
+  pooled mean canopy height of tree pixels 16.85 m; share > 25 m 11.8%; cell means: median 16.0 m, 10-90% 10.1-21.8 m
+mediterranean: 1,794 cells; in a tile 1794, with tree pixels 1794 -> PASS
+  pooled mean canopy height of tree pixels 10.55 m; share > 25 m 1.0%; cell means: median 9.2 m, 10-90% 6.0-15.1 m
+
+check: PASS
+run time 414 s

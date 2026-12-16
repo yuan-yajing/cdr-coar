@@ -1,0 +1,36 @@
+45 - The century CoaR under SSP2-4.5 and SSP5-8.5 separately. Nothing existing is edited.
+se_australia: 1,431 cells; base rate no floor; convention lag; K = 4000, seed 131, exact event test
+checks
+  (1) main-run warming from the per-pathway pieces: max relative difference 9.2e-08 -> PASS
+  (2) sigma table vs 30b's SIGMA |difference| 0.0e+00; geometric mean of the pathways' other-disturbance multipliers vs 30b's: max relative difference 0.0e+00 -> PASS
+  (3) replay at the main warming vs 30b's multipliers: max relative difference 0.0e+00 -> PASS
+  engine pass main: sigma (0.19, 0.255) (10 s)
+  engine pass SSP2-4.5: sigma (0.19, 0.24) (116 s)
+  engine pass SSP5-8.5 (a): sigma (0.19, 0.27) (213 s)
+  engine pass SSP5-8.5 (b): sigma (0.23, 0.27) (310 s)
+  (4) main pass vs 30b: process identical True; realizations that differ interannual 0, detrended 0, trend-implied 0, space-for-time 0 of 4000 -> PASS
+
+warming (K, relative to 2001-2022): global annual mean of the Atlas models | the cells' annual mean | the cells' fire season
+  ssp245: 2030s 0.62 | 0.62 | 0.66 (18 models); 2080s 1.82 | 1.79 | 1.90 (18 models)
+  ssp585: 2030s 0.77 | 0.69 | 0.69 (18 models); 2080s 3.46 | 3.47 | 3.70 (18 models)
+  main (mean of the two): 2030s 0.68, 2080s 2.80 (fire season)
+2080s cell-median fire multiplier: interannual 40.52 / 224.98 / 1213.66; detrended 14.50 / 50.58 / 173.76; trend-implied 14225.42 / 1117818.35 / 86764633.29; space-for-time 0.80 / 0.71 / 0.64  (SSP2-4.5 / main / SSP5-8.5)
+2080s cell-median other-disturbance multiplier: SSP2-4.5 1.76, main 1.85, SSP5-8.5 2.05; process fire: SSP3-7.0 1.31, SSP5-8.5 1.38
+
+Century CoaR95 (share of contracted cooling), uniform afforestation, 100 yr; se_australia, lag; change vs main in %, with its bootstrap s.e. (same resamples for both)
+  response                        main |               SSP2-4.5 |           SSP5-8.5 (a) |           SSP5-8.5 (b)
+  process                       0.5433 |                     -- |                     -- |  0.5422   -0.2% (0.3)
+  interannual                   0.9231 |  0.8407   -8.9% (0.1) |  0.9574   +3.7% (0.1) |  0.9578   +3.8% (0.1)
+  detrended                     0.8458 |  0.7548  -10.8% (0.2) |  0.9096   +7.5% (0.1) |  0.9114   +7.8% (0.1)
+  trend-implied                 0.9881 |  0.9856   -0.2% (0.0) |  0.9885   +0.0% (0.0) |  0.9886   +0.1% (0.0)
+  space-for-time                0.4966 |  0.5012   +0.9% (0.2) |  0.4930   -0.7% (0.2) |  0.4927   -0.8% (0.3)
+
+  P(rev) and E[L] (main / SSP2-4.5 / SSP5-8.5 (a) / SSP5-8.5 (b)):
+  process                      0.472 0.3499  --  --  0.470 0.3442
+  interannual                  0.996 0.8876  0.922 0.7522  1.000 0.9423  1.000 0.9421
+  detrended                    0.938 0.7644  0.811 0.6285  0.992 0.8679  0.991 0.8671
+  trend-implied                1.000 0.9815  1.000 0.9780  1.000 0.9821  1.000 0.9821
+  space-for-time               0.389 0.2927  0.400 0.2983  0.380 0.2876  0.378 0.2867
+
+checks: PASS
+run time 414 s

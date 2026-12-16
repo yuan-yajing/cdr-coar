@@ -1,0 +1,42 @@
+45 - The century CoaR under SSP2-4.5 and SSP5-8.5 separately. Nothing existing is edited.
+pilot: 1,803 cells; base rate LANDFIRE floor (article); convention lag; K = 4000, seed 131, exact event test
+checks
+  (1) main-run warming from the per-pathway pieces: max relative difference 3.4e-08 -> PASS
+  (2) sigma table vs 30b's SIGMA |difference| 0.0e+00; geometric mean of the pathways' other-disturbance multipliers vs 30b's: max relative difference 0.0e+00 -> PASS
+  (3) replay at the main warming vs 30b's multipliers: max relative difference 0.0e+00 -> PASS
+  engine pass main: sigma (0.31, 0.44) (10 s)
+  engine pass SSP2-4.5: sigma (0.31, 0.43) (410 s)
+  engine pass SSP5-8.5 (a): sigma (0.31, 0.45) (735 s)
+  engine pass SSP5-8.5 (b): sigma (0.36, 0.45) (1058 s)
+  (4) main pass vs 30b: process identical True; realizations that differ interannual 0, detrended 0, trend-implied 0, space-for-time 0 of 4000; ceiling A vs 10_saturating_lag max |difference| 2.3e-05 (printed to 4 decimals) -> PASS
+
+warming (K, relative to 2001-2022): global annual mean of the Atlas models | the cells' annual mean | the cells' fire season
+  ssp245: 2030s 0.62 | 0.79 | 1.08 (18 models); 2080s 1.82 | 2.37 | 2.77 (18 models)
+  ssp585: 2030s 0.77 | 0.99 | 1.21 (18 models); 2080s 3.46 | 4.31 | 5.28 (18 models)
+  main (mean of the two): 2030s 1.14, 2080s 4.03 (fire season)
+2080s cell-median fire multiplier: interannual 27.41 / 120.69 / 525.17; detrended 14.03 / 46.32 / 152.33; trend-implied 82.22 / 573.47 / 3919.93; space-for-time 1.11 / 1.16 / 1.22; interannual, ceiling A 4.24 / 4.64 / 4.75; detrended, ceiling A 3.79 / 4.42 / 4.67; trend-implied, ceiling A 4.60 / 4.75 / 4.77  (SSP2-4.5 / main / SSP5-8.5)
+2080s cell-median other-disturbance multiplier: SSP2-4.5 2.03, main 2.23, SSP5-8.5 2.42; process fire: SSP3-7.0 1.46, SSP5-8.5 1.55
+
+Century CoaR95 (share of contracted cooling), uniform afforestation, 100 yr; pilot, lag; change vs main in %, with its bootstrap s.e. (same resamples for both)
+  response                        main |               SSP2-4.5 |           SSP5-8.5 (a) |           SSP5-8.5 (b)
+  process                       0.6164 |                     -- |                     -- |  0.6276   +1.8% (0.3)
+  interannual                   0.9419 |  0.8973   -4.7% (0.1) |  0.9621   +2.1% (0.0) |  0.9628   +2.2% (0.0)
+  detrended                     0.9124 |  0.8540   -6.4% (0.2) |  0.9433   +3.4% (0.1) |  0.9447   +3.5% (0.1)
+  trend-implied                 0.9671 |  0.9425   -2.5% (0.1) |  0.9765   +1.0% (0.0) |  0.9769   +1.0% (0.0)
+  space-for-time                0.5717 |  0.5679   -0.7% (0.1) |  0.5757   +0.7% (0.1) |  0.5820   +1.8% (0.3)
+  interannual, ceiling A        0.7603 |  0.7496   -1.4% (0.1) |  0.7651   +0.6% (0.1) |  0.7713   +1.5% (0.1)
+  detrended, ceiling A          0.7459 |  0.7287   -2.3% (0.1) |  0.7531   +1.0% (0.1) |  0.7592   +1.8% (0.1)
+  trend-implied, ceiling A      0.7764 |  0.7711   -0.7% (0.1) |  0.7802   +0.5% (0.1) |  0.7855   +1.2% (0.1)
+
+  P(rev) and E[L] (main / SSP2-4.5 / SSP5-8.5 (a) / SSP5-8.5 (b)):
+  process                      0.578 0.4140  --  --  0.586 0.4169
+  interannual                  0.999 0.9084  0.980 0.8210  1.000 0.9453  1.000 0.9448
+  detrended                    0.994 0.8548  0.942 0.7444  1.000 0.9140  1.000 0.9128
+  trend-implied                1.000 0.9509  0.998 0.9017  1.000 0.9671  1.000 0.9669
+  space-for-time               0.515 0.3701  0.507 0.3656  0.523 0.3748  0.519 0.3725
+  interannual, ceiling A       0.798 0.6188  0.783 0.5986  0.802 0.6266  0.799 0.6226
+  detrended, ceiling A         0.788 0.5975  0.760 0.5671  0.797 0.6108  0.793 0.6068
+  trend-implied, ceiling A     0.806 0.6416  0.800 0.6320  0.808 0.6465  0.804 0.6424
+
+checks: PASS
+run time 1377 s

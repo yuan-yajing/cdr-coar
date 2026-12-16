@@ -1,0 +1,33 @@
+01 - Benchmark against Lee et al. (2026, Nature Climate Change): carbon at risk (CaR) of their single-project forest
+
+N = 5000 realisations, gamma = 0.005, seed 2026
+
+California: 2002-2023, mean burn fraction 1.81%/yr, max 11.3%, regrowth r = 2.0%/yr
+     T  E[mass]   CaR95    Lee  CVaR95 |  E[cool]  CoaR95  CoES95 | CoaR/CaR  tail C  tail Co
+    10    15.6%   28.0%      -   31.5% |     7.8%   16.0%   18.5% |    0.569   12.5      8.2
+    30    34.6%   47.3%  47.5%   50.0% |    20.2%   29.6%   32.2% |    0.625   12.6      9.4
+    50    44.6%   55.6%      -   58.4% |    28.7%   37.4%   39.7% |    0.673   11.0      8.7
+   100    55.2%   65.3%  64.9%   67.6% |    40.4%   46.9%   48.5% |    0.719   10.1      6.5
+   150    59.8%   69.5%      -   71.8% |    46.4%   51.6%   52.8% |    0.743    9.7      5.2
+   200    63.3%   73.0%  73.1%   75.0% |    50.2%   54.7%   55.7% |    0.750    9.7      4.5
+
+Mato Grosso: 2002-2023, mean burn fraction 1.84%/yr, max 4.6%, regrowth r = 3.0%/yr
+     T  E[mass]   CaR95    Lee  CVaR95 |  E[cool]  CoaR95  CoES95 | CoaR/CaR  tail C  tail Co
+    10    15.2%   19.9%      -   21.1% |     7.7%   10.8%   11.6% |    0.544    4.6      3.1
+    30    31.5%   36.2%  36.1%   37.4% |    19.1%   22.5%   23.4% |    0.622    4.8      3.4
+    50    38.8%   43.4%      -   44.5% |    26.2%   29.4%   30.1% |    0.677    4.6      3.3
+   100    46.2%   50.8%  50.6%   51.8% |    35.1%   37.6%   38.1% |    0.740    4.5      2.4
+   150    50.5%   55.1%      -   56.2% |    39.7%   41.7%   42.2% |    0.757    4.5      2.0
+   200    54.2%   58.9%  58.7%   60.0% |    43.0%   44.7%   45.1% |    0.759    4.7      1.7
+
+Papua: 2002-2023, mean burn fraction 0.05%/yr, max 0.5%, regrowth r = 1.5%/yr
+     T  E[mass]   CaR95    Lee  CVaR95 |  E[cool]  CoaR95  CoES95 | CoaR/CaR  tail C  tail Co
+    10     0.5%    1.1%      -    1.3% |     0.2%    0.6%    0.7% |    0.522    0.6      0.4
+    30     1.4%    2.3%   2.3%    2.6% |     0.7%    1.3%    1.4% |    0.563    0.9      0.5
+    50     2.1%    3.2%      -    3.5% |     1.2%    1.8%    2.0% |    0.566    1.1      0.6
+   100     3.5%    4.9%   4.9%    5.3% |     2.1%    2.8%    3.0% |    0.580    1.3      0.8
+   150     4.6%    6.2%      -    6.7% |     2.8%    3.6%    3.8% |    0.579    1.5      0.8
+   200     5.6%    7.4%   7.4%    7.9% |     3.4%    4.2%    4.4% |    0.571    1.8      0.8
+
+E[.] = expected loss (contracting gap), tail = CaR or CoaR minus expected loss (tail component, points);
+all as % of the contracted quantity (mass) or of the contracted no-reversal cooling Psi(T).

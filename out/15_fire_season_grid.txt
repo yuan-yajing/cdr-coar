@@ -1,0 +1,18 @@
+15b - Fire-season over annual warming at the pilot cells, gridded CMIP6 of the IPCC AR6 Atlas
+(CDS projections-climate-atlas, doi 10.24381/cds.5292a2b0; 19 of the 19 models of MSD-data script 53 on the 1-degree Atlas grid; 92 grid points weighted by the pilot cells they carry)
+
+scenario  decade    n  global ann  pilot ann  pilot JJAS  ratio ann  ratio JJAS  JJAS/ann
+ssp245    2030s    18       +0.62      +0.71       +0.98      1.149       1.573     1.369
+ssp245    2080s    18       +1.82      +2.24       +2.62      1.232       1.440     1.169
+ssp585    2030s    18       +0.77      +1.03       +1.27      1.342       1.652     1.230
+ssp585    2080s    18       +3.46      +4.22       +5.17      1.220       1.496     1.226
+
+mid (mean of the two scenarios) 2030s: global +0.69 K, pilot annual +0.87 K, pilot JJAS +1.12 K
+  ratio annual 1.2558, ratio JJAS 1.6166, JJAS/annual 1.2874
+mid (mean of the two scenarios) 2080s: global +2.64 K, pilot annual +3.23 K, pilot JJAS +3.89 K
+  ratio annual 1.2243, ratio JJAS 1.4766, JJAS/annual 1.2061
+
+comparison with 14 (regional rescaling): ratio_rg 1.3864 -> 1.4766 (+6.5%)
+  annual ratio 1.2290 -> 1.2243
+  JJAS/annual 2080s 1.1281 -> 1.2061
+  observed fire sensitivity per K global: 0.940 x 1.4766 = 1.388 (was 1.303)

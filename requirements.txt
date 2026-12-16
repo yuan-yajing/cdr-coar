@@ -1,0 +1,19 @@
+# Python 3.12; versions used for the article
+cartopy==0.26.0       # map projections (fig_coar_map.py, fig_coar_map_global.py, fig_ed_global_e19.py)
+cdsapi==0.7.7         # ERA5 and IPCC Atlas downloads (04a, 15, 26a)
+eccodes==2.50.0       # root-zone soil moisture in GRIB (28a)
+matplotlib==3.11.2
+netCDF4==1.7.5
+numpy==2.5.4
+openpyxl==3.1.5       # cost spreadsheets (tools_cost_*.py; not used in the article)
+pandas==3.0.6
+pillow==13.0.0        # figure audit (tools_fig_audit.py)
+PyMuPDF==2.0          # figure audit (tools_fig_audit.py)
+pyogrio==0.13.0
+pyproj==3.8.0
+rasterio==1.5.2
+scikit-learn==1.9.1
+scipy==1.18.1
+shapely==2.2.0
+xarray==2026.9.0
+xgboost==3.4.1        # gradient-boosted hazard (05, 36, 40b)

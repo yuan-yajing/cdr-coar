@@ -1,0 +1,50 @@
+30b - Century CoaR for every region: the century part of 09_warming_hazard.py on each region's own inputs.
+interface checks:
+  (2) 30a pilot cur mediated fire fits vs 04c: max |difference| 1.8e-02 posterior sd (sev_fire Stdev for u) -> PASS
+==============================================================================================================
+pilot: multipliers equal CDR 88/90's: True
+pilot: 1,803 cells; fire-season warming 2030s 1.14 K, 2080s 4.03 K (annual 0.89, 3.34); t copula nu 3, a1 0.491 l1 18.8 km, a2 0.504 l2 27.6 km; sigma fire 0.310, other 0.440; multipliers filled with the state median: fire 6.0%, other 0.0% of cells
+  conv temperature response   near med  far med  far p10  far p90 per K (far)
+  -    process                    1.18     1.46     1.14     2.64       0.094
+  cur: observed fire-season trend 1981-2022 0.439 K/decade
+  cur  interannual                2.87    39.82    34.64    53.69       0.914
+  cur  detrended                  2.06    12.64    11.80    14.49       0.629
+  cur  trend-implied              7.17   886.09   701.37  1542.93       1.684
+  cur  space-for-time             1.05     1.17     1.14     1.21       0.038
+  lag: observed fire-season trend 1983-2022 0.448 K/decade
+  lag  interannual                3.94   120.69   103.54   168.42       1.189
+  lag  detrended                  2.97    46.32    43.78    51.75       0.952
+  lag  trend-implied              6.32   573.47   455.00   990.29       1.576
+  lag  space-for-time             1.04     1.16     1.14     1.21       0.037
+
+  base rate                  conv temperature response    P(rev)    E[L]  CoaR95  CoES95 CoaR vs process
+  LANDFIRE floor (article)   -    process                  0.578  0.4140  0.6164  0.6701           +0.0%
+  no floor                   -    process                  0.402  0.3007  0.4226  0.4640           +0.0%
+  LANDFIRE floor (article)   cur  interannual              0.990  0.8404  0.9037  0.9181          +46.6%
+  no floor                   cur  interannual              0.715  0.5811  0.6536  0.6760          +54.7%
+  LANDFIRE floor (article)   cur  detrended                0.927  0.7129  0.8308  0.8563          +34.8%
+  no floor                   cur  detrended                0.619  0.4803  0.5708  0.6001          +35.0%
+  LANDFIRE floor (article)   cur  trend-implied            1.000  0.9574  0.9712  0.9749          +57.6%
+  no floor                   cur  trend-implied            0.881  0.7851  0.8280  0.8404          +95.9%
+  LANDFIRE floor (article)   cur  space-for-time           0.516  0.3708  0.5724  0.6284           -7.1%
+  no floor                   cur  space-for-time           0.372  0.2777  0.3997  0.4423           -5.4%
+  LANDFIRE floor (article)   lag  interannual              0.999  0.9084  0.9419  0.9500          +52.8%
+  no floor                   lag  interannual              0.788  0.6666  0.7253  0.7430          +71.6%
+  LANDFIRE floor (article)   lag  detrended                0.994  0.8548  0.9124  0.9250          +48.0%
+  no floor                   lag  detrended                0.730  0.5942  0.6663  0.6878          +57.6%
+  LANDFIRE floor (article)   lag  trend-implied            1.000  0.9509  0.9671  0.9714          +56.9%
+  no floor                   lag  trend-implied            0.861  0.7619  0.8071  0.8205          +91.0%
+  LANDFIRE floor (article)   lag  space-for-time           0.515  0.3701  0.5717  0.6279           -7.3%
+  no floor                   lag  space-for-time           0.371  0.2773  0.3994  0.4419           -5.5%
+  run time 723 s
+interface checks (pilot):
+  (1) process case vs 09 Lc_process: max |difference| 0.0e+00 -> PASS
+      interannual      CoaR95 0.9037 vs 09 0.9037
+      detrended        CoaR95 0.8308 vs 09 0.8308
+      trend-implied    CoaR95 0.9712 vs 09 0.9712
+      space-for-time   CoaR95 0.5724 vs 09 0.5721
+  (3) temperature cases (cur, floor) vs 09: max relative CoaR95 difference 4.3e-04 -> PASS
+  (4) warming vs cc.pilot_warming: max |difference| 6.7e-16 K; trend vs 09's 0.4387 K/decade: |difference| 1.1e-07 -> PASS
+
+interface checks: PASS
+total run time 738 s

@@ -1,0 +1,6 @@
+pilot: 1,803 cells; season months [6, 7, 8, 9]; weights j=[-2, -1, 0, 1]: [0.0143, 0.3109, 0.623, 0.0]
+  months read: (1999, 9) .. (2022, 9) (24); cell-months filled with the region median: 0
+  region-mean D_lag 2001-2022 sd 0.58 (cur 0.77); corr of the yearly means cur vs lag 0.896; driest year 2021 (-1.13)
+  CMIP6 SPEI-12 change, 24 models (cell-periods filled 0): 2071-2100 vs 1985-2014 multi-model mean -0.37, range -0.97 .. +0.06, models drier 23/24; used 2035 -0.13, 2085 -0.31
+check P1: pilot D_lag equals 35a's (39,666 cell-years, fills 0) -> PASS
+check P2: pilot dD vs 34c's on the 1803 cells without a fill: same models True, max difference 0.0e+00 -> PASS (0 cells filled; 34c used the state median there)

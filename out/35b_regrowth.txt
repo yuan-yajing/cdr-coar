@@ -1,0 +1,25 @@
+35b - Post-fire regrowth of the afforestation contract (the plan's Sec. 6 data [29, 30, 32]).
+check (1) grid dl vs the article's (quad): max relative difference 1.7e-08 -> PASS
+  U Lee r 1%              : a = 5 / 10 / 28 / 50 yr: 0.05 / 0.10 / 0.25 / 0.39
+  U Lee r 2%              : a = 5 / 10 / 28 / 50 yr: 0.10 / 0.18 / 0.43 / 0.64
+  U Lee r 4%              : a = 5 / 10 / 28 / 50 yr: 0.18 / 0.34 / 0.68 / 0.87
+  U Zang NA               : a = 5 / 10 / 28 / 50 yr: 0.53 / 0.96 / 1.00 / 1.00
+  U Lee r 2%, failure 0.5 : a = 5 / 10 / 28 / 50 yr: 0.10 / 0.18 / 0.43 / 0.64
+    engine year 0 (6 cases, 3 s)
+    engine year 25 (6 cases, 79 s)
+    engine year 50 (6 cases, 157 s)
+    engine year 75 (6 cases, 237 s)
+
+  response (lag)               P(rev) events/cell | CoaR95 by regrowth: none | Lee r 1% | Lee r 2% | Lee r 4% | Zang NA | Lee r 2%, failure 0.5
+  process                       0.578        1.52 | 0.6164 | 0.4941 (-19.8%) | 0.4121 (-33.1%) | 0.3103 (-49.7%) | 0.1128 (-81.7%) | 0.5404 (-12.3%)
+  space-for-time                0.515        1.25 | 0.5717 | 0.4497 (-21.3%) | 0.3700 (-35.3%) | 0.2728 (-52.3%) | 0.0954 (-83.3%) | 0.4940 (-13.6%)
+  interannual                   0.999       44.77 | 0.9419 | 0.9242 (-1.9%) | 0.9083 (-3.6%) | 0.8798 (-6.6%) | 0.7827 (-16.9%) | 0.9369 (-0.5%)
+  detrended, ceiling A          0.788        3.28 | 0.7459 | 0.6464 (-13.3%) | 0.5757 (-22.8%) | 0.4739 (-36.5%) | 0.2249 (-69.8%) | 0.6954 (-6.8%)
+  interannual, ceiling A        0.798        3.59 | 0.7603 | 0.6626 (-12.9%) | 0.5921 (-22.1%) | 0.4923 (-35.3%) | 0.2397 (-68.5%) | 0.7120 (-6.4%)
+  trend-implied, ceiling A      0.806        3.87 | 0.7764 | 0.6785 (-12.6%) | 0.6093 (-21.5%) | 0.5087 (-34.5%) | 0.2519 (-67.6%) | 0.7306 (-5.9%)
+
+  E[L] by regrowth: process: none 0.414, Lee r 2% 0.274, Zang NA 0.068; space-for-time: none 0.370, Lee r 2% 0.240, Zang NA 0.056; interannual: none 0.908, Lee r 2% 0.868, Zang NA 0.716; detrended, ceiling A: none 0.598, Lee r 2% 0.446, Zang NA 0.147; interannual, ceiling A: none 0.619, Lee r 2% 0.466, Zang NA 0.159; trend-implied, ceiling A: none 0.642, Lee r 2% 0.485, Zang NA 0.168
+
+check (2) no regrowth reproduces 30b's Lc (process, lag interannual) exactly: PASS
+check (3) instant recovery leaves no loss: max |L| 3.2e-09 -> PASS
+run time 322 s

@@ -1,0 +1,14 @@
+# Python and R by-products
+__pycache__/
+*.pyc
+*.log
+.Rhistory
+
+# folders of the working copy that are not part of the repository (see README)
+/data/
+/data_ext/
+/refs/
+/paper/
+/out/post/
+/out/fig_cache/*
+!/out/fig_cache/portfolio_cells.npz

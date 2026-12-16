@@ -1,0 +1,10 @@
+42 run pilot: 1803 cells, 4 cases, K = 4000, seed 131
+  t            done 685 s; P(rev) 0.578, 0.999, 0.402, 0.788
+  gauss        done 889 s; P(rev) 0.579, 0.999, 0.402, 0.787
+  t-block      done 1518 s; P(rev) 0.578, 0.999, 0.402, 0.787
+  gauss-block  done 1691 s; P(rev) 0.579, 0.999, 0.401, 0.787
+  gumbel       done 1801 s; P(rev) 0.581, 0.999, 0.403, 0.788
+  s-gumbel     done 1935 s; P(rev) 0.579, 0.999, 0.401, 0.787
+check (3) the article's t copula through this engine equals 30b's stored losses, 4 cases: max |difference| 0.0e+00: PASS
+check (4) the engine's cells and nu are those of 39's fits: PASS
+run time 1935 s

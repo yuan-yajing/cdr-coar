@@ -1,0 +1,22 @@
+33 - The article's fire chain under the lag (booking-weighted) temperature convention: a trial run.
+
+mode inputs
+  ratio_rg 1.4766 (m1_b.json 1.4766); fire event frequency p = 0.447, factor g = 0.733
+  conv spec       per K regional     sd per K global | check vs m1_b.json
+  cur  total             +0.9403  0.221      +1.3884 | article +0.9402, difference 0.000 sd
+  cur  detrended         +0.6433  0.261      +0.9498 | article +0.6432, difference 0.000 sd
+  lag  total             +1.2130  0.241      +1.7911
+  lag  detrended         +0.9585  0.278      +1.4154
+  (1) cur elasticities of the 26c refits vs the article's 04d: PASS (tolerance 0.05 sd)
+  written m1_b_lag.json: fire 1.7911 (cur 1.3884), fire detrended 1.4154 (cur 0.9497), other -0.7342 (unchanged)
+  (2) 30b pilot process case vs 09's Lc_process: PASS (identical)
+
+  century, LANDFIRE floor (article): 2080s fire multiplier median and CoaR95
+  response                   09 (article)                30b cur                30b lag
+  interannual           39.82     0.9037       39.82     0.9037      120.69     0.9419 
+  detrended             12.64     0.8308       12.64     0.8308       46.32     0.9124 
+  trend-implied        886.25     0.9712      886.09     0.9712      573.47     0.9671 
+  space-for-time         1.17     0.5721        1.17     0.5724        1.16     0.5717 
+  process                         0.6164
+  written 09_warming_hazard_lag.npz: mult_* and Lc_* of 09's century part under lag (no retrospective Q_*: see 32b)
+  interface checks: PASS

@@ -1,0 +1,4 @@
+42 run pilot: 1803 cells, 4 cases, K = 4000, seed 131
+  s-clayton    done 1610 s; P(rev) 0.579, 0.999, 0.402, 0.788
+check (4) the engine's cells and nu are those of 39's fits: PASS
+run time 1611 s

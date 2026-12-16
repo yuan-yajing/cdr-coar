@@ -1,0 +1,48 @@
+  mediterranean: cells file not yet written by 26b; 1,794 cells rebuilt with 26b's functions
+pilot: 1,803 cells on 92 one-degree points; fire season months (6, 7, 8, 9)
+se_australia: 1,431 cells on 94 one-degree points; fire season months (10, 11, 12, 1, 2)
+mediterranean: 1,794 cells on 160 one-degree points; fire season months (6, 7, 8, 9)
+  ssp245 ACCESS-ESM1-5      done
+  ssp245 BCC-CSM2-MR        done
+  ssp245 CESM2              done
+  ssp245 CESM2-WACCM        done
+  ssp245 CMCC-CM2-SR5       done
+  ssp245 CNRM-ESM2-1        done
+  ssp245 CanESM5            done
+  ssp245 EC-Earth3-Veg      done
+  ssp245 EC-Earth3-Veg-LR   done
+  ssp245 INM-CM4-8          done
+  ssp245 INM-CM5-0          done
+  ssp245 IPSL-CM6A-LR       done
+  ssp245 KIOST-ESM          done
+  ssp245 MIROC-ES2L         done
+  ssp245 MPI-ESM1-2-LR      done
+  ssp245 NorESM2-LM         done
+  ssp245 NorESM2-MM         done
+  ssp245 TaiESM1: absent, skipped (as 15b)
+  ssp245 UKESM1-0-LL        done
+  ssp585 ACCESS-ESM1-5      done
+  ssp585 BCC-CSM2-MR        done
+  ssp585 CESM2              done
+  ssp585 CESM2-WACCM        done
+  ssp585 CMCC-CM2-SR5       done
+  ssp585 CNRM-ESM2-1        done
+  ssp585 CanESM5            done
+  ssp585 EC-Earth3-Veg      done
+  ssp585 EC-Earth3-Veg-LR: absent, skipped (as 15b)
+  ssp585 INM-CM4-8          done
+  ssp585 INM-CM5-0          done
+  ssp585 IPSL-CM6A-LR       done
+  ssp585 KIOST-ESM          done
+  ssp585 MIROC-ES2L         done
+  ssp585 MPI-ESM1-2-LR      done
+  ssp585 NorESM2-LM         done
+  ssp585 NorESM2-MM         done
+  ssp585 TaiESM1            done
+  ssp585 UKESM1-0-LL        done
+
+pilot          season (6, 7, 8, 9): 2080s ratio_rg 1.4766 (annual 1.2243 x season/annual 1.2061); per model median 1.439, 10-90% 1.235-1.674 (19 models); 2030s ratio_rg 1.6166
+se_australia   season (10, 11, 12, 1, 2): 2080s ratio_rg 1.0331 (annual 0.9708 x season/annual 1.0641); per model median 1.025, 10-90% 0.932-1.172 (19 models); 2030s ratio_rg 0.9469
+mediterranean  season (6, 7, 8, 9): 2080s ratio_rg 1.5736 (annual 1.2043 x season/annual 1.3066); per model median 1.600, 10-90% 1.316-1.860 (19 models); 2030s ratio_rg 1.6339
+
+interface check: pilot 2080s ratio_rg 1.476584 vs 15b 1.476584, |difference| 4.4e-16 -> PASS

@@ -1,0 +1,9 @@
+{
+ "ratio_rg": 1.3864122358843591,
+ "ratio_rg_annual": 1.2289893472179152,
+ "jjas_over_annual": {
+  "2030s": 1.1760140328640578,
+  "2080s": 1.1280913370183434
+ },
+ "note": "pilot fire-season (JJAS) warming / global annual-mean warming, CMIP6 2080s, mean of SSP2-4.5 and SSP5-8.5 (ratio_rg); JJAS / annual warming of AR6 region WNA (IPCC Atlas), used to turn the pilot annual-mean warming of cmip6_deltas.nc into fire-season warming"
+}

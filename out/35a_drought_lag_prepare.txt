@@ -1,0 +1,2 @@
+weights j=[-2, -1, 0, 1]: [0.0143, 0.3109, 0.623, 0.0]; D(2001-2022) equals 34c's: True
+pilot-mean D_lag sd 0.58 (cur 0.77); corr of the yearly means cur vs lag 0.896

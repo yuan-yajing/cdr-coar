@@ -1,0 +1,47 @@
+34c - The drought term of the plan's Eq. (11) for the pilot. Nothing existing is edited.
+pilot fire-season warming 2035 1.142 K, 2085 4.031 K
+
+A1/B coefficients (posterior mean [95%]), frequency | severity
+  cur total    n 39666: treg -0.165 [-0.306,-0.025] | treg +1.061 [+0.641,+1.482]
+  cur mediated n 39666: treg -0.183 [-0.325,-0.042]  fwi +0.036 [+0.009,+0.063]  sm +0.008 [-0.015,+0.032] | treg +1.063 [+0.667,+1.458]
+  cur eq11     n 39666: treg -0.167 [-0.310,-0.024]  spei -0.005 [-0.036,+0.026] | treg +0.962 [+0.606,+1.318]  spei -0.313 [-0.362,-0.265]
+  lag total    n 39666: treg -0.201 [-0.365,-0.036] | treg +1.360 [+0.903,+1.817]
+  lag mediated n 39666: treg -0.211 [-0.377,-0.044]  fwi +0.024 [-0.002,+0.050]  sm +0.011 [-0.012,+0.034] | treg +1.362 [+0.943,+1.780]
+
+A2 slope of the yearly pilot mean on treg, per K (HC1 se)
+  cur fwi  raw +0.692 (0.099)   detrended +0.686 (0.164)
+  cur sm   raw -0.450 (0.164)   detrended -0.303 (0.202)
+  cur spei raw -0.215 (0.321)   detrended -0.386 (0.345)
+  lag fwi  raw +0.736 (0.128)   detrended +0.757 (0.276)
+  lag sm   raw -0.570 (0.199)   detrended -0.426 (0.260)
+  lag spei raw -0.230 (0.368)   detrended -0.528 (0.395)
+
+B rate response to 1 z drier D (eq11 replay): median x1.373, p10 1.370, p90 1.375; CMIP6 dD 2085 pilot mean -0.31 z
+
+replays done (10 s); engine on 15 cases
+    engine year 0 (15 cases, 5 s)
+    engine year 25 (15 cases, 120 s)
+    engine year 50 (15 cases, 238 s)
+    engine year 75 (15 cases, 361 s)
+
+  case                                       near med  far med  per K  P(rev)  CoaR95 vs process vs 09 response
+  process                                        1.18     1.46  0.094   0.578  0.6164      +0.0% 
+  cur|total                                      2.91    42.20  0.929   0.991  0.9067     +47.1%          +0.3%
+  cur|interannual                                2.87    39.82  0.914   0.990  0.9037     +46.6%          +0.0%
+  cur|interannual + fwi/sm co-movement           2.92    42.80  0.932   0.991  0.9074     +47.2%          +0.4%
+  cur|detrended                                  2.06    12.64  0.629   0.927  0.8308     +34.8%          +0.0%
+  cur|detrended + fwi/sm co-movement             2.10    13.58  0.647   0.936  0.8375     +35.9%          +0.8%
+  cur|eq11: temperature only                     2.59    28.10  0.828   0.979  0.8859     +43.7%          -2.0%
+  cur|eq11: + CMIP6 dD                           2.71    31.05  0.852   0.982  0.8913     +44.6%          -1.4%
+  cur|eq11: + CMIP6 dD unadjusted                2.77    31.73  0.858   0.983  0.8928     +44.8%          -1.2%
+  cur|eq11: + D co-movement                      2.80    37.01  0.896   0.988  0.9006     +46.1%          -0.3%
+  lag|total                                      3.97   124.34  1.197   0.999  0.9426     +52.9%          +0.1%
+  lag|interannual                                3.94   120.69  1.189   0.999  0.9419     +52.8%          +0.0%
+  lag|interannual + fwi/sm co-movement           3.98   125.70  1.199   0.999  0.9428     +53.0%          +0.1%
+  lag|detrended                                  2.97    46.32  0.952   0.994  0.9124     +48.0%          +0.0%
+  lag|detrended + fwi/sm co-movement             3.00    48.42  0.963   0.994  0.9146     +48.4%          +0.2%
+
+check (1) mediated/medtrend replays equal 30b's multipliers exactly: PASS
+check (2) process, interannual, detrended Lc equal 30b's exactly: PASS
+check (3) eq11 fits on the mediated fits' cell-years (ev [39666, 39666], sev [17726, 17726]): PASS
+run time 490 s

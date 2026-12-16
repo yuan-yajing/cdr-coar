@@ -1,0 +1,53 @@
+31 - Cross-region risk without costs (decision of 2026-12-11): risk discount factors, break-even cost
+pilot: 1,803 cells, nu 3, correlation at 1,500 km 1.3e-24; engine ...
+  done (315 s)
+se_australia: 1,431 cells, nu 2, correlation at 1,500 km 9.5e-03; engine ...
+  done (412 s)
+mediterranean: 1,794 cells, nu 3, correlation at 1,500 km 5.8e-04; engine ...
+  done (701 s)
+
+Stand-alone (no floor): CoaR95 and the risk discount factor 1 - s; in brackets 30b's CoaR95 (one stream)
+  conv response                            pilot             se_australia            mediterranean
+  -    process           0.427 (0.423) 1-s 0.573  0.539 (0.543) 1-s 0.461  0.337 (0.340) 1-s 0.663
+  cur  interannual       0.655 (0.654) 1-s 0.345  0.854 (0.855) 1-s 0.146  0.432 (0.429) 1-s 0.568
+  cur  detrended         0.574 (0.571) 1-s 0.426  0.755 (0.757) 1-s 0.245  0.296 (0.300) 1-s 0.704
+  cur  trend-implied     0.828 (0.828) 1-s 0.172  0.992 (0.992) 1-s 0.008  0.906 (0.905) 1-s 0.094
+  cur  space-for-time    0.404 (0.400) 1-s 0.596  0.489 (0.496) 1-s 0.511  0.277 (0.281) 1-s 0.723
+  lag  interannual       0.725 (0.725) 1-s 0.275  0.923 (0.923) 1-s 0.077  0.562 (0.563) 1-s 0.438
+  lag  detrended         0.667 (0.666) 1-s 0.333  0.844 (0.846) 1-s 0.156  0.360 (0.359) 1-s 0.640
+  lag  trend-implied     0.806 (0.807) 1-s 0.194  0.988 (0.988) 1-s 0.012  0.908 (0.907) 1-s 0.092
+  lag  space-for-time    0.403 (0.399) 1-s 0.597  0.489 (0.497) 1-s 0.511  0.277 (0.281) 1-s 0.723
+
+Break-even cost ratios (1 - s_A) / (1 - s_B), 95% level: A is the better buy iff cost_A < ratio x cost_B
+  conv response            se_/pil    med/pil    se_/med
+  -    process               0.804      1.156      0.696
+  cur  interannual           0.422      1.647      0.257
+  cur  detrended             0.575      1.653      0.348
+  cur  trend-implied         0.047      0.547      0.085
+  cur  space-for-time        0.858      1.213      0.707
+  lag  interannual           0.281      1.592      0.176
+  lag  detrended             0.468      1.924      0.243
+  lag  trend-implied         0.062      0.473      0.130
+  lag  space-for-time        0.857      1.212      0.707
+
+Equal-weight three-region portfolio: CoaR95 pooled vs mean stand-alone, diversification benefit, Euler shares of CoES95 (pilot / se_australia / mediterranean)
+  -    process          common xi    pooled 0.384 vs mean stand-alone 0.434: benefit +11.5%; CoES95 0.416, Euler 32.6% / 41.6% / 25.7%
+  -    process          independent  pooled 0.367 vs mean stand-alone 0.434: benefit +15.6%; CoES95 0.392, Euler 31.0% / 44.4% / 24.6%
+  cur  interannual      common xi    pooled 0.624 vs mean stand-alone 0.647: benefit +3.6%; CoES95 0.645, Euler 33.5% / 43.0% / 23.5%
+  cur  interannual      independent  pooled 0.605 vs mean stand-alone 0.647: benefit +6.6%; CoES95 0.623, Euler 32.9% / 43.4% / 23.7%
+  cur  detrended        common xi    pooled 0.511 vs mean stand-alone 0.542: benefit +5.8%; CoES95 0.534, Euler 35.1% / 45.7% / 19.2%
+  cur  detrended        independent  pooled 0.490 vs mean stand-alone 0.542: benefit +9.6%; CoES95 0.510, Euler 34.4% / 46.7% / 19.0%
+  cur  trend-implied    common xi    pooled 0.904 vs mean stand-alone 0.908: benefit +0.5%; CoES95 0.911, Euler 30.5% / 36.2% / 33.3%
+  cur  trend-implied    independent  pooled 0.897 vs mean stand-alone 0.908: benefit +1.2%; CoES95 0.903, Euler 30.3% / 36.4% / 33.3%
+  cur  space-for-time   common xi    pooled 0.337 vs mean stand-alone 0.390: benefit +13.5%; CoES95 0.370, Euler 34.2% / 42.8% / 23.0%
+  cur  space-for-time   independent  pooled 0.324 vs mean stand-alone 0.390: benefit +16.9%; CoES95 0.350, Euler 32.4% / 46.5% / 21.0%
+  lag  interannual      common xi    pooled 0.722 vs mean stand-alone 0.737: benefit +2.0%; CoES95 0.741, Euler 32.4% / 40.9% / 26.7%
+  lag  interannual      independent  pooled 0.709 vs mean stand-alone 0.737: benefit +3.8%; CoES95 0.725, Euler 31.8% / 41.2% / 27.0%
+  lag  detrended        common xi    pooled 0.599 vs mean stand-alone 0.624: benefit +3.9%; CoES95 0.621, Euler 35.4% / 44.1% / 20.5%
+  lag  detrended        independent  pooled 0.581 vs mean stand-alone 0.624: benefit +6.8%; CoES95 0.600, Euler 34.8% / 44.4% / 20.8%
+  lag  trend-implied    common xi    pooled 0.896 vs mean stand-alone 0.901: benefit +0.5%; CoES95 0.903, Euler 30.0% / 36.3% / 33.6%
+  lag  trend-implied    independent  pooled 0.889 vs mean stand-alone 0.901: benefit +1.3%; CoES95 0.895, Euler 29.8% / 36.6% / 33.6%
+  lag  space-for-time   common xi    pooled 0.337 vs mean stand-alone 0.390: benefit +13.5%; CoES95 0.370, Euler 34.1% / 42.9% / 23.0%
+  lag  space-for-time   independent  pooled 0.324 vs mean stand-alone 0.390: benefit +16.9%; CoES95 0.350, Euler 32.4% / 46.6% / 21.0%
+
+run time 701 s

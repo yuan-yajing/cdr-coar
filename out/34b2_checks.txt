@@ -1,0 +1,9 @@
+34b2 - Checks (1) and (2) of 34b revisited. Nothing in 34b or its outputs is changed.
+(a) cur: severity b0, fwic, smc, u, common year shift -> multipliers, max relative change 1.8e-15 -> PASS
+(b) cur: (1) worst medtrend sev_fire tclim 0.009 posterior sd; (2) worst mediated ev_fire treg: 1.8 MC se, sd ratio 1.06
+(c) cur: year effects, worst mediated ev_fire year 2003: 2.7 MC se
+(a) lag: severity b0, fwic, smc, u, common year shift -> multipliers, max relative change 2.2e-15 -> PASS
+(b) lag: (1) worst medtrend sev_fire tloc 0.039 posterior sd; (2) worst medtrend sev_fire tloc: 1.6 MC se, sd ratio 1.02
+(c) lag: year effects, worst mediated ev_fire year 2003: 2.6 MC se
+(a) PASS   (b) PASS   (c) PASS
+34b's numbers stand

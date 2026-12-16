@@ -1,0 +1,10 @@
+42 run se_australia: 1431 cells, 2 cases, K = 4000, seed 131
+  t            done 220 s; P(rev) 0.472, 0.996
+  gauss        done 357 s; P(rev) 0.471, 0.996
+  t-block      done 642 s; P(rev) 0.469, 0.996
+  gauss-block  done 898 s; P(rev) 0.470, 0.996
+  gumbel       done 1042 s; P(rev) 0.475, 0.996
+  s-gumbel     done 1235 s; P(rev) 0.472, 0.996
+check (3) the article's t copula through this engine equals 30b's stored losses, 2 cases: max |difference| 0.0e+00: PASS
+check (4) the engine's cells and nu are those of 39's fits: PASS
+run time 1235 s

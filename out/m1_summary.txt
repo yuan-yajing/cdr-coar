@@ -1,0 +1,30 @@
+04d - M1 summary: temperature sensitivity of the expected annual loss rate, observed (04c) against process models.
+
+fire: observed event frequency p = 0.447 (threshold 0.01% of canopy), frequency-to-rate factor 0.733
+  spec      term            beta_freq (95%)           beta_sev (95%)  dln r/dT reg K per K global
+  total     treg    -0.165 [-0.306,-0.025]  +1.061 [+0.642,+1.481]   +0.940 +/- 0.432    +1.388
+  total     tloc    -0.016 [-0.059,+0.026]  +0.165 [+0.100,+0.229]   +0.153 +/- 0.072    +0.225
+  total     tclim   -0.035 [-0.073,+0.004]  +0.079 [+0.040,+0.117]   +0.053 +/- 0.048    +0.078
+  mediated  treg    -0.183 [-0.325,-0.042]  +1.063 [+0.664,+1.462]   +0.928 +/- 0.412    +1.371
+  mediated  tloc    -0.048 [-0.099,+0.002]  +0.164 [+0.099,+0.228]   +0.128 +/- 0.074    +0.189
+  mediated  tclim   -0.021 [-0.061,+0.019]  +0.054 [+0.011,+0.098]   +0.039 +/- 0.052    +0.057
+  mediated  fwi     +0.036 [+0.009,+0.063]   (per within-cell sd)
+  mediated  sm      +0.008 [-0.015,+0.032]   (per within-cell sd)
+  total interannual response (treg): +0.940 per K regional = +1.388 per K global; process models 0.139 per K global (ratio 9.99); space for time (tclim) +0.078
+
+other: observed event frequency p = 0.129 (threshold 0.01% of canopy), frequency-to-rate factor 0.933
+  spec      term            beta_freq (95%)           beta_sev (95%)  dln r/dT reg K per K global
+  total     treg    -0.292 [-0.545,-0.039]  -0.098 [-0.255,+0.060]   -0.370 +/- 0.284    -0.546
+  total     treg1   -0.170 [-0.429,+0.090]  +0.031 [-0.131,+0.193]   -0.127 +/- 0.292    -0.188
+  total     tloc    -0.136 [-0.209,-0.063]  -0.126 [-0.196,-0.055]   -0.252 +/- 0.098    -0.372
+  total     tclim   -0.146 [-0.200,-0.092]  -0.040 [-0.073,-0.006]   -0.176 +/- 0.060    -0.259
+  mediated  treg    -0.274 [-0.529,-0.020]  -0.096 [-0.242,+0.050]   -0.352 +/- 0.279    -0.520
+  mediated  treg1   -0.160 [-0.421,+0.100]  +0.033 [-0.118,+0.183]   -0.117 +/- 0.286    -0.172
+  mediated  tloc    -0.102 [-0.188,-0.016]  -0.128 [-0.198,-0.057]   -0.222 +/- 0.107    -0.328
+  mediated  tclim   -0.121 [-0.179,-0.062]  -0.085 [-0.125,-0.045]   -0.198 +/- 0.068    -0.292
+  mediated  fwi     -0.007 [-0.052,+0.039]   (per within-cell sd)
+  mediated  sm      +0.041 [+0.003,+0.079]   (per within-cell sd)
+  total interannual response (treg + treg1): -0.497 per K regional = -0.734 per K global; process models 0.293 per K global (ratio -2.51); space for time (tclim) -0.259
+
+fire, detrended interannual response (spec detrended, treg): +0.643 per K regional = +0.950 per K global
+written m1_b.json (per K global, uniform over cells): fire 1.388, other -0.734, fire detrended 0.950 (ratio 1.4766)

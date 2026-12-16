@@ -1,0 +1,24 @@
+03 - Coupled reversal-climate simulator (RP(7) Sec. 4.3, Definition 4.1, and the coupling checks of Sec. 8).
+
+K = 3000, M = 1803, SSP3-7.0, horizon 100 yr; global warming 2080s vs 2001-2022 (SSP3-7.0) 2.74 K; pilot fire-season/global warming 1.48
+hazard response per K global warming (median): fire 1.791, other 0.290
+exogenous (kappa = 0): E[cooling loss] 0.4127, CoaR95 0.6152, CoES95 0.6650, CaR95 registry 0.5316, forward 0.7909; fleet (100 GtCO2 forest) effective emission 56.0 GtCO2 over 100 yr
+
+case                  dT2120    p95   emis  gain n |    E[L]  CoaR95  CoES95 CaR reg CaR fwd   (relative change %, vs exogenous)
+como S100             0.0257  0.035   56.7  0.0110 |   +0.85   +0.88   +0.73   +1.03   +1.05
+cmf S100              0.0257  0.031   56.7  0.0117 |   +0.92   +0.68   +0.53   +0.95   +0.77
+mf S100               0.0257  0.026   56.7  0.0116 |   +0.91   +0.62   +0.44   +0.92   +0.70
+como mixed S100       0.0161  0.022   35.8     nan |   +0.65   +0.68   +0.50   +0.67   +0.56
+como ECS4 S100        0.0350  0.048   56.9  0.0149 |   +1.16   +1.14   +0.99   +1.45   +1.34
+como S500             0.1347  0.182  296.6     nan |   +4.47   +4.00   +3.79   +5.92   +5.19
+cmf S500              0.1352  0.162  297.7     nan |   +4.81   +3.10   +2.72   +5.38   +4.13
+mf S500               0.1352  0.135  297.8     nan |   +4.78   +2.73   +2.23   +5.00   +3.44
+como mixed S500       0.0830  0.112  184.6     nan |   +3.37   +2.75   +2.50   +3.66   +3.16
+como ECS4 S500        0.1866  0.252  302.9     nan |   +6.17   +5.50   +5.19   +8.09   +6.87
+
+Picard iteration of the plan (mean field) against the self-consistent forward mean field (mf):
+ kappa iter  max|dT-dTmf| t<=j  max|dT-dTmf| all  CoaR - CoaR_mf (%)
+
+dT2120: extra global warming in 2120 from the fleet (mean, 95th pct); emis: mean fleet effective emission
+(GtCO2); gain n = g/(1+g), g = extra emission relative to the exogenous run (100 GtCO2 forest cases).
+run time 378 s

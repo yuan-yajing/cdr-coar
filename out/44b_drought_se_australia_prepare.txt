@@ -1,0 +1,4 @@
+se_australia: 1,431 cells; season months [10, 11, 12, 1, 2]; weights j=[-2, -1, 0, 1]: [0.0024, 0.0087, 0.6822, 0.2135]
+  months read: (1999, 2) .. (2022, 12) (46); cell-months filled with the region median: 230
+  region-mean D_lag 2001-2022 sd 0.67 (cur 0.75); corr of the yearly means cur vs lag 0.967; driest year 2019 (-1.52)
+  CMIP6 SPEI-12 change, 24 models (cell-periods filled 0): 2071-2100 vs 1985-2014 multi-model mean -0.91, range -1.62 .. -0.27, models drier 24/24; used 2035 -0.24, 2085 -0.79

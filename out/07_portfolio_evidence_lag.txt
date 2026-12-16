@@ -1,0 +1,51 @@
+[lag convention for fire: 33_lag_chain.py] 07 - Multi-technology portfolio programme of RP(7) Sec. 7: least-cost deployment under a CoES budget, the
+
+K = 3000, H = 100 yr, SSP3-7.0; variables 3608 (forest 1803, soil 1803, geological 2 x 450 units)
+contracted cooling per unit b (pte): forest 0.740 (cipo kernel 0.740), soil 0.948, offshore 0.865, onshore 0.865; delivery B_E = 333.7 pte
+
+Stand-alone technology portfolios (all variables of the technology at capacity), loss in % of contracted cooling:
+  technology    E[L]  CoaR95  CoES95
+  forest       41.24   61.44   66.66
+  soil         80.02   85.27   86.80
+  offshore      0.04    0.06    0.08
+  onshore       0.12    0.23    0.28
+
+Frontier (C_bar = CoES_min + f (CoES_cost-only - CoES_min); CoES_min 0.26, cost-only 534.13 pte):
+      f   C_bar      cost    CoES  CoES/b   lambda | delivered cooling share: forest   soil  offsh   onsh | iters
+   1.00  534.13   22974.7  534.13   0.659     0.00 |                           33.7%  32.4%  17.0%  16.9% | 13
+   0.70  373.97   23758.4  373.97   0.572    10.11 |                           37.5%  20.5%  21.0%  20.9% | 16
+   0.50  267.19   25253.3  267.19   0.488    18.10 |                           39.7%  12.5%  24.0%  23.9% | 20
+   0.30  160.42   27704.9  160.42   0.365    28.30 |                           41.2%   4.4%  27.2%  27.2% | 15
+   0.15   80.34   30701.4   80.34   0.217    66.52 |                           34.8%   0.0%  32.6%  32.5% | 14
+   0.05   26.95   37018.1   26.95   0.078   185.57 |                           14.3%   0.0%  43.0%  42.8% | 24
+  shadow price check at f = 0.5: LP dual 18.10, finite difference 18.48 USD per pte of CoES
+
+Euler allocation at f = 0.5 (C_bar 267.19 pte): sum u dCoES/du = 267.193, CoES 267.193
+  buffer rate = dCoES/du_j / b_j (pte of buffer per pte contracted); flat rate CoES / sum u b = 0.4884
+  technology   deployed    mean     p10     p90 share of CoES share of contracted
+  forest          244.3  0.5491  0.4440  0.8785         37.2%               33.1%
+  soil            217.8  0.8129  0.7996  0.8294         62.8%               37.7%
+  offshore         92.4  0.0004  0.0004  0.0004          0.0%               14.6%
+  onshore          92.3  0.0012  0.0012  0.0012          0.0%               14.6%
+
+Cooling-unit buffer (Prop. 7.1; c_u = 1, alpha = 1 - c_b): Phi* = CoaR_alpha, G(Phi*) = c_b CoES_alpha
+   c_b/c_u  alpha Phi* (pte) Phi*/contracted   G(Phi*)  c_b CoES min G on grid
+     0.054  0.946     255.43          0.4669    14.397    14.397        14.397
+     0.100  0.900     246.42          0.4505    25.899    25.899        25.899
+     0.162  0.838     237.73          0.4346    40.929    40.929        40.929
+
+Endogenous coupling (fleet with the composition of u, own realisation = comonotone upper bound):
+  scenario: sensitivities, kappa, S (GtCO2 of the central portfolio); tilt check: largest hazard tilt vs G_MAX = 10.0
+  scenario                dT2120    p95  tilt | CoES ex CoES cp  viol % | Euler sum dCoES/ds excess % |  SCA cost cost +% SCA CoES iters
+  process k1 S100         0.0220  0.027  1.02 |  267.19  267.33   +0.05 |   267.328  267.466    +0.05 |   25270.4   +0.07   267.19     2
+  observed k1 S100        0.0221  0.027  1.06 |  267.19  268.11   +0.34 |   268.114  269.127    +0.38 |   25379.9   +0.50   267.19     3
+  observed k1 S500        0.1133  0.137  1.32 |  267.19  272.11   +1.84 |   272.112  277.377    +1.93 |   25905.3   +2.58   267.19     4
+  observed k30 S100       0.8224  0.924  5.62 |  267.19  301.74  +12.93 |   301.740  338.728   +12.26 |   29897.6  +18.39   267.19     4
+
+Convexity along u(theta) = (1 - theta) u_cost-only + theta u_tightest (observed, kappa 30, S 100): CoES minus the chord (> 0 = above the chord, violates convexity), second differences
+  theta       0.000   0.125   0.250   0.375   0.500   0.625   0.750   0.875   1.000
+  exogenous  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000  +0.000
+  coupled    +0.000  +0.000  +0.000  +0.000  -0.000  -0.000  -0.000  -0.000  +0.000
+  min second difference: exogenous -0.0000, coupled -0.0001
+
+run time 889 s

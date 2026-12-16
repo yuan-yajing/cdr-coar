@@ -1,0 +1,4 @@
+42 run se_australia: 1431 cells, 2 cases, K = 4000, seed 131
+  clayton      done 526 s; P(rev) 0.471, 0.996
+check (4) the engine's cells and nu are those of 39's fits: PASS
+run time 526 s

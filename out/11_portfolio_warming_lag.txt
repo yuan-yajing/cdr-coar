@@ -1,0 +1,43 @@
+[lag convention for fire: 33_lag_chain.py] 11 - The portfolio programme of 07 under the temperature responses of 09/10: does the optimal mix, the Euler buffer
+
+K = 3000; B_E = 333.7 pte; budgets (189.24, 56.95) pte (07, f = 0.5 and 0.15)
+
+check: process case reproduces the reversal years of 07: True
+
+1 Stand-alone forest (all cells at capacity; share of contracted cooling) and the cost-only portfolio
+  response                   far mult   E[L]  CoaR95  CoES95 | cost-only    CoES forest   soil  offsh   onsh | min CoES
+  process (article)              1.46  41.2%   61.4%   66.7% |      9049   378.2   7.1%  86.3%   3.6%   3.0% |     0.26
+  space-for-time                 1.16  36.9%   57.1%   62.5% |      8979   373.1   8.3%  85.2%   3.5%   2.9% |     0.26
+  detrended, ceiling A           4.42  59.7%   74.4%   77.7% |      9229   387.4   4.0%  89.2%   3.7%   3.1% |     0.26
+  interannual, ceiling A         4.64  61.8%   75.9%   79.0% |      9242   387.7   3.8%  89.4%   3.7%   3.1% |     0.26
+  trend-implied, ceiling A       4.75  64.1%   77.5%   80.4% |      9254   388.0   3.6%  89.6%   3.7%   3.1% |     0.26
+  interannual, ceiling B        13.95  76.5%   87.3%   89.1% |      9414   398.1   0.8%  92.2%   3.8%   3.2% |     0.26
+
+2 Least-cost portfolio at CoES <= 189.24 pte: cost, CoES dual (USD/pte), delivered-cooling mix, Euler buffer rates (pte per pte contracted; mean over deployed projects), flat rate, Phi*(c_b/c_u = 0.10) / contracted
+  response                      cost +% vs proc  lambda | forest   soil  offsh   onsh | r_forest   r_soil  r_offsh   r_onsh   flat   Phi*
+  process (article)            16775      +0.0%    82.6 |  20.9%  41.3%  21.6%  16.2% |   0.3541   0.6039   0.0004   0.0807  0.400  0.356
+  space-for-time               15853      -5.5%    76.1 |  25.0%  41.0%  19.3%  14.6% |   0.3215   0.6034   0.0004   0.0789  0.401  0.355
+  detrended, ceiling A         17775      +6.0%    84.1 |  14.3%  45.0%  23.2%  17.5% |   0.2417   0.6176   0.0004   0.0810  0.400  0.355
+  interannual, ceiling A       17835      +6.3%    84.4 |  14.0%  45.1%  23.3%  17.5% |   0.2332   0.6191   0.0004   0.0814  0.400  0.355
+  trend-implied, ceiling A     17900      +6.7%    84.8 |  13.7%  45.2%  23.5%  17.7% |   0.2343   0.6188   0.0004   0.0820  0.400  0.356
+  interannual, ceiling B       20221     +20.5%    99.3 |   0.6%  48.0%  29.4%  22.0% |   0.4269   0.6192   0.0004   0.0847  0.400  0.355
+
+2 Least-cost portfolio at CoES <= 56.95 pte: cost, CoES dual (USD/pte), delivered-cooling mix, Euler buffer rates (pte per pte contracted; mean over deployed projects), flat rate, Phi*(c_b/c_u = 0.10) / contracted
+  response                      cost +% vs proc  lambda | forest   soil  offsh   onsh | r_forest   r_soil  r_offsh   r_onsh   flat   Phi*
+  process (article)            34528      +0.0%   224.3 |  15.5%   7.4%  47.3%  29.9% |   0.3998   0.4344   0.0004   0.1267  0.154  0.131
+  space-for-time               32960      -4.5%   221.7 |  21.0%   6.3%  44.2%  28.5% |   0.3670   0.4261   0.0004   0.1162  0.155  0.126
+  detrended, ceiling A         34618      +0.3%   208.5 |  14.6%   9.4%  46.4%  29.6% |   0.3246   0.4577   0.0004   0.1319  0.153  0.131
+  interannual, ceiling A       34701      +0.5%   207.7 |  14.4%   9.4%  46.5%  29.7% |   0.3203   0.4620   0.0004   0.1330  0.153  0.131
+  trend-implied, ceiling A     34796      +0.8%   207.3 |  14.2%   9.5%  46.6%  29.8% |   0.3222   0.4604   0.0004   0.1340  0.153  0.131
+  interannual, ceiling B       38490     +11.5%   205.5 |   0.6%  12.7%  53.5%  33.2% |   0.3607   0.5063   0.0004   0.1570  0.152  0.132
+
+3 Regret of the 07 portfolio (process response, CoES budget 189.24 pte, delivery 333.7 pte) under each response
+  response                       CoES vs budget  delivery  vs B_E
+  process (article)            189.24     -0.0%     333.7   +0.0%
+  space-for-time               185.04     -2.2%     337.3   +1.1%
+  detrended, ceiling A         203.45     +7.5%     317.8   -4.8%
+  interannual, ceiling A       205.13     +8.4%     315.8   -5.3%
+  trend-implied, ceiling A     206.95     +9.4%     313.8   -6.0%
+  interannual, ceiling B       226.89    +19.9%     292.8  -12.2%
+
+run time 1680 s

@@ -1,0 +1,7 @@
+04b - M1 data: fire-season temperature on the pilot cells, joined to the Cox data of the CDR article.
+
+cells 1803, cell-years 39666 (2001-2022)
+fire-season regional anomaly 2001-2022: sd 0.63 K, range -1.06 to +1.28 K; trend 1981-2022 +0.44 K/decade
+local anomaly sd 0.42 K; climatology spread sd 2.99 K (range -8.0 to +10.3)
+correlations: treg-fwi 0.44, treg-sm -0.29, tclim-fwic 0.68, tclim-smc -0.17
+regional anomaly by year: 2001:-0.80, 2002:-0.36, 2003:+0.52, 2004:-0.25, 2005:-0.88, 2006:+0.19, 2007:-0.55, 2008:-0.44, 2009:+0.09, 2010:-1.06, 2011:-0.76, 2012:-0.21, 2013:-0.03, 2014:+0.43, 2015:+0.76, 2016:-0.18, 2017:+0.89, 2018:+0.13, 2019:-0.29, 2020:+0.42, 2021:+1.28, 2022:+1.09

@@ -1,0 +1,135 @@
+====================================================================================================
+pilot: box (-125.0, -114.0) E, (32.0, 49.0) N; record mtbs
+  forest cells (canopy > 10%, CA/OR/WA): 6,929
+  MTBS Wildfire in the box: 5,780 perimeters with a date, 31.67 Mha
+  record final date 2026-08-18 -> complete through 2025; perimeters in the last years: 2022:123, 2023:83, 2024:182, 2025:54, 2026:28
+  ignition years in the record 1984-2025 (last with >= 11 months); GFC years used 2001-2022 (22)
+
+  by ignition month: share of burned area; GFC loss per burned area booked k years after ignition
+  month  burned     k=-1      k=0      k=1      k=2 in ign. yr
+    Jan    0.0%   0.0000   0.0019   0.0000   0.0000     100.0%
+    Feb    0.0%   0.0039   0.2694   0.0000   0.0000     100.0%
+    Mar    0.0%   0.0948   0.0000   0.0113   0.0000       0.0%
+    Apr    0.1%   0.0000   0.1107   0.0000   0.0000     100.0%
+    May    0.4%   0.0016   0.4049   0.0000   0.0000     100.0%
+    Jun    7.3%   0.0035   0.3452   0.0617   0.0000      84.8%
+    Jul   34.9%   0.0015   0.3220   0.1193   0.0059      72.0%
+    Aug   37.6%   0.0028   0.2395   0.1634   0.0086      58.2%
+    Sep   13.2%   0.0033   0.2842   0.1870   0.0059      59.6%
+    Oct    4.4%   0.0008   0.1420   0.0629   0.0000      69.3%
+    Nov    1.0%   0.0006   0.0653   0.2168   0.0104      22.3%
+    Dec    1.1%   0.0000   0.6413   0.0959   0.0000      87.0%
+  falsification: share of explained GFC fire loss booked BEFORE ignition (k = -1): 0.55%
+
+  where a GFC year's explained fire loss comes from (months relative to January of GFC year G):
+     Aug(G-2)   0.8% #
+     Jun(G-1)   1.1% #
+     Jul(G-1)   9.8% ##########
+     Aug(G-1)  14.4% ##############
+     Sep(G-1)   5.8% ######
+     Oct(G-1)   0.6% #
+       Jun(G)   5.9% ######
+       Jul(G)  26.4% ##########################
+       Aug(G)  21.2% #####################
+       Sep(G)   8.8% #########
+       Oct(G)   1.5% #
+       Dec(G)   1.7% ##
+  RULE shortest window holding >= 80%: Jul(G-1) .. Aug(G) (14 months, holds 85.3%)
+  side shortest window holding >= 70%: Aug(G-1) .. Aug(G) (13 months, holds 75.5%)
+  side shortest window holding >= 90%: Jul(G-1) .. Sep(G) (15 months, holds 94.2%)
+  block bootstrap (200 draws, 1-degree blocks, 96 blocks): rule window reproduced in 65%; start 90% Jul(G-1)..Aug(G-1), end 90% Aug(G)..Sep(G)
+  share booked in the ignition year, 90% interval, months with >= 5% of burned area: Jun 77%-91%; Jul 68%-76%; Aug 54%-63%; Sep 55%-64%
+  split GFC years <= 2012 : rule window Oct(G-1) .. Oct(G) (holds 80.5%)
+  split GFC years >= 2013 : rule window Jul(G-1) .. Aug(G) (holds 85.4%)
+====================================================================================================
+se_australia: box (140.0, 154.0) E, (-44.0, -28.0) N; record ga
+  forest cells (canopy > 10%, ): 5,387
+  GA Bushfire in the box: 51,204; dated 1 January 20,635 (40.3% of records, 42.2% of area) -> dropped
+  GA Bushfire kept: 30,569 perimeters with a date, 22.30 Mha
+  record final date 2024-10-07 -> complete through 2023; perimeters in the last years: 2020:875, 2021:692, 2022:430, 2023:2160, 2024:789
+  ignition years in the record 1900-2023 (last with >= 11 months); GFC years used 2001-2022 (22)
+
+  by ignition month: share of burned area; GFC loss per burned area booked k years after ignition
+  month  burned     k=-1      k=0      k=1      k=2 in ign. yr
+    Jan   31.6%   0.0000   0.1889   0.0027   0.0000      98.6%
+    Feb    7.3%   0.0000   0.3360   0.0000   0.0079      97.7%
+    Mar    0.8%   0.0045   0.2960   0.0309   0.0200      85.3%
+    Apr    0.4%   0.0000   0.5269   0.0054   0.0453      91.2%
+    May    0.1%   0.0000   0.0534   0.2921   0.0000      15.5%
+    Jun    0.0%   0.0000   0.0000   0.0000   0.0000       nan%
+    Jul    0.5%   0.0000   0.0091   0.0181   0.0000      33.5%
+    Aug    3.2%   0.0000   0.1806   0.0000   0.0000     100.0%
+    Sep    4.6%   0.0000   0.1817   0.0000   0.0504      78.3%
+    Oct   13.0%   0.0000   0.2252   0.0012   0.0031      98.1%
+    Nov   15.9%   0.0003   0.1120   0.1914   0.0000      36.9%
+    Dec   22.3%   0.0000   0.0197   0.2225   0.0037       8.0%
+  falsification: share of explained GFC fire loss booked BEFORE ignition (k = -1): 0.03%
+
+  where a GFC year's explained fire loss comes from (months relative to January of GFC year G):
+     Sep(G-2)   1.0% #
+     Nov(G-1)  12.6% #############
+     Dec(G-1)  20.6% #####################
+       Jan(G)  24.7% #########################
+       Feb(G)  10.2% ##########
+       Mar(G)   1.0% #
+       Apr(G)   1.0% #
+       Aug(G)   2.4% ##
+       Sep(G)   3.5% ###
+       Oct(G)  12.1% ############
+       Nov(G)   7.4% #######
+       Dec(G)   1.8% ##
+  RULE shortest window holding >= 80%: Nov(G-1) .. Oct(G) (12 months, holds 88.2%)
+  side shortest window holding >= 70%: Nov(G-1) .. Apr(G) (6 months, holds 70.1%)
+  side shortest window holding >= 90%: Nov(G-1) .. Nov(G) (13 months, holds 95.6%)
+  block bootstrap (200 draws, 1-degree blocks, 106 blocks): rule window reproduced in 59%; start 90% Nov(G-1)..Dec(G-1), end 90% Feb(G)..Nov(G)
+  share booked in the ignition year, 90% interval, months with >= 5% of burned area: Jan 96%-100%; Feb 91%-100%; Oct 89%-100%; Nov 22%-54%; Dec 1%-18%
+  split GFC years <= 2012 : rule window Nov(G-1) .. Feb(G) (holds 83.9%)
+  split GFC years >= 2013 : rule window Nov(G-1) .. Oct(G) (holds 86.9%)
+====================================================================================================
+mediterranean: box (-10.0, 30.0) E, (34.0, 46.0) N; record effis
+  forest cells (canopy > 10%, biome 12, PT/ES/FR/IT/EL): 6,646
+  EFFIS 2000-2015 (request), >= 30 ha: 11,542 perimeters with a date, 4.80 Mha
+  EFFIS 2016- (public), >= 30 ha: 13,241 perimeters with a date, 4.69 Mha
+  record final date 2026-11-09 -> complete through 2025; perimeters in the last years: 2022:1502, 2023:1262, 2024:987, 2025:1439, 2026:1839
+  ignition years in the record 2000-2025 (last with >= 11 months); GFC years used 2002-2022 (21)
+
+  by ignition month: share of burned area; GFC loss per burned area booked k years after ignition
+  month  burned     k=-1      k=0      k=1      k=2 in ign. yr
+    Jan    0.5%   0.0068   0.2741   0.0044   0.0145      93.6%
+    Feb    0.7%   0.0000   0.2150   0.0000   0.0084      96.2%
+    Mar    0.8%   0.0061   0.1165   0.0207   0.0000      84.9%
+    Apr    0.4%   0.0056   0.3385   0.0000   0.0399      89.5%
+    May    0.7%   0.0025   0.4474   0.0158   0.0000      96.6%
+    Jun    7.4%   0.0260   0.4117   0.0211   0.0000      95.1%
+    Jul   28.5%   0.0026   0.2333   0.0540   0.0028      80.4%
+    Aug   47.0%   0.0053   0.1351   0.0583   0.0000      69.8%
+    Sep    7.5%   0.0087   0.2031   0.0804   0.0015      71.2%
+    Oct    6.2%   0.0237   0.4138   0.1369   0.0022      74.8%
+    Nov    0.1%   0.0000   0.0040   0.0578   0.0000       6.5%
+    Dec    0.1%   0.1122   0.0451   0.0140   0.0000      76.4%
+  falsification: share of explained GFC fire loss booked BEFORE ignition (k = -1): 2.71%
+
+  where a GFC year's explained fire loss comes from (months relative to January of GFC year G):
+     Jun(G-1)   0.6% #
+     Jul(G-1)   5.7% ######
+     Aug(G-1)  10.1% ##########
+     Sep(G-1)   2.2% ##
+     Oct(G-1)   3.2% ###
+       Feb(G)   0.6% #
+       Apr(G)   0.5% #
+       May(G)   1.1% #
+       Jun(G)  11.3% ###########
+       Jul(G)  24.6% #########################
+       Aug(G)  23.4% #######################
+       Sep(G)   5.6% ######
+       Oct(G)   9.6% ##########
+  RULE shortest window holding >= 80%: Oct(G-1) .. Oct(G) (13 months, holds 80.7%)
+  side shortest window holding >= 70%: Jun(G) .. Oct(G) (5 months, holds 74.5%)
+  side shortest window holding >= 90%: Aug(G-1) .. Oct(G) (15 months, holds 93.1%)
+  block bootstrap (200 draws, 1-degree blocks, 180 blocks): rule window reproduced in 50%; start 90% Jul(G-1)..Feb(G), end 90% Aug(G)..Oct(G)
+  share booked in the ignition year, 90% interval, months with >= 5% of burned area: Jun 91%-97%; Jul 76%-86%; Aug 63%-77%; Sep 53%-82%; Oct 71%-80%
+  split GFC years <= 2012 : rule window Aug(G-1) .. Aug(G) (holds 86.1%)
+  split GFC years >= 2013 : rule window Feb(G) .. Oct(G) (holds 80.6%)
+
+====================================================================================================
+pilot check: the article uses June-September (t = 5..8); the rule gives Jul(G-1)..Aug(G) -> NOT reproduced, see the pilot table

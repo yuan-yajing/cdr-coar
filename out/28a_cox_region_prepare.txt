@@ -1,0 +1,15 @@
+soil-moisture months (fire season of 25b ending in the GFC year): pilot (6, 7, 8, 9); se_australia (10, 11, 12, 1, 2); mediterranean (6, 7, 8, 9)
+====================================================================================================
+pilot: 1,803 cells, 39,666 cell-years; fire event rate 44.7%, other 12.9%; cells without any FWI value 0, without soil moisture 0
+  cross-cell correlation of the climatologies fwic-smc +0.03
+  interface check against CDR out/wu/cox_pacific.csv: ev_fire mismatches 0, ev_other mismatches 0, sev_fire 1.5e-07, sev_other 2.6e-09, fwi 8.9e-16, sm 8.9e-16, fwic 6.7e-16, smc 8.9e-16 -> PASS
+====================================================================================================
+se_australia: 1,431 cells, 31,482 cell-years; fire event rate 48.0%, other 11.1%; cells without any FWI value 0, without soil moisture 0
+  cross-cell correlation of the climatologies fwic-smc -0.09
+  cells equal 26b's r_se_australia_cells.csv: True
+====================================================================================================
+mediterranean: 1,794 cells, 39,468 cell-years; fire event rate 44.0%, other 3.2%; cells without any FWI value 0, without soil moisture 0
+  cross-cell correlation of the climatologies fwic-smc -0.32
+  cells equal 26b's r_mediterranean_cells.csv: True
+
+interface checks: PASS

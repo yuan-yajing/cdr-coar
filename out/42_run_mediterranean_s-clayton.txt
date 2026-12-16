@@ -1,0 +1,4 @@
+42 run mediterranean: 1794 cells, 2 cases, K = 4000, seed 131
+  s-clayton    done 1494 s; P(rev) 0.277, 0.586
+check (4) the engine's cells and nu are those of 39's fits: PASS
+run time 1494 s

@@ -1,0 +1,9 @@
+33 - state medians of 14c (ceiling A, interannual, 2080s) under cur and lag; 2080s warming from 10's txt
+  cur (09_warming_hazard.npz, dT 4.03 K): all cells headroom 4.8, multiplier 4.41
+    WA: n 524, headroom median 2.5, multiplier median 2.4
+    OR: n 610, headroom median 6.2, multiplier median 5.5
+    CA: n 669, headroom median 7.1, multiplier median 6.3
+  lag (09_warming_hazard_lag.npz, dT 4.03 K): all cells headroom 4.8, multiplier 4.64
+    WA: n 524, headroom median 2.5, multiplier median 2.5
+    OR: n 610, headroom median 6.2, multiplier median 6.0
+    CA: n 669, headroom median 7.1, multiplier median 6.8

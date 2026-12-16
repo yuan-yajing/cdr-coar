@@ -1,0 +1,102 @@
+30b - Century CoaR for every region: the century part of 09_warming_hazard.py on each region's own inputs.
+interface checks:
+  (2) 30a pilot cur mediated fire fits vs 04c: max |difference| 1.8e-02 posterior sd (sev_fire Stdev for u) -> PASS
+==============================================================================================================
+pilot: multipliers equal CDR 88/90's: True
+pilot: 1,803 cells; fire-season warming 2030s 1.14 K, 2080s 4.03 K (annual 0.89, 3.34); t copula nu 3, a1 0.491 l1 18.8 km, a2 0.504 l2 27.6 km; sigma fire 0.310, other 0.440; multipliers filled with the state median: fire 6.0%, other 0.0% of cells
+  conv temperature response   near med  far med  far p10  far p90 per K (far)
+  -    process                    1.18     1.46     1.14     2.64       0.094
+  cur: observed fire-season trend 1981-2022 0.439 K/decade
+  cur  interannual                2.87    39.82    34.64    53.69       0.914
+  cur  detrended                  2.06    12.64    11.80    14.49       0.629
+  cur  trend-implied              7.17   886.09   701.37  1542.93       1.684
+  cur  space-for-time             1.05     1.17     1.14     1.21       0.038
+  lag: observed fire-season trend 1983-2022 0.448 K/decade
+  lag  interannual                3.94   120.69   103.54   168.42       1.189
+  lag  detrended                  2.97    46.32    43.78    51.75       0.952
+  lag  trend-implied              6.32   573.47   455.00   990.29       1.576
+  lag  space-for-time             1.04     1.16     1.14     1.21       0.037
+
+  base rate                  conv temperature response    P(rev)    E[L]  CoaR95  CoES95 CoaR vs process
+  LANDFIRE floor (article)   -    process                  0.578  0.4140  0.6164  0.6701           +0.0%
+  no floor                   -    process                  0.402  0.3007  0.4226  0.4640           +0.0%
+  LANDFIRE floor (article)   cur  interannual              0.990  0.8404  0.9037  0.9181          +46.6%
+  no floor                   cur  interannual              0.715  0.5811  0.6536  0.6760          +54.7%
+  LANDFIRE floor (article)   cur  detrended                0.927  0.7129  0.8308  0.8563          +34.8%
+  no floor                   cur  detrended                0.619  0.4803  0.5708  0.6001          +35.0%
+  LANDFIRE floor (article)   cur  trend-implied            1.000  0.9574  0.9712  0.9749          +57.6%
+  no floor                   cur  trend-implied            0.881  0.7851  0.8280  0.8404          +95.9%
+  LANDFIRE floor (article)   cur  space-for-time           0.516  0.3708  0.5724  0.6284           -7.1%
+  no floor                   cur  space-for-time           0.372  0.2777  0.3997  0.4423           -5.4%
+  LANDFIRE floor (article)   lag  interannual              0.999  0.9084  0.9419  0.9500          +52.8%
+  no floor                   lag  interannual              0.788  0.6666  0.7253  0.7430          +71.6%
+  LANDFIRE floor (article)   lag  detrended                0.994  0.8548  0.9124  0.9250          +48.0%
+  no floor                   lag  detrended                0.730  0.5942  0.6663  0.6878          +57.6%
+  LANDFIRE floor (article)   lag  trend-implied            1.000  0.9509  0.9671  0.9714          +56.9%
+  no floor                   lag  trend-implied            0.861  0.7619  0.8071  0.8205          +91.0%
+  LANDFIRE floor (article)   lag  space-for-time           0.515  0.3701  0.5717  0.6279           -7.3%
+  no floor                   lag  space-for-time           0.371  0.2773  0.3994  0.4419           -5.5%
+  run time 549 s
+interface checks (pilot):
+  (1) process case vs 09 Lc_process: max |difference| 0.0e+00 -> PASS
+      interannual      CoaR95 0.9037 vs 09 0.9037
+      detrended        CoaR95 0.8308 vs 09 0.8308
+      trend-implied    CoaR95 0.9712 vs 09 0.9712
+      space-for-time   CoaR95 0.5724 vs 09 0.5721
+  (3) temperature cases (cur, floor) vs 09: max relative CoaR95 difference 4.3e-04 -> PASS
+  (4) warming vs cc.pilot_warming: max |difference| 6.7e-16 K; trend vs 09's 0.4387 K/decade: |difference| 1.1e-07 -> PASS
+==============================================================================================================
+se_australia: 1,431 cells; fire-season warming 2030s 0.68 K, 2080s 2.80 K (annual 0.65, 2.63); t copula nu 2, a1 0.645 l1 22.4 km, a2 0.350 l2 416.1 km; sigma fire 0.190, other 0.255; multipliers filled with the regional median: fire 11.1%, other 0.0% of cells
+  conv temperature response   near med  far med  far p10  far p90 per K (far)
+  -    process                    1.11     1.31     1.00     1.97       0.096
+  cur: observed fire-season trend 1981-2022 0.236 K/decade
+  cur  interannual                2.71    58.38    46.29    76.59       1.454
+  cur  detrended                  2.00    17.07    14.43    20.27       1.014
+  cur  trend-implied             67.84 17825851.89 12309798.32 53368506.68       5.969
+  cur  space-for-time             0.92     0.71     0.69     0.74      -0.123
+  lag: observed fire-season trend 1983-2022 0.304 K/decade
+  lag  interannual                3.80   224.98   168.78   328.50       1.936
+  lag  detrended                  2.61    50.58    40.56    64.66       1.403
+  lag  trend-implied             33.57 1117818.35 767104.51 3124043.23       4.979
+  lag  space-for-time             0.92     0.71     0.69     0.74      -0.121
+
+  base rate                  conv temperature response    P(rev)    E[L]  CoaR95  CoES95 CoaR vs process
+  no floor                   -    process                  0.472  0.3499  0.5433  0.6027           +0.0%
+  no floor                   cur  interannual              0.949  0.7802  0.8552  0.8735          +57.4%
+  no floor                   cur  detrended                0.829  0.6364  0.7568  0.7877          +39.3%
+  no floor                   cur  trend-implied            1.000  0.9866  0.9920  0.9933          +82.6%
+  no floor                   cur  space-for-time           0.388  0.2922  0.4958  0.5599           -8.7%
+  no floor                   lag  interannual              0.996  0.8876  0.9231  0.9329          +69.9%
+  no floor                   lag  detrended                0.938  0.7644  0.8458  0.8642          +55.7%
+  no floor                   lag  trend-implied            1.000  0.9815  0.9881  0.9899          +81.9%
+  no floor                   lag  space-for-time           0.389  0.2927  0.4966  0.5603           -8.6%
+  run time 158 s
+==============================================================================================================
+mediterranean: 1,794 cells; fire-season warming 2030s 1.11 K, 2080s 4.37 K (annual 0.88, 3.34); t copula nu 3, a1 0.606 l1 13.9 km, a2 0.389 l2 230.3 km; sigma fire 0.530, other 0.335; multipliers filled with the regional median: fire 15.1%, other 0.0% of cells
+  conv temperature response   near med  far med  far p10  far p90 per K (far)
+  -    process                    1.40     2.41     1.69     3.77       0.201
+  cur: observed fire-season trend 1981-2022 0.406 K/decade
+  cur  interannual                1.68     7.61     7.47     8.01       0.465
+  cur  detrended                  1.09     1.35     1.18     2.15       0.069
+  cur  trend-implied              6.39   825.48   366.95  2528.78       1.538
+  cur  space-for-time             1.03     1.14     1.12     1.23       0.031
+  lag: observed fire-season trend 1982-2022 0.402 K/decade
+  lag  interannual                2.32    26.92    22.34    29.15       0.754
+  lag  detrended                  1.36     3.27     2.93     4.75       0.272
+  lag  trend-implied              6.49   895.07   399.41  2665.56       1.557
+  lag  space-for-time             1.04     1.15     1.12     1.23       0.031
+
+  base rate                  conv temperature response    P(rev)    E[L]  CoaR95  CoES95 CoaR vs process
+  no floor                   -    process                  0.276  0.1910  0.3396  0.3933           +0.0%
+  no floor                   cur  interannual              0.407  0.2731  0.4293  0.4796          +26.4%
+  no floor                   cur  detrended                0.232  0.1622  0.2999  0.3512          -11.7%
+  no floor                   cur  trend-implied            0.983  0.8406  0.9052  0.9164         +166.5%
+  no floor                   cur  space-for-time           0.202  0.1421  0.2810  0.3336          -17.2%
+  no floor                   lag  interannual              0.585  0.4034  0.5632  0.6054          +65.8%
+  no floor                   lag  detrended                0.314  0.2140  0.3591  0.4109           +5.7%
+  no floor                   lag  trend-implied            0.985  0.8455  0.9075  0.9185         +167.2%
+  no floor                   lag  space-for-time           0.202  0.1422  0.2810  0.3337          -17.2%
+  run time 341 s
+
+interface checks: PASS
+total run time 1059 s

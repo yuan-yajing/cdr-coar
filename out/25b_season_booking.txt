@@ -1,0 +1,46 @@
+====================================================================================================
+pilot: box (-125.0, -114.0) E, (32.0, 49.0) N; record mtbs
+  MTBS Wildfire in the box: 5,780 perimeters with a date, 31.67 Mha
+  record final date 2026-08-18 -> complete through 2025; perimeters in the last years: 2022:123, 2023:83, 2024:182, 2025:54, 2026:28
+  forest cells 6,929; GFC years 2001-2022
+  forest burned area by month: Jun 7.3%, Jul 34.9%, Aug 37.6%, Sep 13.2%, Oct 4.4%, Nov 1.0%, Dec 1.1%
+  all GFC years: season (>= 90% of forest burned area) Jun-Sep (4 months, 93.0%); at 80%: Jul-Sep (85.7%)
+    booking with season Jun-Sep: GFC year G holds 1.4% from the season ending in G-2, 31.1% from the season ending in G-1, 62.3% from the season ending in G, 0.0% from the season ending in G+1, 5.2% from months outside the season
+  block bootstrap (200 draws, 96 blocks): season reproduced in 80%; booking (season fixed) 90%: j=-2 1.0%-2.0%, j=-1 27.6%-34.5%, j=+0 59.3%-65.7%, j=+1 0.0%-0.0%
+  GFC years <= 2012: season (>= 90% of forest burned area) Jun-Oct (5 months, 98.8%); at 80%: Jun-Sep (88.5%)
+    booking with season Jun-Sep: GFC year G holds 0.8% from the season ending in G-2, 18.5% from the season ending in G-1, 75.2% from the season ending in G, 0.0% from the season ending in G+1, 5.5% from months outside the season
+  GFC years >= 2013: season (>= 90% of forest burned area) Jul-Sep (3 months, 92.0%); at 80%: Jul-Sep (92.0%)
+    booking with season Jun-Sep: GFC year G holds 1.7% from the season ending in G-2, 35.0% from the season ending in G-1, 58.1% from the season ending in G, 0.0% from the season ending in G+1, 5.1% from months outside the season
+====================================================================================================
+se_australia: box (140.0, 154.0) E, (-44.0, -28.0) N; record ga
+  GA Bushfire in the box: 51,204; dated 1 January 20,635 (40.3% of records, 42.2% of area) -> dropped
+  GA Bushfire kept: 30,569 perimeters with a date, 22.30 Mha
+  record final date 2024-10-07 -> complete through 2023; perimeters in the last years: 2020:875, 2021:692, 2022:430, 2023:2160, 2024:789
+  forest cells 5,387; GFC years 2001-2022
+  forest burned area by month: Jan 31.6%, Feb 7.3%, Mar 0.8%, Jul 0.5%, Aug 3.2%, Sep 4.6%, Oct 13.0%, Nov 15.9%, Dec 22.3%
+  all GFC years: season (>= 90% of forest burned area) Oct-Feb (5 months, 90.2%); at 80%: Oct-Jan (82.9%)
+    booking with season Oct-Feb: GFC year G holds 0.2% from the season ending in G-2, 0.9% from the season ending in G-1, 68.2% from the season ending in G, 21.4% from the season ending in G+1, 9.3% from months outside the season
+  block bootstrap (200 draws, 106 blocks): season reproduced in 62%; booking (season fixed) 90%: j=-2 0.0%-0.6%, j=-1 0.2%-1.7%, j=+0 57.7%-80.4%, j=+1 12.9%-29.1%
+  GFC years <= 2012: season (>= 90% of forest burned area) Oct-Feb (5 months, 92.9%); at 80%: Nov-Feb (86.2%)
+    booking with season Oct-Feb: GFC year G holds 0.4% from the season ending in G-2, 1.9% from the season ending in G-1, 84.0% from the season ending in G, 6.7% from the season ending in G+1, 6.9% from months outside the season
+  GFC years >= 2013: season (>= 90% of forest burned area) Sep-Feb (6 months, 93.9%); at 80%: Oct-Jan (82.8%)
+    booking with season Oct-Feb: GFC year G holds 0.3% from the season ending in G-2, 1.0% from the season ending in G-1, 67.8% from the season ending in G, 22.4% from the season ending in G+1, 8.5% from months outside the season
+  ignitions from 2006 (GFC years >= 2008): season (>= 90% of forest burned area) Sep-Feb (6 months, 93.5%); at 80%: Oct-Feb (87.5%)
+    booking with season Oct-Feb: GFC year G holds 0.2% from the season ending in G-2, 0.8% from the season ending in G-1, 67.7% from the season ending in G, 22.1% from the season ending in G+1, 9.2% from months outside the season
+====================================================================================================
+mediterranean: box (-10.0, 30.0) E, (34.0, 46.0) N; record effis
+  EFFIS 2000-2015 (request), >= 30 ha: 11,542 perimeters with a date, 4.80 Mha
+  EFFIS 2016- (public), >= 30 ha: 13,241 perimeters with a date, 4.69 Mha
+  record final date 2026-11-09 -> complete through 2025; perimeters in the last years: 2022:1502, 2023:1262, 2024:987, 2025:1439, 2026:1839
+  forest cells 6,646; GFC years 2002-2022
+  forest burned area by month: Feb 0.7%, Mar 0.8%, May 0.7%, Jun 7.4%, Jul 28.5%, Aug 47.0%, Sep 7.5%, Oct 6.2%
+  all GFC years: season (>= 90% of forest burned area) Jun-Sep (4 months, 90.4%); at 80%: Jul-Sep (83.0%)
+    booking with season Jun-Sep: GFC year G holds 0.3% from the season ending in G-2, 18.6% from the season ending in G-1, 65.0% from the season ending in G, 0.0% from the season ending in G+1, 16.1% from months outside the season
+  block bootstrap (200 draws, 180 blocks): season reproduced in 55%; booking (season fixed) 90%: j=-2 0.0%-0.9%, j=-1 15.0%-22.1%, j=+0 60.1%-70.7%, j=+1 0.0%-0.0%
+  GFC years <= 2012: season (>= 90% of forest burned area) Jul-Sep (3 months, 90.2%); at 80%: Jul-Aug (82.9%)
+    booking with season Jun-Sep: GFC year G holds 0.4% from the season ending in G-2, 29.7% from the season ending in G-1, 66.5% from the season ending in G, 0.0% from the season ending in G+1, 3.4% from months outside the season
+  GFC years >= 2013: season (>= 90% of forest burned area) Jun-Oct (5 months, 96.0%); at 80%: Jul-Oct (85.9%)
+    booking with season Jun-Sep: GFC year G holds 0.7% from the season ending in G-2, 13.6% from the season ending in G-1, 65.3% from the season ending in G, 0.0% from the season ending in G+1, 20.3% from months outside the season
+
+====================================================================================================
+pilot check: the article's June-September is reproduced by the season criterion (gives Jun-Sep)

@@ -1,0 +1,40 @@
+14 - Fire-season (June-September) warming of the pilot region relative to global warming, CMIP6
+IPCC WGI Atlas regional means (Iturbide et al. 2020), 19 models of MSD-data script 53; region WNA (land); global = 'world' (land+sea); baseline 2001-2022 (historical + scenario)
+ratio = multi-model mean regional warming / multi-model mean global warming ('mid' = mean of SSP2-4.5 and SSP5-8.5, the convention of the 1.22 of the Methods)
+
+scenario decade   n  global  WNA ann  WNA JJAS ratio ann ratio JJAS JJAS/ann  per-model JJAS/global p10-p90
+mid      2030s   17   +0.69    +1.00     +1.18     1.455      1.712    1.176  1.23-2.26
+mid      2080s   17   +2.61    +3.57     +4.03     1.367      1.542    1.128  1.37-1.80
+ssp245   2030s   18   +0.62    +0.81     +0.97     1.296      1.567    1.209  0.81-2.36
+ssp245   2080s   18   +1.82    +2.49     +2.68     1.370      1.473    1.075  1.29-1.77
+ssp370   2030s   17   +0.63    +0.97     +1.12     1.536      1.779    1.159  1.07-2.67
+ssp370   2080s   17   +2.72    +3.84     +4.48     1.409      1.645    1.167  1.43-1.84
+ssp585   2030s   18   +0.77    +1.22     +1.38     1.594      1.803    1.131  1.32-2.25
+ssp585   2080s   18   +3.46    +4.72     +5.42     1.363      1.566    1.148  1.40-1.80
+
+pilot box vs WNA, same 17 models, mid scenarios, 2080s:
+  annual ratio pilot box (cmip6_deltas, gridded) 1.229; Atlas WNA 1.367; factor pilot/WNA 0.899
+  global warming 2080s: gridded +2.62 K, Atlas 'world' +2.61 K
+  JJAS ratio: WNA 1.542; rescaled to the pilot box 1.386 (JJAS/annual of WNA 1.128 times the pilot annual ratio 1.229)
+
+Methods convention (mid, 2080s): pilot ratio annual 1.23, JJAS 1.39; observed fire sensitivity per K global 1.16 -> 1.30; detrended 0.79 -> 0.89; ratio to the process models (0.139) 8.3 -> 9.4
+SSP3-7.0, 2080s: pilot ratio annual 1.27, JJAS 1.48; observed fire sensitivity per K global 1.19 -> 1.39; detrended 0.81 -> 0.95; ratio to the process models (0.139) 8.6 -> 10.0
+warming of the fire season relative to the annual mean, WNA, mid scenarios, 2030s: 1.176 (+1.18 K against +1.00 K)
+warming of the fire season relative to the annual mean, WNA, mid scenarios, 2080s: 1.128 (+4.03 K against +3.57 K)
+
+written out/14_fire_season.json: ratio_rg 1.3864, JJAS/annual 2030s 1.1760, 2080s 1.1281
+
+14b - ERA5 1981-2022, pilot-cell mean (nearest point of each of the 1,803 cells), linear trends:
+  1981-2022: annual +0.285 K/decade, June-September +0.439 K/decade, ratio 1.54
+  2001-2022: annual +0.389 K/decade, June-September +0.600 K/decade, ratio 1.54
+  (a trend ratio over 42 years mixes forced warming with internal variability; it is a consistency check of the sign of the seasonal amplification, not an estimate of it)
+
+14c - ceiling A by state, interannual response, 2080s
+  old (2080s warming 3.34 K): all cells headroom 4.8, multiplier 4.12
+    WA: n 524, headroom median 2.5, multiplier median 2.3
+    OR: n 610, headroom median 6.2, multiplier median 5.0
+    CA: n 669, headroom median 7.1, multiplier median 5.7
+  new (2080s warming 3.77 K): all cells headroom 4.8, multiplier 4.31
+    WA: n 524, headroom median 2.5, multiplier median 2.4
+    OR: n 610, headroom median 6.2, multiplier median 5.3
+    CA: n 669, headroom median 7.1, multiplier median 6.1

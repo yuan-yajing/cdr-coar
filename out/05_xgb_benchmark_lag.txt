@@ -1,0 +1,76 @@
+[lag convention for fire: 36_estimators_lag.py] 05 - M1 benchmark: gradient-boosted hazard (XGBoost) against the parametric proportional-hazards model.
+
+cell-years 39666; training 2001-2015 (27045), test 2016-2022 (12621)
+
+  tuned fire  xgb_same frequency {'max_depth': 5, 'min_child_weight': 20, 'rounds': 762}, severity {'max_depth': 3, 'min_child_weight': 5, 'rounds': 6}
+  tuned fire  xgb_rich frequency {'max_depth': 5, 'min_child_weight': 20, 'rounds': 210}, severity {'max_depth': 3, 'min_child_weight': 20, 'rounds': 47}
+  tuned other xgb_same frequency {'max_depth': 5, 'min_child_weight': 20, 'rounds': 746}, severity {'max_depth': 5, 'min_child_weight': 5, 'rounds': 164}
+  tuned other xgb_rich frequency {'max_depth': 5, 'min_child_weight': 5, 'rounds': 63}, severity {'max_depth': 5, 'min_child_weight': 5, 'rounds': 96}
+
+fire: test event frequency 0.421 (training 0.459); test mean loss 1.70e-02 (training 5.87e-03)
+  model     mode           AUC     BSS  logloss | rho cells pred/obs MSE skill
+  cox_paper conditional  0.855  +0.351   0.5019 |     0.714     0.33    +0.003
+  cox_paper plug-in      0.855  +0.353   0.4999 |     0.714     0.32    +0.003
+  cox_paper replay       0.855  +0.353   0.4984 |     0.714     0.32    +0.003
+  cox_m1    conditional  0.854  +0.357   0.4918 |     0.715     0.59    -0.030
+  cox_m1    plug-in      0.855  +0.356   0.4963 |     0.713     0.37    -0.002
+  cox_m1    replay       0.855  +0.354   0.4975 |     0.712     0.33    -0.001
+  xgb_same  conditional  0.841  +0.335   0.4959 |     0.795     0.35    +0.017
+  xgb_same  plug-in      0.846  +0.344   0.4881 |     0.787     0.34    +0.018
+  xgb_same  replay       0.849  +0.345   0.4845 |     0.792     0.33    +0.016
+  xgb_rich  conditional  0.903  +0.469   0.4058 |     0.907     0.36    +0.035
+  xgb_rich  plug-in      0.907  +0.491   0.3853 |     0.902     0.32    +0.030
+  xgb_rich  replay       0.909  +0.474   0.3970 |     0.905     0.30    +0.025
+  calibration by quintile of the predicted cell rate (replay), observed/predicted relative to the pilot total (1 = calibrated):
+  model         Q1     Q2     Q3     Q4     Q5
+  cox_paper   5.71   4.31   4.01   2.60   0.55   lowest quintile: predicted 9.1e-06, observed 1.6e-04, cells without loss 93%
+  cox_m1      5.10   3.37   3.63   2.68   0.53   lowest quintile: predicted 9.6e-06, observed 1.5e-04, cells without loss 93%
+  xgb_same    0.18   0.22   0.39   0.94   1.58   lowest quintile: predicted 2.3e-04, observed 1.3e-04, cells without loss 94%
+  xgb_rich    0.00   0.10   0.32   0.86   1.40   lowest quintile: predicted 9.8e-05, observed 2.9e-07, cells without loss 99%
+
+other: test event frequency 0.097 (training 0.143); test mean loss 6.53e-05 (training 1.58e-04)
+  model     mode           AUC     BSS  logloss | rho cells pred/obs MSE skill
+  cox_paper conditional  0.751  -0.080   0.3273 |     0.476     2.20    +0.244
+  cox_paper plug-in      0.752  -0.090   0.3291 |     0.477     2.23    +0.232
+  cox_paper replay       0.752  -0.094   0.3293 |     0.478     2.25    +0.230
+  cox_m1    conditional  0.747  -0.026   0.3191 |     0.475     1.83    +0.314
+  cox_m1    plug-in      0.750  -0.062   0.3241 |     0.477     1.98    +0.319
+  cox_m1    replay       0.751  -0.095   0.3299 |     0.477     2.19    +0.269
+  xgb_same  conditional  0.717  -0.044   0.3240 |     0.430     1.28    +0.553
+  xgb_same  plug-in      0.729  -0.010   0.3146 |     0.435     1.25    +0.537
+  xgb_same  replay       0.734  -0.054   0.3197 |     0.436     1.69    +0.529
+  xgb_rich  conditional  0.795  +0.088   0.2830 |     0.721     1.13    +0.577
+  xgb_rich  plug-in      0.803  +0.127   0.2732 |     0.723     1.02    +0.579
+  xgb_rich  replay       0.805  +0.067   0.2891 |     0.710     1.48    +0.578
+  calibration by quintile of the predicted cell rate (replay), observed/predicted relative to the pilot total (1 = calibrated):
+  model         Q1     Q2     Q3     Q4     Q5
+  cox_paper   5.34   7.23   3.40   3.08   0.64   lowest quintile: predicted 1.9e-06, observed 4.4e-06, cells without loss 93%
+  cox_m1      3.84   7.92   3.52   2.77   0.65   lowest quintile: predicted 1.8e-06, observed 3.2e-06, cells without loss 93%
+  xgb_same    2.23   4.02   1.59   1.76   0.69   lowest quintile: predicted 5.1e-06, observed 6.7e-06, cells without loss 89%
+  xgb_rich    0.04   0.05   0.34   0.65   1.35   lowest quintile: predicted 1.6e-05, observed 4.4e-07, cells without loss 99%
+
+check: plug-in cox_paper rates vs out/wu/cox_hazard.npz, max rel diff fire 4.44e-15, other 3.77e-15; max|max(Cox, LANDFIRE) - Cox_floor_fire| 0.00e+00 (10 cells without LANDFIRE rate set to the median)
+
+Per-cell annual expected loss rate, fitted on 2001-2022 (pilot mean; Spearman with the observed 2001-2022 cell mean):
+  observed    fire 9.41e-03, other 1.28e-04
+  cox_paper plug-in  fire 8.97e-03 (rho 0.946), other 1.21e-04 (rho 0.805); fire below the LANDFIRE floor in 60% of cells
+  cox_paper replay   fire 8.96e-03 (rho 0.946), other 1.21e-04 (rho 0.805); fire below the LANDFIRE floor in 60% of cells
+  cox_m1    replay   fire 1.07e-02 (rho 0.928), other 1.18e-04 (rho 0.805); fire below the LANDFIRE floor in 58% of cells
+  xgb_same  replay   fire 7.68e-03 (rho 0.878), other 9.85e-05 (rho 0.618); fire below the LANDFIRE floor in 37% of cells
+  xgb_rich  replay   fire 6.97e-03 (rho 0.952), other 1.02e-04 (rho 0.907); fire below the LANDFIRE floor in 50% of cells
+check: SSP3-7.0 path of the article rates vs the pilot model of script 90: fire max|dH| 0.00e+00, other 0.00e+00
+
+Effect on the pilot (uniform afforestation, SSP3-7.0, 100 yr, K = 4000 common random numbers):
+  model     rates    floor  P(rev)    E[L]  CoaR95  CoES95  vs article (SE)  vs cox_paper replay (SE)
+  cox_paper plug-in  True    0.578  0.4140  0.6164  0.6701     +0.0% (0.0)            +0.0% (0.0)
+  cox_paper replay   True    0.579  0.4140  0.6164  0.6701     +0.0% (0.0)            +0.0% (0.0)
+  cox_m1    replay   True    0.584  0.4219  0.6209  0.6744     +0.7% (0.2)            +0.7% (0.2)
+  xgb_same  replay   True    0.609  0.4217  0.6378  0.6915     +3.5% (0.3)            +3.5% (0.3)
+  xgb_rich  replay   True    0.587  0.4076  0.6212  0.6755     +0.8% (0.3)            +0.8% (0.3)
+  cox_paper plug-in  False   0.402  0.3007  0.4226  0.4640    -31.4% (0.3)            -0.0% (0.0)
+  cox_paper replay   False   0.402  0.3007  0.4227  0.4640    -31.4% (0.3)            +0.0% (0.0)
+  cox_m1    replay   False   0.418  0.3159  0.4398  0.4795    -28.6% (0.3)            +4.1% (0.2)
+  xgb_same  replay   False   0.527  0.3706  0.5474  0.5954    -11.2% (0.3)           +29.5% (0.5)
+  xgb_rich  replay   False   0.450  0.3206  0.4697  0.5153    -23.8% (0.3)           +11.1% (0.3)
+
+run time 411 s

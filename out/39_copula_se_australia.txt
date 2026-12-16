@@ -1,0 +1,35 @@
+39 - Pair-copula families for the tail dependence of annual natural disturbance: the plan's M2 asks for the t,
+
+region se_australia: 1431 cells, 22 years, 12000 pairs; stored fits D:\download\CoaR\out\29_tail_se_australia.npz; best nu of the stored profile 2
+
+  family           logCL     vs t tr(JH^-1)       CLAIC     vs t boot wins  rho16  lamU16  lamL16  rho100  rho500 restart |score| eig H min/max kept
+  gauss        -304847.6  -1177.1     197.4    610090.0  +2501.9         0  0.717   0.000   0.000   0.400   0.255    0.00   0.013       6.1e-10    3
+  t 2          -303670.5     +0.0     123.6    607588.1     +0.0        50  0.653   0.485   0.485   0.283   0.105    0.00   0.009       1.1e-09    3
+  clayton      -307133.3  -3462.8     319.4    614905.4  +7317.3         0  0.815   0.000   0.798   0.483   0.312    0.00   0.006       1.1e-09    3
+  gumbel       -303753.4    -83.0     134.2    607775.3   +187.2         6  0.616   0.508   0.000   0.299   0.188    0.00   0.015       1.7e-09    3
+  s-clayton    -303776.2   -105.8     133.4    607819.3   +231.2         4  0.546   0.551   0.000   0.279   0.175    0.00   0.019       8.0e-05    4
+  s-gumbel     -305375.1  -1704.6     252.5    611255.2  +3667.1         0  0.779   0.000   0.651   0.465   0.303    0.00   0.009      -7.1e-10    3
+
+  year bootstrap of logCL minus the t's (parameters at the full-data fits, B = 60), 5-95%: gauss [-1673.3, -393.0]; clayton [-4479.2, -888.7]; gumbel [-340.7, +121.1]; s-clayton [-392.5, +109.2]; s-gumbel [-2287.8, -597.2]
+
+  P(both cells of a pair in category >= 2, i.e. >= 1% lost), per 1,000 pair-years, by distance class (km); observed, then fitted / observed
+       class  pairs  observed     gauss         t   clayton    gumbel s-clayton  s-gumbel
+       15-50   3239     30.35      0.77      0.87      0.51      0.89      0.92      0.71
+      50-150   2761     19.21      0.70      0.89      0.45      0.87      0.89      0.63
+     150-500   3116     13.25      0.79      1.05      0.52      1.02      1.02      0.70
+    500-1500   2884      9.91      0.84      1.23      0.68      1.02      0.98      0.79
+
+  P(both cells of a pair in category >= 3, i.e. >= 5% lost), per 1,000 pair-years, by distance class (km); observed, then fitted / observed
+       class  pairs  observed     gauss         t   clayton    gumbel s-clayton  s-gumbel
+       15-50   3239     17.33      0.55      0.70      0.28      0.71      0.74      0.48
+      50-150   2761      9.73      0.47      0.73      0.24      0.70      0.71      0.39
+     150-500   3116      6.33      0.51      0.89      0.27      0.83      0.81      0.42
+    500-1500   2884      3.15      0.72      1.50      0.50      1.11      0.99      0.64
+
+Checks
+  (1) logCL of the t (nu 2) and the Gaussian at the stored parameters vs the stored profile: max relative difference 0.0e+00: PASS
+  (2) bootstrap logCL of the same two vs the stored bootstrap, 60 replicates: max relative difference 0.0e+00: PASS
+  (3) category probabilities at the fitted parameters: worst negative mass or sum error 2.2e-16: PASS
+  (4) restart gain at most 0.00 (< 0.5), largest score component 0.019 (< 1), yearly sum = logCL to 2.0e-15: PASS
+all checks PASS
+run time 1490 s

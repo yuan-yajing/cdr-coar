@@ -1,0 +1,70 @@
+40b - The gradient-boosted hazard of the estimator comparison (05 under the lag convention, 36) with the two M1
+
+covariates: age_mean 44.0-107.8 yr (14 cells missing), twi_mean 8.54-15.74
+  tuned fire  xgb_rich frequency {'max_depth': 5, 'min_child_weight': 20, 'rounds': 210}, severity {'max_depth': 3, 'min_child_weight': 20, 'rounds': 47}
+  tuned fire  +age     frequency {'max_depth': 3, 'min_child_weight': 5, 'rounds': 517}, severity {'max_depth': 3, 'min_child_weight': 5, 'rounds': 60}
+  tuned fire  +twi     frequency {'max_depth': 3, 'min_child_weight': 20, 'rounds': 572}, severity {'max_depth': 3, 'min_child_weight': 20, 'rounds': 65}
+  tuned fire  +age+twi frequency {'max_depth': 3, 'min_child_weight': 5, 'rounds': 430}, severity {'max_depth': 3, 'min_child_weight': 20, 'rounds': 27}
+  tuned other xgb_rich frequency {'max_depth': 5, 'min_child_weight': 5, 'rounds': 63}, severity {'max_depth': 5, 'min_child_weight': 5, 'rounds': 96}
+  tuned other +age     frequency {'max_depth': 5, 'min_child_weight': 5, 'rounds': 63}, severity {'max_depth': 5, 'min_child_weight': 5, 'rounds': 95}
+  tuned other +twi     frequency {'max_depth': 5, 'min_child_weight': 5, 'rounds': 60}, severity {'max_depth': 5, 'min_child_weight': 5, 'rounds': 105}
+  tuned other +age+twi frequency {'max_depth': 5, 'min_child_weight': 5, 'rounds': 58}, severity {'max_depth': 5, 'min_child_weight': 5, 'rounds': 112}
+
+fire: test 2016-2022, models fitted 2001-2015
+  model     mode           AUC     BSS  logloss | rho cells pred/obs MSE skill
+  xgb_rich  conditional  0.903  +0.469   0.4058 |     0.907     0.36    +0.035
+  +age      conditional  0.904  +0.473   0.4043 |     0.910     0.36    +0.038
+  +twi      conditional  0.904  +0.472   0.4053 |     0.910     0.36    +0.040
+  +age+twi  conditional  0.904  +0.477   0.4000 |     0.906     0.35    +0.029
+    change against xgb_rich, cell-block bootstrap 90% (400): +age logloss -0.0032 to +0.0003, MSE skill +0.003 to +0.004; +twi logloss -0.0025 to +0.0013, MSE skill +0.005 to +0.007; +age+twi logloss -0.0077 to -0.0040, MSE skill -0.007 to -0.005
+  xgb_rich  plug-in      0.907  +0.491   0.3853 |     0.902     0.32    +0.030
+  +age      plug-in      0.908  +0.497   0.3817 |     0.907     0.30    +0.030
+  +twi      plug-in      0.909  +0.498   0.3802 |     0.908     0.30    +0.031
+  +age+twi  plug-in      0.909  +0.497   0.3812 |     0.903     0.33    +0.027
+    change against xgb_rich, cell-block bootstrap 90% (400): +age logloss -0.0049 to -0.0021, MSE skill -0.001 to -0.000; +twi logloss -0.0064 to -0.0036, MSE skill +0.000 to +0.002; +age+twi logloss -0.0055 to -0.0025, MSE skill -0.004 to -0.003
+  xgb_rich  replay       0.909  +0.474   0.3970 |     0.905     0.30    +0.025
+  +age      replay       0.909  +0.475   0.3978 |     0.906     0.29    +0.026
+  +twi      replay       0.909  +0.476   0.3966 |     0.907     0.30    +0.028
+  +age+twi  replay       0.909  +0.477   0.3962 |     0.904     0.31    +0.022
+    change against xgb_rich, cell-block bootstrap 90% (400): +age logloss -0.0005 to +0.0020, MSE skill +0.001 to +0.002; +twi logloss -0.0018 to +0.0010, MSE skill +0.002 to +0.003; +age+twi logloss -0.0023 to +0.0006, MSE skill -0.004 to -0.002
+
+other: test 2016-2022, models fitted 2001-2015
+  model     mode           AUC     BSS  logloss | rho cells pred/obs MSE skill
+  xgb_rich  conditional  0.795  +0.088   0.2830 |     0.721     1.13    +0.577
+  +age      conditional  0.796  +0.088   0.2823 |     0.718     1.12    +0.579
+  +twi      conditional  0.797  +0.097   0.2810 |     0.718     1.07    +0.578
+  +age+twi  conditional  0.793  +0.089   0.2834 |     0.712     1.09    +0.576
+    change against xgb_rich, cell-block bootstrap 90% (400): +age logloss -0.0013 to +0.0001, MSE skill -0.002 to +0.005; +twi logloss -0.0028 to -0.0012, MSE skill -0.003 to +0.004; +age+twi logloss -0.0003 to +0.0013, MSE skill -0.004 to +0.002
+  xgb_rich  plug-in      0.803  +0.127   0.2732 |     0.723     1.02    +0.579
+  +age      plug-in      0.805  +0.131   0.2719 |     0.723     0.97    +0.582
+  +twi      plug-in      0.806  +0.131   0.2724 |     0.725     0.97    +0.580
+  +age+twi  plug-in      0.805  +0.128   0.2736 |     0.721     0.95    +0.581
+    change against xgb_rich, cell-block bootstrap 90% (400): +age logloss -0.0019 to -0.0007, MSE skill -0.001 to +0.006; +twi logloss -0.0015 to -0.0002, MSE skill -0.001 to +0.002; +age+twi logloss -0.0003 to +0.0009, MSE skill +0.001 to +0.004
+  xgb_rich  replay       0.805  +0.067   0.2891 |     0.710     1.48    +0.578
+  +age      replay       0.807  +0.066   0.2887 |     0.706     1.49    +0.582
+  +twi      replay       0.807  +0.070   0.2885 |     0.709     1.45    +0.580
+  +age+twi  replay       0.808  +0.073   0.2882 |     0.704     1.46    +0.582
+    change against xgb_rich, cell-block bootstrap 90% (400): +age logloss -0.0011 to +0.0001, MSE skill -0.002 to +0.008; +twi logloss -0.0013 to +0.0000, MSE skill -0.000 to +0.004; +age+twi logloss -0.0017 to -0.0002, MSE skill -0.001 to +0.010
+
+Per-cell annual expected loss rate, fitted on 2001-2022 (pilot mean; Spearman with xgb_rich's rates):
+  xgb_rich  fire 6.97e-03 (rho 1.000), other 1.02e-04 (rho 1.000)
+  +age      fire 6.94e-03 (rho 0.997), other 1.02e-04 (rho 0.987)
+  +twi      fire 6.96e-03 (rho 0.997), other 9.36e-05 (rho 0.984)
+  +age+twi  fire 6.98e-03 (rho 0.995), other 9.19e-05 (rho 0.979)
+
+Effect on the pilot (uniform afforestation, SSP3-7.0, 100 yr, K = 4000 common random numbers):
+  model     floor  P(rev)    E[L]  CoaR95  CoES95  vs xgb_rich (SE)
+  xgb_rich  True    0.587  0.4076  0.6212  0.6755      +0.0% (0.0)
+  +age      True    0.585  0.4062  0.6193  0.6739      -0.3% (0.1)
+  +twi      True    0.587  0.4073  0.6206  0.6754      -0.1% (0.1)
+  +age+twi  True    0.584  0.4059  0.6194  0.6735      -0.3% (0.1)
+  xgb_rich  False   0.450  0.3206  0.4697  0.5153      +0.0% (0.0)
+  +age      False   0.444  0.3165  0.4625  0.5080      -1.5% (0.2)
+  +twi      False   0.448  0.3194  0.4673  0.5124      -0.5% (0.2)
+  +age+twi  False   0.440  0.3145  0.4596  0.5040      -2.2% (0.2)
+
+check (1) xgb_rich tuning and scores equal 36's lag run, 8 lines: PASS
+check (2) xgb_rich engine losses and rates equal 36's npz: PASS
+check (3) covariates complete (TWI every cell, at most 14 cells without age): PASS
+all checks PASS
+run time 480 s

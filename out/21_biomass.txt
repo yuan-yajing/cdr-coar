@@ -1,0 +1,72 @@
+21 - Biomass stores under Cooling at Risk: biochar, harvested wood products and BECCS.
+
+all values in % of the contracted quantity (mass) or cooling; tail = VaR minus mean (points); c>m% = share of paths whose cooling share exceeds the mass share
+N = 5000; global annual-mean warming against 2001-2022: 0.71 K in the 2030s, 2.64 K after 2085
+
+store                                 T |   E[m]  CaR95   CVaR |   E[c] CoaR95   CoES |  Co/Ca  tailM  tailC  c>m%
+biochar, Q10 = 1.0                   30 |   3.84  18.08  26.35 |   1.94   9.18  13.74 |  0.508  14.24   7.23  34.6
+biochar, Q10 = 1.0                  100 |  10.41  48.56  62.32 |   5.79  27.18  37.08 |  0.560  38.16  21.39  34.7
+biochar, Q10 = 1.0                  200 |  16.17  73.54  84.52 |   9.44  43.73  54.89 |  0.595  57.37  34.29  34.7
+biochar, Q10 = 1.5                   30 |   3.93  17.39  25.59 |   1.95   8.75  13.19 |  0.503  13.46   6.80  34.0
+biochar, Q10 = 1.5                  100 |  11.83  49.03  63.07 |   6.29  26.91  36.89 |  0.549  37.20  20.62  31.7
+biochar, Q10 = 1.5                  200 |  19.24  74.72  85.69 |  10.79  44.04  55.31 |  0.589  55.48  33.25  31.3
+biochar, Q10 = 2.0                   30 |   4.20  18.67  25.65 |   2.06   9.35  13.15 |  0.501  14.46   7.28  31.3
+biochar, Q10 = 2.0                  100 |  13.45  53.13  64.57 |   6.98  29.11  37.48 |  0.548  39.69  22.13  26.9
+biochar, Q10 = 2.0                  200 |  22.30  79.13  87.25 |  12.29  47.31  56.39 |  0.598  56.83  35.02  26.3
+sawnwood, HL 35 yr                   30 |   1.91  21.94  27.84 |   1.00  10.38  13.40 |  0.473  20.03   9.38  45.3
+sawnwood, HL 35 yr                  100 |   0.98  56.21  65.69 |   1.58  24.18  29.82 |  0.430  55.23  22.60  45.3
+sawnwood, HL 35 yr                  200 | -12.47  80.82  87.71 |   1.00  29.01  34.93 |  0.359  93.29  28.01  45.3
+sawnwood, HL 35 yr, loss 0.5%/yr     30 |  15.11 100.00 100.00 |   7.26  63.33  82.22 |  0.633  84.89  56.07  41.1
+sawnwood, HL 35 yr, loss 0.5%/yr    100 |  38.81 100.00 100.00 |  16.41  81.99  91.21 |  0.820  61.19  65.58  29.0
+sawnwood, HL 35 yr, loss 0.5%/yr    200 |  57.72 100.00 100.00 |  19.92  83.52  91.95 |  0.835  42.28  63.60  17.1
+wood panels, HL 25 yr                30 |   1.59  29.08  35.85 |   0.94  13.50  17.02 |  0.464  27.49  12.56  45.8
+wood panels, HL 25 yr               100 |  -5.26  68.19  76.61 |   0.66  27.28  32.84 |  0.400  73.45  26.62  45.8
+wood panels, HL 25 yr               200 |    n/a    n/a    n/a |  -0.23  29.60  35.16 |    n/a    n/a  29.83   n/a
+wood panels, HL 25 yr, loss 0.5%/yr   30 |  14.72 100.00 100.00 |   7.13  60.34  81.17 |  0.603  85.28  53.21  41.5
+wood panels, HL 25 yr, loss 0.5%/yr  100 |  35.28 100.00 100.00 |  14.13  77.11  89.07 |  0.771  64.72  62.98  29.3
+wood panels, HL 25 yr, loss 0.5%/yr  200 |    n/a    n/a    n/a |  15.39  77.67  89.32 |    n/a    n/a  62.27   n/a
+paper, HL 2 yr                       30 |    n/a    n/a    n/a |  -0.22  34.50  41.46 |    n/a    n/a  34.72   n/a
+paper, HL 2 yr                      100 |    n/a    n/a    n/a |  -0.17  34.24  41.19 |    n/a    n/a  34.42   n/a
+paper, HL 2 yr                      200 |    n/a    n/a    n/a |  -0.16  34.20  41.14 |    n/a    n/a  34.36   n/a
+paper, HL 2 yr, loss 0.5%/yr         30 |    n/a    n/a    n/a |   1.50  38.57  52.71 |    n/a    n/a  37.07   n/a
+paper, HL 2 yr, loss 0.5%/yr        100 |    n/a    n/a    n/a |   1.53  38.29  52.43 |    n/a    n/a  36.76   n/a
+paper, HL 2 yr, loss 0.5%/yr        200 |    n/a    n/a    n/a |   1.54  38.22  52.38 |    n/a    n/a  36.68   n/a
+BECCS, 1 feedstock cell              30 |  15.79  90.00  95.08 |  10.98  80.46  90.27 |  0.894  74.21  69.48   0.0   (SSC trunc 0.0%)
+BECCS, 1 feedstock cell             100 |  15.81  90.00  95.08 |  15.08  88.55  94.35 |  0.984  74.19  73.48   0.0
+BECCS, 1 feedstock cell             200 |  15.83  90.00  95.08 |  15.47  89.31  94.74 |  0.992  74.17  73.85   0.0
+BECCS, 20 feedstock cells            30 |  15.49  36.52  43.86 |  10.77  28.35  35.73 |  0.776  21.03  17.58   0.0   (SSC trunc 0.0%)
+BECCS, 20 feedstock cells           100 |  15.51  36.54  43.87 |  14.79  35.10  42.54 |  0.961  21.03  20.31   0.0
+BECCS, 20 feedstock cells           200 |  15.53  36.56  43.89 |  15.18  35.86  43.24 |  0.981  21.03  20.68   0.0
+
+Checks
+  cooling share <= mass share at T = 100, on the 9 rows where the mass share is defined: yes   (Prop. 1 holds on a path whose lost share never decreases)
+  mass share undefined (contract below 1% of the stock at T) on 8 rows: paper, wood panels   (a declining-schedule store has no forward quantity to divide by; the cooling share still does)
+  wood products with the schedule kept, CoaR at T = 100: sawnwood 24.18%, wood panels 27.28%, paper 34.24%   (half-life risk alone; the certified decay is in the contract, so only the departure from it counts)
+  mean cooling loss negative on 4 rows: paper, HL 2 yr, wood panels, HL 25 yr   (expected and not an error: the certified half-life is a central estimate, so parameter risk is two-sided in the mean while the tail is one-sided -- see the note on the contract above)
+  CoaR non-decreasing from T = 30 to T = 200 on the 9 stores still holding stock at T = 30: yes
+  paper, released by T = 30, is flat instead: 34.50% -> 34.20%, 38.57% -> 38.22%   (extending the horizon adds years in which contract and stock are both zero)
+  biochar CoaR at T = 100: 27.18% at Q10 = 1.0 against 29.11% at Q10 = 2.0, a factor of 1.1   (the temperature sensitivity is swept, not estimated, so this is the span of an open parameter)
+
+What this adds to the article, and what it does not.
+  It closes the plan's fourth technology with a risk, not with a label: in 112_six_measures.py of the CDR
+  article biochar, wood products and BECCS are deterministic and bypass CVaR entirely, so they could not
+  appear in a CoaR or CoES figure at all. Here each has a documented reversal mechanism and is measured
+  with the same functional as forest, soil and geological storage.
+  It also turns up an argument for the cooling unit that the article does not yet make. On a store whose
+  contract declines by design -- a wood product, a decaying biochar pool -- the forward mass share l_T/C_T
+  divides by a contract that has itself nearly vanished, and past a few half-lives it stops being a
+  quantity at all: the rows above marked n/a are exactly those. The cooling share is finite and stable on
+  the same paths, because it integrates the whole stock path against the climate weights instead of
+  reading off one year. That is a failure of the mass measure on a class of real contracts, not a
+  numerical artefact, and it is independent of the article's existing arguments for the unit.
+  BECCS is the one store whose risk is not a parameter sweep: at T = 100 its CoaR is 88.55% with a single feedstock cell and 35.10% with 20, against
+  the geological leakage alone of script 02, so the feedstock plantation and not the reservoir carries
+  most of its reversal risk -- which is the article's own point about forest, arriving at a technology
+  that is usually classed as permanent.
+  The limits are real and should be stated wherever these numbers are used. The biochar and wood-product
+  risks here are parameter and hazard risk, not a calibrated climate response: the biochar Q10 is swept
+  because the literature does not constrain it (reported values straddle 1 to about 2 and differ by soil
+  type), and the wood-product early-loss hazard is a round number, not an estimate. Neither store has the
+  spatial dependence, the fuel ceiling or the observed temperature response that the pilot analysis has.
+  BECCS beyond year 100 holds its feedstock loss at the year-100 value because the engine stops there,
+  which understates the 200-year row.

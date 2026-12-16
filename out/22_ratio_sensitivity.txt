@@ -1,0 +1,42 @@
+22 - Sensitivity of the century results to the regional-to-global conversion ratio.
+
+K = 3000; portfolio = 07's f = 0.5 solution held fixed; CoES budget 189.24 pte; B_E = 333.7 pte
+regional fire elasticity 0.9402 per K of pilot fire-season temperature; other disturbance 0.29 per K global, unchanged in every case
+
+  case                ratio  b_fire |     S  dT2120    p95  tilt | CoES ex CoES cp  vs art  viol % |   Euler dCoES/ds excess %
+  article             1.477   1.388 |   100  0.0192  0.023  1.04 |  189.24  189.81   +0.00   +0.30 | 189.814  190.416    +0.32
+  10th percentile     1.235   1.161 |   100  0.0192  0.023  1.03 |  189.24  189.76   -0.03   +0.27 | 189.758  190.289    +0.28
+  per-model median    1.439   1.353 |   100  0.0192  0.023  1.04 |  189.24  189.81   -0.00   +0.30 | 189.807  190.398    +0.31
+  90th percentile     1.674   1.574 |   100  0.0192  0.023  1.04 |  189.24  189.86   +0.03   +0.33 | 189.863  190.520    +0.35
+
+  article             1.477   1.388 |   500  0.0971  0.115  1.20 |  189.24  192.17   +0.00   +1.55 | 192.166  195.247    +1.60
+  10th percentile     1.235   1.161 |   500  0.0969  0.114  1.17 |  189.24  191.87   -0.16   +1.39 | 191.865  194.594    +1.42
+  per-model median    1.439   1.353 |   500  0.0971  0.114  1.20 |  189.24  192.12   -0.02   +1.52 | 192.122  195.168    +1.59
+  90th percentile     1.674   1.574 |   500  0.0973  0.115  1.23 |  189.24  192.42   +0.13   +1.68 | 192.423  195.698    +1.70
+
+Checks
+  S = 100 GtCO2: coupled CoES non-decreasing in the ratio: yes   (a larger ratio means a larger hazard response per K of global warming, so it must not fall)
+    CoES over the 10th-90th interval: 189.76 to 189.86 pte, a spread of +0.06% against the article's 189.81 pte
+    breach of the 189.24 pte budget: +0.30% at the article's ratio, +0.27% at the 10th and +0.33% at the 90th percentile, so the conversion moves the breach by at most 0.03 points
+  S = 500 GtCO2: coupled CoES non-decreasing in the ratio: yes   (a larger ratio means a larger hazard response per K of global warming, so it must not fall)
+    CoES over the 10th-90th interval: 191.87 to 192.42 pte, a spread of +0.29% against the article's 192.17 pte
+    breach of the 189.24 pte budget: +1.55% at the article's ratio, +1.39% at the 10th and +1.68% at the 90th percentile, so the conversion moves the breach by at most 0.16 points
+  exact scaling of the reported sensitivities (regional elasticity x ratio), per K of global warming:
+    fire, interannual  regional 0.9402 | p10 1.16  med 1.35  article 1.39  p90 1.57
+    fire, detrended    regional 0.6432 | p10 0.79  med 0.93  article 0.95  p90 1.08
+  Euler excess stays small across every case: max 1.70%   (the identity's failure under coupling is a property of the coupling, not of the conversion)
+  hazard tilt below G_MAX = 6.0 in every case: yes   (above it the engine's stored candidate events would miss some reversals)
+
+Answer to the question the referee will ask.
+  The conversion ratio is uncertain by about a fifth either way, and that uncertainty does not reach the
+  article's central numbers. The reason is structural rather than numerical: the century CoaR, the
+  saturating-ceiling results and the portfolio programme are all driven by the pilot region's own
+  fire-season warming, which is measured directly and never divided by a global mean. The ratio enters
+  only the endogenous coupling, where a global temperature has to be turned into a hazard, and the
+  coupling is itself a small correction (the article reports it as a robustness paragraph, not a
+  headline). The numbers above bound that correction over the 10th-90th interval of the ratio.
+  What this does not do: it does not test the ratio's effect on the reported per-K sensitivities
+  themselves, which scale with it by construction (1.39 per K global becomes 1.16 at the 10th percentile
+  and 1.57 at the 90th). That scaling is exact and needs no simulation; it is already stated in Note 4.
+  The ratio's spread is a spread across models of one scenario mean, so it is model uncertainty in the
+  regional pattern of warming, not observational error.

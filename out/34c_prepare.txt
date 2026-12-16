@@ -1,0 +1,8 @@
+34c (prepare) - The drought index D of the plan's Eq. (11) at the pilot cells, observed and projected.
+pilot cells 1803
+SPEIbase: nearest point within 0.167 deg lat, 0.167 deg lon; cells without data at the nearest point 0
+pilot-mean D 2001-2022: mean -0.19, sd 0.77, min -1.44 (2001), max +1.48 (2017); cell-year sd 0.96
+CMIP6 SPEI-12 change, 24 models, SSP3-7.0 as mean of SSP2-4.5 and SSP5-8.5 (pilot-mean, z units; negative = drier):
+  near vs 1985-2014: multi-model mean -0.20, model range -0.50 .. +0.06, models drier 21/24
+  far  vs 1985-2014: multi-model mean -0.37, model range -0.97 .. +0.06, models drier 23/24
+  used (vs 2001-2022, linear removal of the change by 2011.5): 2035 -0.13, 2085 -0.31; cell range 2085 -1.02 .. +0.08

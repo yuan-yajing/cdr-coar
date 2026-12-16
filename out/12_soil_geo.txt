@@ -1,0 +1,46 @@
+12 - Evidence for the two illustrative inputs of the portfolio programme (07): the soil-carbon practice-reversal
+
+SSC port against Alcalde et al. (2018) Table 1, cumulative leakage in % of injected (P50 / upper 5%):
+  scenario        yr  port P50  Alcalde  port P95  Alcalde
+  offshore WR    100     0.046    0.045     0.090    0.089
+  offshore WR   1000     0.215    0.213     0.651    0.646
+  onshore WR     100     0.156    0.156     0.371    0.358
+  onshore WR    1000     0.884    0.888     2.987    2.960
+  onshore PR     100     6.548    6.410    16.560   16.500
+  onshore PR    1000     8.168    8.050    19.816   20.000
+
+soil practice kept 100 yr / mean years kept: S1 36.6% / 62.8; S2 0.0% / 24.0; S3 0.0% / 7.3; S4 0.4% / 26.2  (07 draw: 36.6%)
+
+Stand-alone technology losses (% of contracted cooling, 100 yr): E[L] / CoaR95 / CoES95; correlation of the offshore and onshore losses across realisations
+  07 base            forest  41.2/ 61.4/ 66.7  soil  48.4/ 62.7/ 66.6  offshore   0.0/  0.1/  0.1  onshore   6.9/ 15.4/ 19.0  rho_geo -0.01
+  soil S2            forest  41.2/ 61.4/ 66.7  soil  80.0/ 85.3/ 86.8  offshore   0.0/  0.1/  0.1  onshore   6.9/ 15.4/ 19.0  rho_geo -0.01
+  soil S3            forest  41.2/ 61.4/ 66.7  soil  93.8/ 95.4/ 95.9  offshore   0.0/  0.1/  0.1  onshore   6.9/ 15.4/ 19.0  rho_geo -0.01
+  soil S4            forest  41.2/ 61.4/ 66.7  soil  78.2/ 86.5/ 87.9  offshore   0.0/  0.1/  0.1  onshore   6.9/ 15.4/ 19.0  rho_geo -0.01
+  geo G2             forest  41.2/ 61.4/ 66.7  soil  48.4/ 62.7/ 66.6  offshore   0.0/  0.1/  0.1  onshore   0.1/  0.2/  0.3  rho_geo +0.64
+  geo G3             forest  41.2/ 61.4/ 66.7  soil  48.4/ 62.7/ 66.6  offshore   0.0/  0.1/  0.1  onshore   6.8/ 15.0/ 18.7  rho_geo +0.27
+  evidence S2 + G2   forest  41.2/ 61.4/ 66.7  soil  80.0/ 85.3/ 86.8  offshore   0.0/  0.1/  0.1  onshore   0.1/  0.2/  0.3  rho_geo +0.64
+  evidence S4 + G2   forest  41.2/ 61.4/ 66.7  soil  78.2/ 86.5/ 87.9  offshore   0.0/  0.1/  0.1  onshore   0.1/  0.2/  0.3  rho_geo +0.64
+
+Cost-only portfolio (delivery B_E only): cost, CoES (pte), delivered-cooling mix
+  case                  cost    CoES | forest   soil  offsh   onsh
+  07 base               9049   378.2 |   7.1%  86.3%   3.6%   3.0%
+  soil S2              23381   553.6 |  34.7%  33.4%  17.5%  14.5%
+  soil S3              29448   250.7 |  51.0%   2.1%  25.6%  21.2%
+  soil S4              22233   581.4 |  31.9%  38.7%  16.1%  13.3%
+  geo G2                9016   375.2 |   7.1%  85.8%   3.6%   3.6%
+  geo G3                9048   378.2 |   7.1%  86.3%   3.6%   3.0%
+  evidence S2 + G2     22975   534.1 |  33.7%  32.4%  17.0%  16.9%
+  evidence S4 + G2     21877   562.6 |  31.1%  37.7%  15.6%  15.6%
+
+Least-cost portfolio at CoES <= 189.24 pte: cost, change vs 07, CoES dual (USD/pte), mix, Euler buffer rates (pte per pte contracted, deployed projects)
+  case                  cost   vs 07  lambda | forest   soil  offsh   onsh | r_forest   r_soil  r_offsh   r_onsh
+  07 base              16775   +0.0%    82.6 |  20.9%  41.3%  21.6%  16.2% |   0.3541   0.6039   0.0004   0.0807
+  soil S2              27946  +66.6%    27.7 |  43.3%   5.7%  28.3%  22.7% |   0.5485   0.8017   0.0004   0.0853
+  soil S3              29557  +76.2%     3.7 |  50.8%   0.9%  26.5%  21.8% |   0.5696   0.9384   0.0004   0.0822
+  soil S4              27639  +64.8%    30.9 |  42.2%   6.6%  28.4%  22.8% |   0.5410   0.7998   0.0004   0.0835
+  geo G2               15924   -5.1%    73.7 |  19.5%  42.5%  19.0%  19.0% |   0.3497   0.6118   0.0004   0.0013
+  geo G3               16758   -0.1%    82.0 |  20.9%  41.4%  21.4%  16.3% |   0.3566   0.6041   0.0004   0.0729
+  evidence S2 + G2     26934  +60.6%    25.3 |  40.8%   6.6%  26.3%  26.3% |   0.5523   0.8020   0.0004   0.0012
+  evidence S4 + G2     26602  +58.6%    28.2 |  39.8%   7.6%  26.3%  26.3% |   0.5423   0.8030   0.0004   0.0012
+
+run time 356 s

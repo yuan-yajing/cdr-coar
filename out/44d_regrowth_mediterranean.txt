@@ -1,0 +1,23 @@
+44d - Post-fire regrowth of the afforestation contract in south-east Australia and the Mediterranean: 35b's method
+mediterranean: 1,794 cells; reference height (44c, pooled 2000 canopy height) 10.55 m; 44c check passed True
+check (1) grid dl vs the contract's: max relative difference 1.7e-08 -> PASS
+  U Lee r 1%              : a = 5 / 10 / 20 / 28 / 50 yr: 0.05 / 0.10 / 0.18 / 0.25 / 0.39
+  U Lee r 2%              : a = 5 / 10 / 20 / 28 / 50 yr: 0.10 / 0.18 / 0.33 / 0.43 / 0.64
+  U Lee r 4%              : a = 5 / 10 / 20 / 28 / 50 yr: 0.18 / 0.34 / 0.56 / 0.68 / 0.87
+  U Zang Europe           : a = 5 / 10 / 20 / 28 / 50 yr: 0.36 / 0.73 / 1.00 / 1.00 / 1.00
+  U Lee r 2%, failure 0.5 : a = 5 / 10 / 20 / 28 / 50 yr: 0.10 / 0.18 / 0.33 / 0.43 / 0.64
+
+  response (lag)               P(rev) events/cell | CoaR95 by regrowth: none | Lee r 1% | Lee r 2% | Lee r 4% | Zang Europe | Lee r 2%, failure 0.5
+  process                       0.276        0.86 | 0.3396 | 0.2739 (-19.3%) | 0.2308 (-32.0%) | 0.1765 (-48.0%) | 0.0941 (-72.3%) | 0.2956 (-13.0%)
+  space-for-time                0.202        0.47 | 0.2810 | 0.2157 (-23.2%) | 0.1756 (-37.5%) | 0.1273 (-54.7%) | 0.0599 (-78.7%) | 0.2374 (-15.5%)
+  interannual                   0.585        5.61 | 0.5632 | 0.5041 (-10.5%) | 0.4623 (-17.9%) | 0.4022 (-28.6%) | 0.2884 (-48.8%) | 0.5275 (-6.3%)
+  detrended                     0.314        1.33 | 0.3591 | 0.3000 (-16.5%) | 0.2568 (-28.5%) | 0.2058 (-42.7%) | 0.1212 (-66.3%) | 0.3183 (-11.4%)
+  trend-implied                 0.985       40.00 | 0.9075 | 0.8882 (-2.1%) | 0.8716 (-3.9%) | 0.8414 (-7.3%) | 0.7833 (-13.7%) | 0.9017 (-0.6%)
+
+  E[L] by regrowth: process: none 0.191, Lee r 2% 0.131, Zang Europe 0.049; space-for-time: none 0.142, Lee r 2% 0.091, Zang Europe 0.028; interannual: none 0.403, Lee r 2% 0.328, Zang Europe 0.190; detrended: none 0.214, Lee r 2% 0.155, Zang Europe 0.068; trend-implied: none 0.846, Lee r 2% 0.797, Zang Europe 0.681
+
+check (2) no regrowth reproduces 30b's Lc (process, lag interannual) exactly: PASS
+check (3) instant recovery leaves no loss: max |L| 2.8e-09 -> PASS
+check (4) 44c's check: PASS
+checks: PASS
+run time 483 s
